@@ -1,62 +1,62 @@
 {
- "titulo": "AI Shockwaves and Midterm Shifts Grip Global Markets",
- "resumo": "November 2026 brought intense volatility to global financial markets, driven by a dramatic political shift in the United States and severe turbulence within the artificial intelligence sector. **The S&P 500 fell -5% this month**, weighed down by a historic tech sell-off and mounting questions over the sustainability of massive AI infrastructure spending. Meanwhile, geopolitical optimism provided some relief as **crude oil prices tumbled -23.6%**, closing the month at 91.8 USD a barrel on hopes of de-escalation in the Middle East. **Investors rushed to safe havens**, pushing equity volatility sharply higher as markets grappled with a rapidly evolving regulatory and corporate landscape.",
+ "titulo": "AI Shockwaves and Midterm Slams Deliver Market Volatility",
+ "resumo": "November 2026 brought severe turbulence to global equities as a historic Democratic sweep in the US midterms upended political assumptions and triggered a massive tech sell-off. Compounding the strain, Jensen Huang resigned as CEO of Nvidia amid a high-profile corporate scandal, wiping billions off market valuations and spooking investors over AI infrastructure exposure. **Despite these tech tremors**, bond yields fluctuated as hot inflation readings revived aggressive Federal Reserve rate-hike fears. **Meanwhile, Brent crude tumbled significantly**, offering some relief to consumers even as broader market volatility reached heights not seen in years.",
  "sumup": {
-  "frase": "Markets face severe turbulence as **AI scandals** and political shifts spark intense **volatility**.",
+  "frase": "Markets reeled in November as political shifts and **AI scandals** tested investor **nerve**.",
   "palavra": "Nervous",
-  "porque": "Uncertainty surrounding political shifts and tech sector shocks kept market participants on high alert."
+  "porque": "Investors faced sudden political gridlock, surging bond yields, and dramatic leadership implosions in the tech sector."
  },
  "drivers": [
   {
-   "factor": "US Midterm Election Blue Wave",
+   "factor": "US Midterm Democratic Sweep",
    "efeito": "negative",
-   "texto": "The Democratic sweep of Congress upended investor expectations, triggering regulatory fears and sparking a historic tech-led market rout that erased trillions in valuation."
+   "texto": "The Democratic Party flipped control of Congress in November, sparking immediate fears of tighter AI regulations, data center moratoria, and heightened fiscal gridlock. Tech shares plummeted in response, with the Nasdaq sliding 5.1% over the month and the S&P 500 dropping 3.7% to 7,297.49."
   },
   {
-   "factor": "Nvidia Leadership Crisis",
+   "factor": "Nvidia CEO Resignation",
    "efeito": "negative",
-   "texto": "The abrupt resignation of CEO Jensen Huang amid an investigation into China-related ties sent shockwaves through the semiconductor industry and broader AI market."
+   "texto": "Jensen Huang stepped down following an internal investigation into an affair with a Chinese executive, dealing a severe psychological blow to the artificial intelligence boom. The turmoil sent shockwaves through semiconductor stocks, pushing the VIX equity volatility index up 22.6% over the month to 23.81."
   },
   {
-   "factor": "Crude Oil Plunges on Peace Hopes",
+   "factor": "Hot US Inflation Data",
+   "efeito": "negative",
+   "texto": "Stubbornly hot inflation prints forced a hawkish shift in market expectations, reviving bets on aggressive Federal Reserve rate hikes. Consequently, US 2-year Treasury yields ticked up 5bp to 4.61 while high-yield credit spreads widened 24bp to 3.68."
+  },
+  {
+   "factor": "Collapsing Oil Prices",
    "efeito": "positive",
-   "texto": "Hopes of diplomatic progress in US-Iran talks drove Brent crude down by -23.6% over the month to settle at 91.8 USD a barrel, easing broader cost pressures."
-  },
-  {
-   "factor": "Hot US Inflation Sparks Rate Fears",
-   "efeito": "negative",
-   "texto": "Higher-than-expected inflation prints reignited market chatter over potential Federal Reserve rate hikes, sending US Treasury yields higher and pressuring risk assets."
+   "texto": "Brent crude dove 23.6% over the month to 91.8 USD a barrel, driven by receding geopolitical tensions and hopes of diplomatic progress regarding US-Iran talks. The sharp drop in energy costs offered a rare cushion against persistent broader inflation pressures."
   }
  ],
  "themes": [
   {
-   "titulo": "The AI Infrastructure Reckoning",
-   "texto": "The extraordinary capital expenditure boom underpinning artificial intelligence faced its first major reality check, as soaring power, memory, and regulatory costs spooked investors. Corporate spending commitments remained massive, highlighted by Anthropic targeting a blockbuster IPO valuation of up to $1.4 trillion, yet high-profile stumbles exposed deep vulnerabilities in the tech supply chain. Markets are increasingly debating whether future revenue growth can justify the trillions being poured into data centres and advanced computing."
+   "titulo": "The Vulnerability of the AI Trade",
+   "texto": "The convergence of political crackdowns after the US midterms and the leadership crisis at Nvidia exposed deep structural cracks in the AI-driven market rally. High valuations and soaring infrastructure spending commitments are now being severely scrutinized by institutional and retail investors alike. As a result, tech-heavy indices suffered their worst weekly routs in years, forcing a rotation out of growth sectors."
   },
   {
-   "titulo": "Central Banks Navigate Sticky Inflation",
-   "texto": "Persistent price pressures continued to challenge monetary authorities globally, keeping borrowing costs elevated for households and businesses alike. While the European Central Bank maintained its deposit rate at 2.5%, the Bank of England enacted a rate rise to 4%, its first increase in over three years. In the US, hot consumer price data revived debate over whether central banks might be forced to implement further tightening cycles to cool resilient demand."
+   "titulo": "Resurgent Inflation and Rate Concerns",
+   "texto": "Hotter-than-expected price data in the United States upended expectations of monetary easing, pushing bond yields higher and driving a wedge into equity valuations. With Euro area inflation remaining at 4.0% and Portugal recording 3.9%, central bank rhetoric turned decidedly more cautious. Savers continue to navigate elevated borrowing costs, with new mortgage rates in Portugal holding near 3.06%."
   },
   {
-   "titulo": "Geopolitics and Energy Price Relief",
-   "texto": "Easing tensions in the Middle East provided a welcome reprieve for energy-importing nations, driving a steep correction in global petroleum markets. The sharp decline in oil prices helped alleviate headline inflation worries, though regional conflicts and supply chain vulnerabilities continued to cast a shadow over industrial output and transportation costs across Europe and North America."
+   "titulo": "Shifting Geopolitics and Commodity Slumps",
+   "texto": "Energy markets experienced a dramatic reversal as Brent crude plummeted to 91.8 USD a barrel on rising prospects of peace talks involving the US and Iran. This slump provided immediate relief to transport and manufacturing sectors grappling with high input costs. However, industrial metals like copper also faced downward pressure as traders weighed slowing global growth expectations against political changes."
   }
  ],
  "questoes": [
   {
-   "q": "Will Nvidia recover its market dominance after the departure of Jensen Huang?",
-   "porque": "Huang was widely seen as the visionary force behind the company's meteoric rise to a multi-trillion-dollar valuation.",
-   "sinais": "Upcoming earnings reports and clarity on permanent leadership and regulatory probes will provide direction."
+   "q": "Will Nvidia find a suitable successor to maintain its market dominance?",
+   "porque": "Jensen Huang's sudden departure leaves a massive leadership void at the center of the global AI hardware ecosystem.",
+   "sinais": "Official announcements from Nvidia's board regarding permanent CEO appointments."
   },
   {
-   "q": "Are central banks finished raising interest rates in this cycle?",
-   "porque": "Hotter inflation prints and robust labor markets have revived fears of additional monetary tightening.",
-   "sinais": "Incoming consumer price indexes and central bank forward guidance will answer this debate."
+   "q": "How aggressively will the Federal Reserve react to persistent inflation?",
+   "porque": "Hotter consumer price data has revived fears of further rate hikes rather than cuts.",
+   "sinais": "Upcoming US employment figures and central bank policy statements."
   },
   {
-   "q": "Can Anthropic's blockbuster IPO succeed amid broader tech sector volatility?",
-   "porque": "It serves as a crucial valuation benchmark for the entire generative AI ecosystem following historic market corrections.",
-   "sinais": "Final pricing outcomes and institutional subscription levels during the flotation will be decisive."
+   "q": "Can Anthropic's blockbuster IPO succeed amid broader tech volatility?",
+   "porque": "The massive public offering serves as a primary litmus test for investor appetite in AI startups.",
+   "sinais": "Final pricing and institutional subscription rates for the upcoming flotation."
   }
  ],
  "mercados": [
@@ -65,10 +65,10 @@
    "name": "S&P 500",
    "source": "S&P Dow Jones Indices",
    "kind": "price",
-   "value": 7201.09,
-   "asOf": "2026-11-24",
-   "chg": -5,
-   "ytd": 5.2,
+   "value": 7297.49,
+   "asOf": "2026-11-27",
+   "chg": -3.7,
+   "ytd": 6.6,
    "unit": "%"
   },
   {
@@ -76,10 +76,10 @@
    "name": "Nasdaq Composite",
    "source": "Nasdaq",
    "kind": "price",
-   "value": 23585.8,
-   "asOf": "2026-11-25",
-   "chg": -7.3,
-   "ytd": 1.5,
+   "value": 24129.5,
+   "asOf": "2026-11-27",
+   "chg": -5.1,
+   "ytd": 3.8,
    "unit": "%"
   },
   {
@@ -87,10 +87,10 @@
    "name": "VIX (US equity volatility)",
    "source": "Cboe",
    "kind": "level",
-   "value": 26.36,
-   "asOf": "2026-11-24",
-   "chg": 35.7,
-   "ytd": 76.3,
+   "value": 23.81,
+   "asOf": "2026-11-27",
+   "chg": 22.6,
+   "ytd": 59.3,
    "unit": "%"
   },
   {
@@ -98,10 +98,10 @@
    "name": "US Treasury 2-year yield",
    "source": "US Treasury / Federal Reserve",
    "kind": "yield",
-   "value": 4.63,
-   "asOf": "2026-11-24",
-   "chg": 7,
-   "ytd": 116,
+   "value": 4.61,
+   "asOf": "2026-11-25",
+   "chg": 5,
+   "ytd": 114,
    "unit": "bp"
   },
   {
@@ -109,10 +109,10 @@
    "name": "US Treasury 10-year yield",
    "source": "US Treasury / Federal Reserve",
    "kind": "yield",
-   "value": 4.91,
-   "asOf": "2026-11-24",
-   "chg": -3,
-   "ytd": 73,
+   "value": 4.85,
+   "asOf": "2026-11-25",
+   "chg": -9,
+   "ytd": 67,
    "unit": "bp"
   },
   {
@@ -120,10 +120,10 @@
    "name": "Euro area 2-year yield (AAA)",
    "source": "European Central Bank",
    "kind": "yield",
-   "value": 2.9687,
-   "asOf": "2026-11-25",
-   "chg": -4,
-   "ytd": 86,
+   "value": 3.0157,
+   "asOf": "2026-11-27",
+   "chg": 1,
+   "ytd": 91,
    "unit": "bp"
   },
   {
@@ -131,10 +131,10 @@
    "name": "Euro area 10-year yield (AAA)",
    "source": "European Central Bank",
    "kind": "yield",
-   "value": 3.2592,
-   "asOf": "2026-11-25",
-   "chg": -11,
-   "ytd": 31,
+   "value": 3.3051,
+   "asOf": "2026-11-27",
+   "chg": -6,
+   "ytd": 36,
    "unit": "bp"
   },
   {
@@ -142,10 +142,10 @@
    "name": "EUR/USD",
    "source": "European Central Bank",
    "kind": "fx",
-   "value": 1.0975,
-   "asOf": "2026-11-26",
-   "chg": -1.8,
-   "ytd": -6.6,
+   "value": 1.0894,
+   "asOf": "2026-11-30",
+   "chg": -2.5,
+   "ytd": -7.3,
    "unit": "%"
   },
   {
@@ -164,86 +164,90 @@
    "name": "US high-yield credit spread",
    "source": "ICE BofA",
    "kind": "yield",
-   "value": 3.72,
-   "asOf": "2026-11-24",
-   "chg": 28,
-   "ytd": 91,
+   "value": 3.68,
+   "asOf": "2026-11-27",
+   "chg": 24,
+   "ytd": 87,
    "unit": "bp"
   }
  ],
  "momentos": [
   {
    "data": "2 Nov",
-   "facto": "Marvell announced an 80 billion dollar deal to acquire Lumentum, fueling massive M&A activity in the tech sector."
+   "facto": "Oracle kicked off a $20 billion capital raise to fund aggressive AI infrastructure spending plans."
   },
   {
    "data": "4 Nov",
-   "facto": "Democrats swept Congress in the US midterm elections, triggering a powerful relief rally led by the Dow."
+   "facto": "US stocks surged in a broad relief rally as Democrats swept Congress in the midterm elections."
   },
   {
    "data": "5 Nov",
-   "facto": "US tech stocks suffered their worst sell-off since the pandemic, wiping trillions off market values amid AI regulatory fears."
+   "facto": "Nasdaq wiped out $2.3 trillion in a historic AI-led sell-off following the midterms."
   },
   {
    "data": "6 Nov",
-   "facto": "The Bank of England raised interest rates to 4%, marking its first increase in over three years."
+   "facto": "Bank of England raised interest rates to 4% in its first increase for more than three years."
   },
   {
    "data": "10 Nov",
-   "facto": "Hot US inflation data sparked renewed rate-hike fears, sending bond yields sharply higher across global markets."
+   "facto": "Hot US inflation data sparked a sharp spike in bond yields and renewed rate-hike fears."
   },
   {
    "data": "12 Nov",
-   "facto": "Nvidia shares plunged as CEO Jensen Huang officially resigned following an internal investigation into his conduct."
+   "facto": "Nvidia shares plunged as Jensen Huang officially resigned as CEO amid mounting corporate scandals."
   }
  ],
  "numeros": [
   {
-   "valor": "7201.09",
-   "contexto": "The level of the S&P 500 on November 24, reflecting a -5% decline over the month."
+   "valor": "7,297.49",
+   "contexto": "The S&P 500 level on November 27, marking a 3.7% decline over the course of the month."
   },
   {
-   "valor": "26.36",
-   "contexto": "The VIX equity volatility index level on November 24, up 35.7% for the month."
+   "valor": "23.81",
+   "contexto": "The Cboe VIX equity volatility index level on November 27, representing a 22.6% spike for the month."
   },
   {
    "valor": "91.8 USD",
-   "contexto": "The price per barrel of Brent crude on November 24, down -23.6% month-to-date."
+   "contexto": "The price per barrel of Brent crude on November 24, down 23.6% over the month."
   },
   {
-   "valor": "2.5%",
-   "contexto": "The ECB deposit rate maintained since September 16, 2026."
+   "valor": "4.0%",
+   "contexto": "The Euro area inflation rate recorded in October 2026 by Eurostat."
+  },
+  {
+   "valor": "3.06%",
+   "contexto": "The new mortgage rate in Portugal recorded in September 2026 by the ECB and Banco de Portugal."
   }
  ],
  "classes": [
   {
    "nome": "US Equities",
    "balanco": "falling",
-   "leitura": "Dragged down by a severe tech sector correction, political uncertainty, and regulatory headwinds."
+   "leitura": "Dragged down significantly by political shifts and a brutal tech sector sell-off."
   },
   {
    "nome": "Crude Oil",
    "balanco": "falling",
-   "leitura": "Prices tumbled sharply on growing optimism regarding Middle East peace talks and lower supply risks."
+   "leitura": "Plummeted sharply as geopolitical de-escalation hopes eased supply disruption fears."
   },
   {
-   "nome": "Government Bonds",
+   "nome": "US Treasury Bonds",
    "balanco": "mixed",
-   "leitura": "Yields fluctuated heavily as shifting rate-hike expectations competed with safe-haven demand during equity sell-offs."
+   "leitura": "10-year yields fell slightly while 2-year yields rose amid shifting rate-hike bets."
   },
   {
    "nome": "Foreign Exchange",
    "balanco": "falling",
-   "leitura": "The euro weakened against the US dollar, with EUR/USD sliding -1.8% over the course of the month."
+   "leitura": "The EUR/USD exchange rate softened 2.5% over the month to close at 1.0894."
   }
  ],
  "vigiar": [
-  "The progress and final valuation of upcoming major AI initial public offerings.",
-  "Federal Reserve communications regarding potential further interest rate hikes.",
-  "Developments surrounding the leadership transition and investigations at Nvidia.",
-  "Geopolitical headlines concerning Middle East oil supplies and trade relations."
+  "Further updates from Nvidia's board regarding its permanent CEO search and internal investigations.",
+  "US consumer price index readings and Federal Reserve commentary on potential rate hikes.",
+  "Progress and final pricing details surrounding Anthropic's high-profile upcoming IPO.",
+  "Developments in Middle East diplomacy and their ongoing impact on global Brent crude prices."
  ],
- "days": 19,
+ "days": 21,
  "final": false,
- "generatedAt": "2026-11-26T17:21:34.195Z"
+ "generatedAt": "2026-11-30T19:46:47.994Z"
 }

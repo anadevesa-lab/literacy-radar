@@ -1,0 +1,124 @@
+{
+ "auto": true,
+ "date": "2026-11-30",
+ "basedOn": "2026-11-30T19:45:20.827Z",
+ "generatedAt": "2026-11-30T19:45:27.151Z",
+ "resumo": "Today's talk is mostly about **tech and stocks**. Rising: tech, stocks, central-bank rates. Falling: bonds.",
+ "classes": [
+  {
+   "nome": "Tecnologia",
+   "tendencia": "a subir",
+   "forca": 3,
+   "leitura": "23 stories today. Top one: Anthropic climbs above $100 for first time since debut as Amodei calls for AI curbs (CNBC).",
+   "a_favor": [
+    "Anthropic climbs above $100 for first time since debut as A…"
+   ],
+   "riscos": [],
+   "perfil": "Long horizon and tolerance for high volatility."
+  },
+  {
+   "nome": "Ações",
+   "tendencia": "a subir",
+   "forca": 3,
+   "leitura": "16 stories today. Top one: Stocks Jump as Bulls Buy Tech Companies, Holiday Shopping Surges (Bloomberg).",
+   "a_favor": [
+    "Stocks Jump as Bulls Buy Tech Companies, Holiday Shopping S…"
+   ],
+   "riscos": [],
+   "perfil": "Long horizon and tolerance for temporary losses."
+  },
+  {
+   "nome": "Juros (bancos centrais)",
+   "tendencia": "a subir",
+   "forca": 3,
+   "leitura": "12 stories today. Top one: Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced… (Fed).",
+   "a_favor": [
+    "Agencies announce dollar thresholds for smaller loan exempt…"
+   ],
+   "riscos": [],
+   "perfil": "Affects everyone's deposits, loans and bonds."
+  },
+  {
+   "nome": "Obrigações",
+   "tendencia": "a descer",
+   "forca": 2,
+   "leitura": "4 stories today. Top one: Treasury, Eurozone Bond Yields Rise (Wall Street Journal).",
+   "a_favor": [],
+   "riscos": [
+    "Treasury, Eurozone Bond Yields Rise"
+   ],
+   "perfil": "Medium horizon and tolerance for price swings."
+  },
+  {
+   "nome": "Crédito à habitação",
+   "tendencia": "estável",
+   "forca": 2,
+   "leitura": "3 stories today. Top one: Scottish Mortgage warns of ‘fraudulent’ liquidation notice (Financial Times).",
+   "a_favor": [],
+   "riscos": [],
+   "perfil": "Anyone with, or about to take, a mortgage."
+  },
+  {
+   "nome": "Fundos",
+   "tendencia": "estável",
+   "forca": 1,
+   "leitura": "2 stories today. Top one: Financial Services Roundup: Market Talk (Wall Street Journal).",
+   "a_favor": [],
+   "riscos": [],
+   "perfil": "People who want to diversify with professional management."
+  },
+  {
+   "nome": "Matérias-primas",
+   "tendencia": "estável",
+   "forca": 1,
+   "leitura": "1 story today. Top one: Machado Proposes Venezuela Oil Law to Spur Investment Boom (Bloomberg).",
+   "a_favor": [],
+   "riscos": [],
+   "perfil": "A small slice of a portfolio, for diversification only."
+  }
+ ],
+ "temas": [
+  "Concentration: the risk of betting on one sector",
+  "Volatility is not the same as losing money",
+  "What the ECB does and why it touches your money"
+ ],
+ "brief": {
+  "one_liner": "Tech stocks bounce back as markets eye a festive rally, while bond yields climb and crypto takes a tumble.",
+  "number": {
+   "value": "4%",
+   "caption": "Euro area annual inflation rate recorded in October 2026."
+  },
+  "stories": [
+   {
+    "i": 4,
+    "title": "Tech and Holiday Cheer Give Wall Street a Late-November Lift",
+    "whats_going_on": "US stocks advanced as technology shares extended gains following a bruising month for the sector. Strong consumer spending over the Thanksgiving weekend also helped boost overall investor sentiment.",
+    "what_it_means": "Markets have experienced choppy trading recently as investors reassess lofty valuations in artificial intelligence and broader economic growth prospects. Holiday retail figures are currently serving as a key barometer for consumer resilience.",
+    "why_care": "For anyone with money in global index funds or pensions, broad market bounces are a welcome sight after a volatile month, though tech-heavy portfolios remain sensitive to shifting sentiment."
+   },
+   {
+    "i": 29,
+    "title": "Bond Yields Edge Upwards as Risk Appetite Returns to Markets",
+    "whats_going_on": "Treasury and eurozone bond yields rose as risk appetite returned to Wall Street and equity indexes edged higher. Investors shifted capital away from safe-haven debt as confidence in riskier assets picked up.",
+    "what_it_means": "Bond yields move inversely to prices, meaning higher yields reflect falling bond prices as selling pressure increases. This dynamic is closely tied to shifting expectations for future central bank interest rate cuts.",
+    "why_care": "When government bond yields rise, it can gradually ripple through the financial system, sometimes influencing the cost of borrowing and the returns available on fixed-income investments."
+   },
+   {
+    "i": 14,
+    "title": "Trump-Backed Crypto Venture Sinks Amid Scrutiny and Debt Repayments",
+    "whats_going_on": "Cryptocurrency issued by World Liberty Financial plunged significantly over the past week as the venture sold other digital tokens to pay down debt. Lenders were left with very little available to withdraw from the project's associated pools following the steep token slide.",
+    "what_it_means": "The sharp drop highlights the intense volatility and structural risks inherent in lesser-known digital assets and decentralized finance projects. Speculative tokens can suffer severe liquidity crunches when market confidence evaporates.",
+    "why_care": "It serves as a stark reminder for everyday savers that highly speculative crypto investments carry extreme risks of total loss, completely separate from traditional regulated savings accounts."
+   },
+   {
+    "i": 25,
+    "title": "Hope Springs Eternal: Housing Bulls Bet on Falling Mortgage Rates",
+    "whats_going_on": "Shares in homebuilders are rallying as a rush into certain fixed-income assets puts downward pressure on broader borrowing costs. Investors are increasingly drawing parallels to past market cycles where housing stocks thrived during economic transitions.",
+    "what_it_means": "Property and construction equities often react quickly to anticipated changes in the interest rate environment. When financing conditions look like they might ease, market enthusiasm for homebuilders tends to pick up.",
+    "why_care": "While stock prices reflect investor optimism about cheaper loans, actual property affordability for everyday buyers still depends heavily on local housing supply and stubborn mortgage rates."
+   }
+  ],
+  "basedOn": "2026-11-30T19:45:20.827Z",
+  "generatedAt": "2026-11-30T19:45:32.045Z"
+ }
+}
