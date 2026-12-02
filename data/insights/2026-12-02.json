@@ -1,0 +1,139 @@
+{
+ "auto": true,
+ "date": "2026-12-02",
+ "basedOn": "2026-12-02T03:39:59.763Z",
+ "generatedAt": "2026-12-02T03:40:07.669Z",
+ "resumo": "Global markets show mixed momentum as **artificial intelligence demand** drives tech shares while rising borrowing costs create headwinds.",
+ "classes": [
+  {
+   "nome": "Equities",
+   "tendencia": "rising",
+   "forca": 3,
+   "leitura": "Asian stocks and the Nasdaq rose as renewed AI demand boosted major technology shares.",
+   "a_favor": [
+    "Resuming demand for artificial intelligence infrastructure",
+    "Corporate insiders buying the dip in November"
+   ],
+   "riscos": [
+    "Regulatory scrutiny and political investigations",
+    "Potential Federal Reserve rate increase concerns"
+   ],
+   "perfil": "Suits growth-oriented investors with higher risk tolerance."
+  },
+  {
+   "nome": "Bonds",
+   "tendencia": "falling",
+   "forca": 3,
+   "leitura": "US Treasury yields and borrowing costs jumped, sending two-year note prices lower.",
+   "a_favor": [
+    "Higher yields offering better nominal returns",
+    "Surging yields signaling potential economic growth"
+   ],
+   "riscos": [
+    "Rising yields lowering existing bond prices",
+    "Tighter monetary policy pressure from central banks"
+   ],
+   "perfil": "Suits income-seeking investors prioritizing regular fixed payouts."
+  },
+  {
+   "nome": "Commodities",
+   "tendencia": "falling",
+   "forca": 2,
+   "leitura": "Gold prices dropped amid tighter policy risks and labor market uncertainty.",
+   "a_favor": [
+    "Rising oil and energy infrastructure investment",
+    "Ongoing global demand for key resources"
+   ],
+   "riscos": [
+    "Tighter central bank policy pressuring gold",
+    "Geopolitical and trade tensions affecting supply"
+   ],
+   "perfil": "Suits diversified portfolios hedging against inflation."
+  }
+ ],
+ "temas": [
+  "Understanding equity market drivers",
+  "The impact of rising Treasury yields",
+  "Artificial intelligence sector growth risks",
+  "Managing portfolio risk across asset classes"
+ ],
+ "ai": true,
+ "pack": {
+  "carousel": {
+   "title": "Why Warren Buffett Still Matters",
+   "slides": [
+    {
+     "kind": "hook",
+     "h": "What made the **legend** tick?",
+     "big": "",
+     "t": ""
+    },
+    {
+     "kind": "stat",
+     "h": "A life in **markets**",
+     "big": "96",
+     "t": "The remarkable age at which investing icon Warren Buffett passed away."
+    },
+    {
+     "kind": "point",
+     "h": "Building a **legacy**",
+     "big": "",
+     "t": "Buffett reshaped long-term investing, leaving a lasting mark on global finance and everyday savers."
+    },
+    {
+     "kind": "myth",
+     "h": "\"You need to trade **daily**\"",
+     "big": "",
+     "t": "Buffett proved that patience and holding good assets win over quick market moves."
+    },
+    {
+     "kind": "point",
+     "h": "Lessons for **you**",
+     "big": "",
+     "t": "Keep your strategy simple, focus on the long term, and tune out everyday market noise."
+    },
+    {
+     "kind": "cta",
+     "h": "Save this for **later**",
+     "big": "",
+     "t": "Follow PaperMint for fresh financial news made simple."
+    }
+   ]
+  },
+  "linkedin": "Warren Buffett, one of the most famous and enduring figures in global finance, has died at the age of 96.\n\nBuffett's legacy isn't just about the massive wealth built through Berkshire Hathaway. It is about a philosophy that reshaped how everyday people think about money: patience, discipline, and tuning out the daily market panic.\n\nWhile markets move constantly—from shifting borrowing costs to tech rallies—Buffett reminded generations of savers that real financial health comes from playing the long game rather than chasing quick wins.\n\nHow do you stay patient when markets get noisy?\n\n#Investing #WarrenBuffett #PaperMint",
+  "reel": {
+   "hook": "Why Warren Buffett's investing style still matters today.",
+   "script": [
+    "Warren Buffett shaped modern investing.",
+    "He passed away at age ninety-six.",
+    "His core lesson was remarkably simple.",
+    "Patience beats daily market panic.",
+    "Follow PaperMint for fresh financial news."
+   ],
+   "caption": "Remembering Warren Buffett and the timeless investing lessons he leaves behind for everyday savers."
+  },
+  "faq": [
+   {
+    "q": "Who was Warren Buffett?",
+    "a": "Warren Buffett was an American investor and the head of Berkshire Hathaway, widely regarded as one of the most successful investors in history."
+   },
+   {
+    "q": "What was Buffett's main investment philosophy?",
+    "a": "He advocated for long-term investing, buying shares in companies with solid foundations, and holding them patiently through market ups and downs."
+   },
+   {
+    "q": "Why does his passing matter to everyday savers?",
+    "a": "His career popularised simple, sensible saving habits and helped shape how modern retail investors approach the stock market."
+   },
+   {
+    "q": "Did Buffett time the market?",
+    "a": "No, he consistently warned against trying to time short-term market movements, focusing instead on long-term value."
+   },
+   {
+    "q": "Where can I learn more about his approach?",
+    "a": "Numerous books and shareholder letters written by Buffett offer straightforward insights into his financial philosophy."
+   }
+  ],
+  "generatedAt": "2026-12-02T03:41:12.266Z"
+ }
+}

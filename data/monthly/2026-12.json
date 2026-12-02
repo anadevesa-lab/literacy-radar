@@ -1,0 +1,150 @@
+{
+ "titulo": "Markets Navigate Tech Scrutiny, US Yields, and Buffett's Passing",
+ "resumo": "December opened with significant market movements as US borrowing costs jumped with a **two-year Treasury note yield rise of 0.11 percentage points**, reflecting shifting rate expectations. Meanwhile, technology equities faced intense scrutiny as Nvidia's leadership testified on Capitol Hill regarding export controls and chip smuggling into China. Global investors also mourned the passing of legendary investor Warren Buffett at age 96, whose **multibillion-dollar bet on Japanese trading houses** remains a landmark part of his legacy. At the same time, central banks maintained vigilance, with euro area inflation recorded at 3.7% and the ECB deposit rate held at 2.5%. **Corporate insiders capitalized on recent dips**, buying company stock at the highest rate in three years.",
+ "sumup": {
+  "frase": "Markets balance rising borrowing costs and AI sector scrutiny with **cautious optimism**.",
+  "palavra": "Cautious",
+  "porque": "Investors weighed rising US bond yields and regulatory probes against robust tech demand and corporate insider buying."
+ },
+ "drivers": [
+  {
+   "factor": "US Treasury yields jump",
+   "efeito": "negative",
+   "texto": "US borrowing costs rose to their highest level in two weeks, sending the price of the two-year Treasury note lower as its yield jumped 0.11 percentage points. The surge reflects ongoing market reassessments regarding upcoming Federal Reserve decisions and inflation risks."
+  },
+  {
+   "factor": "Nvidia regulatory and congressional scrutiny",
+   "efeito": "mixed",
+   "texto": "Nvidia CEO Jensen Huang testified before congressional committees on Capitol Hill addressing restricted chips reaching China and corporate governance questions. Despite the scrutiny, neocloud companies and AI infrastructure stocks found support following deal announcements."
+  },
+  {
+   "factor": "US energy infrastructure overhaul",
+   "efeito": "positive",
+   "texto": "Congress approved milestone legislation designed to supercharge data center growth, renewable energy, and fossil fuels. The sweeping overhaul aims to cut red tape for power and infrastructure projects, boosting sectors tied to the artificial intelligence boom."
+  },
+  {
+   "factor": "Yen weakness tests Tokyo",
+   "efeito": "neutral",
+   "texto": "The Japanese yen slid past 160 per dollar, testing Tokyo's tolerance for currency weakness. Traders anticipated potential intervention by Japanese authorities following upcoming central bank decisions."
+  }
+ ],
+ "themes": [
+  {
+   "titulo": "The End of an Investment Era",
+   "texto": "The death of Warren Buffett at 96 marked a monumental moment for global markets and Berkshire Hathaway. Tributes poured in from Wall Street and Main Street celebrating his disciplined approach, value investing philosophy, and historic bets like his multibillion-dollar investment in Japan's five major trading houses. His legacy continues to influence how informed savers and new investors view long-term index funds and disciplined capital allocation."
+  },
+  {
+   "titulo": "AI Infrastructure and Regulatory Headwinds",
+   "texto": "The intersection of artificial intelligence, energy demand, and government policy took center stage as Congress passed legislation to accelerate data center development. At the same time, tech giants faced tighter compliance frameworks, with Nvidia hiring a chief compliance officer and implementing tracking software for overseas chip buyers following probes into restricted technology reaching China."
+  },
+  {
+   "titulo": "European Macroeconomic and Rate Environment",
+   "texto": "Euro area inflation stood at 3.7% in November, while inflation in Portugal reached 3.4% with a 12-month average of 3%. With the ECB deposit rate steady at 2.5% and the 12-month Euribor averaging 3.314%, savers and borrowers continued to navigate normalization in funding costs, alongside a new mortgage rate of 3.06% and term deposit rate of 1.83% in Portugal."
+  }
+ ],
+ "questoes": [
+  {
+   "q": "Will upcoming Federal Reserve decisions trigger another major market selloff?",
+   "porque": "Rising US borrowing costs and shifting rate expectations have heightened sensitivity to central bank rhetoric.",
+   "sinais": "Official statements and interest rate decisions from the Federal Reserve."
+  },
+  {
+   "q": "How will tighter compliance affect Nvidia's international chip distribution and growth?",
+   "porque": "New tracking software and congressional scrutiny could alter supply chains for high-end AI hardware.",
+   "sinais": "Corporate compliance updates and subsequent trade data out of key export markets."
+  },
+  {
+   "q": "Will Japanese authorities intervene to support the yen past 160 per dollar?",
+   "porque": "Excessive currency weakness poses import cost pressures and tests the limits of official tolerance.",
+   "sinais": "Direct market currency intervention or policy announcements from Tokyo."
+  }
+ ],
+ "mercados": [
+  {
+   "k": "eurusd",
+   "name": "EUR/USD",
+   "source": "European Central Bank",
+   "kind": "fx",
+   "value": 1.0907,
+   "asOf": "2026-12-01",
+   "chg": 0.1,
+   "ytd": -7.2,
+   "unit": "%"
+  }
+ ],
+ "momentos": [
+  {
+   "data": "1 Dec 2026",
+   "facto": "US stock markets showed stabilization as Nasdaq climbed and Nvidia shares rose following private briefings."
+  },
+  {
+   "data": "2 Dec 2026",
+   "facto": "Financial markets and global investors mourned the passing of Berkshire Hathaway chairman Warren Buffett at age 96."
+  },
+  {
+   "data": "2 Dec 2026",
+   "facto": "Nvidia CEO Jensen Huang appeared before congressional committees on Capitol Hill to address export controls and restricted chips."
+  },
+  {
+   "data": "2 Dec 2026",
+   "facto": "US borrowing costs rose as the two-year Treasury note yield jumped by 0.11 percentage points."
+  },
+  {
+   "data": "2 Dec 2026",
+   "facto": "Congress approved milestone legislation to supercharge data center growth and energy infrastructure development."
+  },
+  {
+   "data": "2 Dec 2026",
+   "facto": "The Japanese yen traded past 160 per dollar, keeping traders on alert for potential currency intervention by Tokyo."
+  }
+ ],
+ "numeros": [
+  {
+   "valor": "3.7%",
+   "contexto": "Euro area annual inflation rate recorded in November 2026 by Eurostat."
+  },
+  {
+   "valor": "2.5%",
+   "contexto": "ECB deposit rate maintained since September 2026."
+  },
+  {
+   "valor": "3.4%",
+   "contexto": "Inflation rate in Portugal for November 2026 according to Eurostat HICP data."
+  },
+  {
+   "valor": "1.0907",
+   "contexto": "EUR/USD exchange rate level recorded at the start of December 2026."
+  }
+ ],
+ "classes": [
+  {
+   "nome": "Equities",
+   "balanco": "mixed",
+   "leitura": "Technology stocks experienced regulatory turbulence and congressional testimony, while broader markets stabilized and corporate insiders increased share purchases."
+  },
+  {
+   "nome": "Government Bonds",
+   "balanco": "falling",
+   "leitura": "US Treasury prices fell as yields jumped higher, reflecting mounting borrowing costs and shifting rate expectations."
+  },
+  {
+   "nome": "Foreign Exchange",
+   "balanco": "mixed",
+   "leitura": "The EUR/USD exchange rate held relatively steady near 1.0907, while the Japanese yen weakened past 160 per dollar."
+  },
+  {
+   "nome": "Commodities",
+   "balanco": "steady",
+   "leitura": "Gold faced recovery challenges amid tightening policy risks and labor market uncertainty, alongside shifting oil market dynamics."
+  }
+ ],
+ "vigiar": [
+  "Upcoming monetary policy announcements and interest rate decisions from the Federal Reserve.",
+  "Official trade compliance updates and regulatory rulings regarding advanced semiconductor exports.",
+  "Japanese authorities' responses to ongoing yen depreciation past the 160 threshold.",
+  "Inflation prints and economic data releases across the euro area and Portugal."
+ ],
+ "days": 1,
+ "final": false,
+ "generatedAt": "2026-12-02T03:41:29.856Z"
+}
