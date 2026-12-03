@@ -1,0 +1,61 @@
+{
+ "auto": true,
+ "date": "2026-12-03",
+ "basedOn": "2026-12-03T08:20:34.268Z",
+ "generatedAt": "2026-12-03T08:20:46.436Z",
+ "resumo": "Markets navigate regulatory pressures on major technology firms and Middle Eastern energy tensions, while **remembering a legendary investing icon**.",
+ "classes": [
+  {
+   "nome": "Equities",
+   "tendencia": "mixed",
+   "forca": 2,
+   "leitura": "Tech shares pared losses following congressional testimony, while software earnings and UK pension allocations faced downward pressure.",
+   "a_favor": [
+    "Dow industrials rose for seven straight gains",
+    "Strong forecasts from certain data technology firms"
+   ],
+   "riscos": [
+    "Regulatory scrutiny and congressional hearings on chips",
+    "Weaker-than-expected forecasts from major software providers"
+   ],
+   "perfil": "Suits investors with a higher risk tolerance seeking long-term growth."
+  },
+  {
+   "nome": "Commodities",
+   "tendencia": "rising",
+   "forca": 2,
+   "leitura": "Oil prices face upward pressure as geopolitical conflicts escalate and shipowners resort to roundabout transport methods.",
+   "a_favor": [
+    "Middle Eastern supply infrastructure threats",
+    "Increased transit friction in the Strait of Hormuz"
+   ],
+   "riscos": [
+    "Potential retaliation impacting regional energy sites",
+    "Uncertainty around major energy project approvals"
+   ],
+   "perfil": "Suits tactical investors looking to hedge against inflation and geopolitical shocks."
+  },
+  {
+   "nome": "Fixed Income",
+   "tendencia": "steady",
+   "forca": 1,
+   "leitura": "Bond funds are increasingly integrating data technology and AI-related corporate debt into their holdings.",
+   "a_favor": [
+    "Growing share of tech and IT sector bonds",
+    "Steady demand for investment grade corporate debt"
+   ],
+   "riscos": [
+    "Sector concentration risks in tech-heavy indices",
+    "Vulnerability to broader corporate earnings shifts"
+   ],
+   "perfil": "Suits conservative investors seeking regular income with moderate risk."
+  }
+ ],
+ "temas": [
+  "Corporate governance and regulatory scrutiny",
+  "Geopolitical impacts on energy supply chains",
+  "Long-term value investing principles",
+  "Artificial intelligence integration in markets"
+ ],
+ "ai": true
+}
