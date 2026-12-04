@@ -1,87 +1,173 @@
 {
  "auto": true,
  "date": "2026-12-04",
- "basedOn": "2026-12-04T08:46:38.885Z",
- "generatedAt": "2026-12-04T08:46:56.746Z",
- "resumo": "Today's talk is mostly about **tech and stocks**. Rising: tech, bonds. Falling: stocks.",
+ "basedOn": "2026-12-04T22:45:09.018Z",
+ "generatedAt": "2026-12-04T22:45:14.075Z",
+ "resumo": "Today's talk is mostly about **stocks and tech**. Rising: tech. Falling: stocks, bonds, the economy.",
  "classes": [
+  {
+   "nome": "Ações",
+   "tendencia": "a descer",
+   "forca": 3,
+   "leitura": "30 stories today. Top one: US Stocks Tumble as AI-Trade Jitters Intensify, Nvidia Slides (Bloomberg).",
+   "a_favor": [
+    "Wall Street has a new name for its dotcom-bubble-bursting p…"
+   ],
+   "riscos": [
+    "US Stocks Tumble as AI-Trade Jitters Intensify, Nvidia Slid…"
+   ],
+   "perfil": "Long horizon and tolerance for temporary losses."
+  },
   {
    "nome": "Tecnologia",
    "tendencia": "a subir",
    "forca": 3,
-   "leitura": "28 stories today. Top one: Opinion | AI Will Make Medical Bills Even Higher (Wall Street Journal).",
+   "leitura": "18 stories today. Top one: Odds that Jensen Huang departs Nvidia again rise after congressional testimony (CNBC).",
    "a_favor": [
-    "Opinion | AI Will Make Medical Bills Even Higher"
+    "Odds that Jensen Huang departs Nvidia again rise after cong…"
    ],
    "riscos": [],
    "perfil": "Long horizon and tolerance for high volatility."
   },
   {
-   "nome": "Ações",
-   "tendencia": "a descer",
+   "nome": "Juros (bancos centrais)",
+   "tendencia": "misto",
    "forca": 3,
-   "leitura": "14 stories today. Top one: Stock Market News, Dec. 3, 2026: Bitcoin Slides on Worries AI Could Crack Crypto (Wall Street Journal).",
+   "leitura": "16 stories today. Top one: Despite Lackluster Job Gains, Fed Remains Focused on Inflation (New York Times).",
    "a_favor": [
-    "European shares slip on tech weakness, but set for weekly g…"
+    "Despite Lackluster Job Gains, Fed Remains Focused on Inflat…"
    ],
    "riscos": [
-    "Stock Market News, Dec. 3, 2026: Bitcoin Slides on Worries…"
+    "Surprise 6,000 fall in US jobs in November ahead of Fed rat…"
    ],
-   "perfil": "Long horizon and tolerance for temporary losses."
-  },
-  {
-   "nome": "Juros (bancos centrais)",
-   "tendencia": "estável",
-   "forca": 3,
-   "leitura": "14 stories today. Top one: She Brought Meta and Trump Together&#x2014;Just in Time for the Democratic Onslaught (Wall Street Journal).",
-   "a_favor": [],
-   "riscos": [],
    "perfil": "Affects everyone's deposits, loans and bonds."
   },
   {
-   "nome": "Economia",
+   "nome": "Depósitos e poupança",
    "tendencia": "estável",
    "forca": 2,
-   "leitura": "3 stories today. Top one: Is AI to blame for the graduate recession? (The Economist).",
+   "leitura": "5 stories today. Top one: Buffett's Legacy, Consumer Myths, Overnight Trading (Bloomberg).",
    "a_favor": [],
    "riscos": [],
-   "perfil": "Background for saving and investing decisions."
+   "perfil": "Emergency fund and short-term goals."
   },
   {
-   "nome": "Fundos",
-   "tendencia": "estável",
+   "nome": "Obrigações",
+   "tendencia": "a descer",
    "forca": 2,
-   "leitura": "3 stories today. Top one: Traders are placing multimillion-dollar bets on a year-end stock market melt-up, Susquehanna says (CNBC).",
+   "leitura": "4 stories today. Top one: Nvidia stock tumbles as new AI concerns spook investors (Financial Times).",
+   "a_favor": [
+    "10-year Treasury yield slides after unexpected November dec…"
+   ],
+   "riscos": [
+    "Nvidia stock tumbles as new AI concerns spook investors"
+   ],
+   "perfil": "Medium horizon and tolerance for price swings."
+  },
+  {
+   "nome": "Economia",
+   "tendencia": "a descer",
+   "forca": 2,
+   "leitura": "4 stories today. Top one: How a Falling Unemployment Rate Squares With a Drop in Hiring (New York Times).",
    "a_favor": [],
-   "riscos": [],
-   "perfil": "People who want to diversify with professional management."
+   "riscos": [
+    "How a Falling Unemployment Rate Squares With a Drop in Hiri…"
+   ],
+   "perfil": "Background for saving and investing decisions."
   },
   {
    "nome": "Matérias-primas",
    "tendencia": "estável",
-   "forca": 2,
-   "leitura": "3 stories today. Top one: Gold jumps almost 3% as bitcoin slides on latest encryption panic (CNBC).",
+   "forca": 1,
+   "leitura": "2 stories today. Top one: Trump Loses Bid to Sell Seized Oil Tanker in Sanctions Blow (Bloomberg).",
    "a_favor": [],
    "riscos": [],
    "perfil": "A small slice of a portfolio, for diversification only."
-  },
-  {
-   "nome": "Obrigações",
-   "tendencia": "a subir",
-   "forca": 1,
-   "leitura": "2 stories today. Top one: French government bonds rally on Lisnard polling surge (Financial Times).",
-   "a_favor": [
-    "French government bonds rally on Lisnard polling surge"
-   ],
-   "riscos": [],
-   "perfil": "Medium horizon and tolerance for price swings."
   }
  ],
  "temas": [
-  "Concentration: the risk of betting on one sector",
   "Volatility is not the same as losing money",
+  "Concentration: the risk of betting on one sector",
   "What the ECB does and why it touches your money"
  ],
+ "pack": {
+  "carousel": {
+   "title": "Why tech stocks are **sliding** today",
+   "slides": [
+    {
+     "kind": "hook",
+     "h": "Why US **stocks** are tumbling",
+     "big": "",
+     "t": ""
+    },
+    {
+     "kind": "stat",
+     "h": "Inflation sits at this **rate**",
+     "big": "3.7%",
+     "t": "Euro area annual inflation recorded at three point seven percent in November."
+    },
+    {
+     "kind": "point",
+     "h": "Tech jitters hit the **market**",
+     "big": "",
+     "t": "Shares fell sharply as investors grew nervous about artificial intelligence trade valuations."
+    },
+    {
+     "kind": "myth",
+     "h": "\"Tech stocks only go **up**\"",
+     "big": "",
+     "t": "Markets move in cycles and tech sectors face regular valuation checks."
+    },
+    {
+     "kind": "point",
+     "h": "What this means for **you**",
+     "big": "",
+     "t": "Broad diversification protects your portfolio when specific sectors experience sudden downward pressure."
+    },
+    {
+     "kind": "cta",
+     "h": "Share this with a **friend**",
+     "big": "",
+     "t": "Follow PaperMint for fresh financial news daily."
+    }
+   ]
+  },
+  "linkedin": "US stocks tumbled today as artificial intelligence trade jitters intensified and major tech names slid. Markets also reacted to recent payrolls data, reminding investors that equities experience natural volatility.\n\nMeanwhile, euro area inflation stands at 3.7%, keeping the broader economic backdrop firmly in focus for savers and market watchers alike.\n\nFor everyday investors, days like this are a useful reminder why diversification matters. Chasing single hot sectors can be thrilling on the way up, but a balanced portfolio helps smooth out the bumps when sentiment shifts.\n\n#PaperMint #Investing #StockMarket",
+  "reel": {
+   "hook": "Why did US stocks just take a tumble?",
+   "script": [
+    "US markets slid today.",
+    "Tech stocks fell amid AI jitters.",
+    "Euro area inflation is at 3.7%.",
+    "Diversification protects your savings.",
+    "Follow PaperMint for daily finance news."
+   ],
+   "caption": "US stocks tumbled today as tech shares slid and AI jitters grew. Here is what you need to know for your portfolio."
+  },
+  "faq": [
+   {
+    "q": "Why did US stocks fall today?",
+    "a": "Equities slid due to intensifying artificial intelligence trade jitters and weaker payrolls data. Major technology companies faced downward pressure."
+   },
+   {
+    "q": "What is the current euro area inflation rate?",
+    "a": "Euro area annual inflation was recorded at 3.7 percent in November. Central banks monitor these figures closely."
+   },
+   {
+    "q": "How does inflation affect my savings?",
+    "a": "Higher inflation reduces the purchasing power of cash over time. Savers often look for accounts that offer competitive returns to offset this."
+   },
+   {
+    "q": "Why should I diversify my portfolio?",
+    "a": "Diversification spreads your money across different assets. This helps reduce risk when one specific sector experiences a downturn."
+   },
+   {
+    "q": "Where does PaperMint get its data?",
+    "a": "Our indicators come from official sources including Eurostat and the European Central Bank. We present them clearly without jargon."
+   }
+  ],
+  "generatedAt": "2026-12-04T22:46:18.660Z"
+ },
  "brief": {
   "one_liner": "Central banks hold their ground while tech titans face a bruising week on Capitol Hill and crypto takes a tumble.",
   "number": {
@@ -120,83 +206,5 @@
   ],
   "basedOn": "2026-12-04T08:46:38.885Z",
   "generatedAt": "2026-12-04T08:47:03.794Z"
- },
- "pack": {
-  "carousel": {
-   "title": "Why old-school gold is shining again",
-   "slides": [
-    {
-     "kind": "hook",
-     "h": "Why **gold** is beating **crypto**",
-     "big": "",
-     "t": ""
-    },
-    {
-     "kind": "stat",
-     "h": "Safe havens get a **boost**",
-     "big": "3%",
-     "t": "Gold prices jumped nearly three percent as investors fled digital tokens."
-    },
-    {
-     "kind": "point",
-     "h": "Tech security sparks market **panic**",
-     "big": "",
-     "t": "Fears over encryption flaws hit digital assets hard this week."
-    },
-    {
-     "kind": "myth",
-     "h": "\"Tech is always the safest bet\"",
-     "big": "",
-     "t": "Even major digital assets can stumble when security concerns grow."
-    },
-    {
-     "kind": "point",
-     "h": "What this means for **you**",
-     "big": "",
-     "t": "Diversification protects your savings when one market sector takes a hit."
-    },
-    {
-     "kind": "cta",
-     "h": "Save this and **follow** us",
-     "big": "",
-     "t": "Never miss our daily fresh financial news updates."
-    }
-   ]
-  },
-  "linkedin": "Markets have had an eventful week, reminding us all why balance in our portfolios matters so much. While gold prices jumped nearly 3% as investors sought safe havens, bitcoin hit a two-year low following fresh concerns over encryption security and emerging AI threats. \n\nMeanwhile, in global monetary news, India's central bank surprised analysts with a chunky 50 basis point rate hike after inflation hit 6.09% in October. Back in Europe, current indicators show Portuguese inflation at 3.4% with the ECB deposit rate holding at 2.5%.\n\nThese shifts are a timely reminder that speculative assets can be bumpy rides. When one corner of the market sneezes, traditional assets often catch the inflows. \n\nHow does your portfolio handle market shifts? Let us know below.\n\n#FinancialLiteracy #Investing #PaperMint",
-  "reel": {
-   "hook": "Why did gold just jump while crypto crashed?",
-   "script": [
-    "Gold prices just jumped nearly three percent.",
-    "At the same time, bitcoin hit a two year low.",
-    "Why? Panic over encryption security and AI threats.",
-    "It is a classic reminder of why we diversify.",
-    "Follow PaperMint for daily finance news made simple."
-   ],
-   "caption": "Gold sparkles while crypto stumbles on security fears. Here is why diversification matters for everyday savers."
-  },
-  "faq": [
-   {
-    "q": "Why did gold prices jump recently?",
-    "a": "Gold prices rose nearly three percent as investors moved money out of digital assets and into traditional safe havens. This shift followed security concerns regarding current encryption systems."
-   },
-   {
-    "q": "Why did bitcoin hit a two-year low?",
-    "a": "Bitcoin dropped sharply due to investor panic over emerging artificial intelligence threats to cryptography. Organisations have been urged to update their encryption systems quickly."
-   },
-   {
-    "q": "What is happening with inflation in Portugal?",
-    "a": "Portugal's inflation rate stands at 3.4 percent as of November 2026 according to Eurostat data. The twelve-month average inflation rate is sitting at 3 percent."
-   },
-   {
-    "q": "What is the current ECB deposit rate?",
-    "a": "The European Central Bank deposit rate is currently 2.5 percent, a level it has maintained since September 2026."
-   },
-   {
-    "q": "Why did India raise interest rates?",
-    "a": "India's central bank raised rates by 50 basis points after retail inflation in the country hit 6.09 percent in October, prompting policymakers to cool economic growth."
-   }
-  ],
-  "generatedAt": "2026-12-04T08:47:11.936Z"
  }
 }
