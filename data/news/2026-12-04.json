@@ -1,0 +1,824 @@
+{
+ "date": "2026-12-04",
+ "items": [
+  {
+   "source": "Financial Times",
+   "category": "Mercados",
+   "published": "3 Dec",
+   "title": "Warren Buffett: Great guy or PR genius?",
+   "summary": "How important was integrity, or the appearance of it, to Berkshire Hathaway’s success?",
+   "url": "https://www.ft.com/content/0d49efac-756e-455a-a6cc-fa7eaa71932f?syn-25a6b1a6=1"
+  },
+  {
+   "source": "Financial Times",
+   "category": "Mercados",
+   "published": "3 Dec",
+   "title": "BP earmarks $6bn for outstanding Deepwater Horizon claims",
+   "summary": "UK oil major seeks to draw line under deadly accident that was one of industry’s worst ever environmental disasters",
+   "url": "https://www.ft.com/content/6d63978d-d57e-4a5b-b154-3ffd97f4dc40?syn-25a6b1a6=1"
+  },
+  {
+   "source": "Financial Times",
+   "category": "Obrigações",
+   "published": "3 Dec",
+   "title": "French government bonds rally on Lisnard polling surge",
+   "summary": "Emergence of rightwing presidential hopeful sparks investor hopes of avoiding Le Pen-Mélenchon run-off",
+   "url": "https://www.ft.com/content/049e215d-8e78-48dd-80e4-b99c46525a50?syn-25a6b1a6=1"
+  },
+  {
+   "source": "Wall Street Journal",
+   "category": "Bolsa",
+   "published": "3 Dec",
+   "title": "Stock Market News, Dec. 3, 2026: Bitcoin Slides on Worries AI Could Crack Crypto",
+   "summary": "Stocks mixed; Nvidia shares slip as Jensen Huang testifies",
+   "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-03-2026?mod=rss_markets_main"
+  },
+  {
+   "source": "Wall Street Journal",
+   "category": "Bolsa",
+   "published": "4 Dec",
+   "title": "Buffett Kept Activists at Bay. Now Berkshire&#x2019;s Board Is Bracing for New Threats.",
+   "summary": "CEO Greg Abel faces investors far less tolerant of what makes Berkshire different&#x2014;and far more willing to share those views when the stock underperforms.",
+   "url": "https://www.wsj.com/articles/warren-buffett-greg-abel-board-activist-investors-d57d937f?mod=rss_markets_main"
+  },
+  {
+   "source": "Wall Street Journal",
+   "category": "Mercados",
+   "published": "3 Dec",
+   "title": "AI Is Threatening to Swallow the Crypto Trade",
+   "summary": "A new warning about cryptography threats marks the latest blow for bitcoin, which had already lost luster among traders.",
+   "url": "https://www.wsj.com/finance/currencies/ai-is-threatening-to-swallow-the-crypto-trade-b7b83c8e?mod=rss_markets_main"
+  },
+  {
+   "source": "Wall Street Journal",
+   "category": "Mercados",
+   "published": "3 Dec",
+   "title": "Jensen Huang Faces Tough Questions",
+   "summary": "Plus, crypto gets slammed while cybersecurity plays rally.",
+   "url": "https://www.wsj.com/finance/stocks/jensen-huang-faces-tough-questions-dbbcefdd?mod=rss_markets_main"
+  },
+  {
+   "source": "Wall Street Journal",
+   "category": "Bolsa",
+   "published": "3 Dec",
+   "title": "Wealthfront Aims to Make a Popular Tax-Saving Trade More Mainstream",
+   "summary": "The tax-aware long-short strategy has grown into a nearly $200 billion industry as investors try to harvest stock-market gains without all the taxes",
+   "url": "https://www.wsj.com/finance/investing/wealthfront-aims-to-make-a-popular-tax-saving-trade-more-mainstream-58b0b4e9?mod=rss_markets_main"
+  },
+  {
+   "source": "Wall Street Journal",
+   "category": "Bolsa",
+   "published": "3 Dec",
+   "title": "How Well Did You Follow the Stock Market This Year? Take Our Quiz",
+   "summary": "Trillion-dollar companies and tech-stock tumult helped define markets so far in 2026. Let&#x2019;s see how well you&#x2019;ve kept up.",
+   "url": "https://www.wsj.com/finance/stocks/stock-market-2026-quiz-f3ac090e?mod=rss_markets_main"
+  },
+  {
+   "source": "Wall Street Journal",
+   "category": "Obrigações",
+   "published": "3 Dec",
+   "title": "Senate Committee Heaps Pressure on UBS Over Nazi Accounts",
+   "summary": "The calls for greater Treasury oversight come as the Swiss banking giant increasingly looks to the U.S. for growth.",
+   "url": "https://www.wsj.com/finance/banking/senate-committee-heaps-pressure-on-ubs-over-nazi-accounts-e3815616?mod=rss_markets_main"
+  },
+  {
+   "source": "Wall Street Journal",
+   "category": "Mercados",
+   "published": "3 Dec",
+   "title": "Medicare for All Is a Ways Off. Health Insurers Have a More Immediate Problem.",
+   "summary": "The bigger risk for investors is a steady, bipartisan push to squeeze insurers.",
+   "url": "https://www.wsj.com/finance/medicare-for-all-is-a-ways-off-health-insurers-have-a-more-immediate-problem-7135b0aa?mod=rss_markets_main"
+  },
+  {
+   "source": "Wall Street Journal",
+   "category": "Bolsa",
+   "published": "3 Dec",
+   "title": "Financial Services Roundup: Market Talk",
+   "summary": "Find insight on MA Financial, Coinbase, Saudi and Qatari stocks and more in the latest Market Talks covering Financial Services.",
+   "url": "https://www.wsj.com/business/financial-services-roundup-market-talk-a2cce236?mod=rss_markets_main"
+  },
+  {
+   "source": "Wall Street Journal",
+   "category": "Poupança",
+   "published": "3 Dec",
+   "title": "TD Bank Dividend Lifted as Quarterly Earnings Climb",
+   "summary": "Toronto-Dominion Bank is lifting its dividend payout for a second time this year as the Canadian lender chases greater efficiencies and cost savings and leans into artificial intelligence.",
+   "url": "https://www.wsj.com/finance/banking/td-bank-dividend-lifted-as-quarterly-earnings-climb-c392663b?mod=rss_markets_main"
+  },
+  {
+   "source": "Wall Street Journal",
+   "category": "Tecnologia",
+   "published": "4 Dec",
+   "title": "The Day Jensen Huang&#x2019;s Master of the Universe Image Crumbled on Capitol Hill",
+   "summary": "Senators pressed the Nvidia CEO over conflicting realities between his famously hands-on management style and his testimony about compliance and security.",
+   "url": "https://www.wsj.com/business/the-day-jensen-huangs-master-of-the-universe-image-crumbled-on-capitol-hill-0b47b6c5?mod=rss_Technology"
+  },
+  {
+   "source": "Wall Street Journal",
+   "category": "Mercados",
+   "published": "4 Dec",
+   "title": "Bitcoin Falls on Mounting Encryption Security Concerns",
+   "summary": "Bitcoin continued to tumble on growing concerns over the security of the cryptography underpinning digital assets.",
+   "url": "https://www.wsj.com/finance/currencies/bitcoin-falls-on-mounting-encryption-security-concerns-cdb50de3?mod=rss_Technology"
+  },
+  {
+   "source": "Wall Street Journal",
+   "category": "Tecnologia",
+   "published": "3 Dec",
+   "title": "DeepSeek Could Limit Its Most Powerful Models, Citing Cyberattacks",
+   "summary": "The Chinese AI company may not release its most advanced artificial intelligence models as open-weight, citing cyber offenses, chemical or biological risks, harmful manipulation, and loss of control.",
+   "url": "https://www.wsj.com/tech/ai/deepseek-could-limit-its-most-powerful-models-citing-cyberattacks-7ba7c756?mod=rss_Technology"
+  },
+  {
+   "source": "Wall Street Journal",
+   "category": "Tecnologia",
+   "published": "3 Dec",
+   "title": "Mistral Targets Automotive Sector With New AI Crash-Prediction Model",
+   "summary": "Mistral plans to release a new artificial-intelligence model that it said could predict in seconds how cars deform after a crash to help engineers develop safer vehicles.",
+   "url": "https://www.wsj.com/tech/ai/mistral-targets-automotive-sector-with-new-ai-crash-prediction-model-aebf3d84?mod=rss_Technology"
+  },
+  {
+   "source": "Wall Street Journal",
+   "category": "Tecnologia",
+   "published": "3 Dec",
+   "title": "Takeaways From Day Two of Clashing Nvidia Testimonies on Capitol Hill",
+   "summary": "Top lawmakers said the company&#x2019;s general counsel contradicted Jensen Huang ahead of the CEO&#x2019;s public hearing Thursday.",
+   "url": "https://www.wsj.com/politics/national-security/takeaways-from-day-two-of-clashing-nvidia-testimonies-on-capitol-hill-36724e1f?mod=rss_Technology"
+  },
+  {
+   "source": "Wall Street Journal",
+   "category": "Tecnologia",
+   "published": "3 Dec",
+   "title": "NSA, Tech Giants Urge Immediate Action Over Encryption Threat",
+   "summary": "The warning to government agencies and businesses follows private disclosures from AI companies.",
+   "url": "https://www.wsj.com/tech/ai/nsa-urges-immediate-cryptographic-upgrade-citing-ai-and-quantum-advances-da78cdfc?mod=rss_Technology"
+  },
+  {
+   "source": "Wall Street Journal",
+   "category": "Tecnologia",
+   "published": "3 Dec",
+   "title": "Opinion | AI Will Make Medical Bills Even Higher",
+   "summary": "It could cut costs, but without competition the incentive is to use it to maximize patient revenue.",
+   "url": "https://www.wsj.com/opinion/ai-will-make-medical-bills-even-higher-c573d9fa?mod=rss_Technology"
+  },
+  {
+   "source": "Wall Street Journal",
+   "category": "Tecnologia",
+   "published": "3 Dec",
+   "title": "Opinion | Use AI to Fix Vulnerabilities",
+   "summary": "Let businesses compete with one another to find weak points in our infrastructure using technology.",
+   "url": "https://www.wsj.com/opinion/use-ai-to-fix-vulnerabilities-f7c0ae66?mod=rss_Technology"
+  },
+  {
+   "source": "Wall Street Journal",
+   "category": "Tecnologia",
+   "published": "3 Dec",
+   "title": "Jensen Huang Makes Surprise Appearance at Nvidia Conference a Day Before Senate Hearing",
+   "summary": "The company&#x2019;s general counsel briefed House members, with a lawmaker saying the attorney&#x2019;s account of events differed from Huang&#x2019;s, raising questions about the Nvidia CEO&#x2019;s",
+   "url": "https://www.wsj.com/politics/national-security/nvidias-general-counsel-briefs-lawmakers-on-chip-smuggling-allegations-67f9f272?mod=rss_Technology"
+  },
+  {
+   "source": "Wall Street Journal",
+   "category": "Banca central",
+   "published": "3 Dec",
+   "title": "She Brought Meta and Trump Together&#x2014;Just in Time for the Democratic Onslaught",
+   "summary": "Dina Powell McCormick helped Mark Zuckerberg win the president&#x2019;s favor, but the company now faces a Congress wary of AI.",
+   "url": "https://www.wsj.com/tech/dina-powell-mccormick-meta-trump-zuckerberg-ai-d5984bdc?mod=rss_Technology"
+  },
+  {
+   "source": "The Economist",
+   "category": "Economia",
+   "published": "3 Dec",
+   "title": "Is AI to blame for the graduate recession?",
+   "summary": "Trouble may have started with Zoom, not ChatGPT",
+   "url": "https://www.economist.com/finance-and-economics/2026/12/03/is-ai-to-blame-for-the-graduate-recession"
+  },
+  {
+   "source": "The Economist",
+   "category": "Mercados",
+   "published": "3 Dec",
+   "title": "Is OPEC about to implode?",
+   "summary": "Months after the Emirati exit, Iraq is questioning the value of the cartel",
+   "url": "https://www.economist.com/finance-and-economics/2026/12/03/is-opec-about-to-implode"
+  },
+  {
+   "source": "The Economist",
+   "category": "Mercados",
+   "published": "3 Dec",
+   "title": "Diversifying supply chains is hard—just ask Europe",
+   "summary": "The EU is trying to reduce its economic dependencies on China",
+   "url": "https://www.economist.com/finance-and-economics/2026/12/03/diversifying-supply-chains-is-hard-just-ask-europe"
+  },
+  {
+   "source": "The Economist",
+   "category": "Mercados",
+   "published": "2 Dec",
+   "title": "Unpacking Warren Buffett’s remarkable record",
+   "summary": "He knew what to value. Usually, the market came to agree",
+   "url": "https://www.economist.com/finance-and-economics/2026/12/02/unpacking-warren-buffetts-remarkable-record"
+  },
+  {
+   "source": "CNBC",
+   "category": "Tecnologia",
+   "published": "3 Dec",
+   "title": "‘You sold out your country’: Six takeaways from the Nvidia CEO’s Senate hearing",
+   "summary": "Huang received harsh treatment from senators of both parties, even as Trump chimed in from Truth Social to praise the Nvidia CEO and push back on Democrats.",
+   "url": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html"
+  },
+  {
+   "source": "CNBC",
+   "category": "Mercados",
+   "published": "4 Dec",
+   "title": "U.S. soldiers' accounts reportedly dispute Army findings on deadly Iranian drone strike in Kuwait",
+   "summary": "U.S. soldiers who survived Iranian attacks described poor military defense and chaotic medical response, contrasting with the Army's claim it did all it could.",
+   "url": "https://www.cnbc.com/2026/12/04/iran-war-trump-hormuz-oil-.html"
+  },
+  {
+   "source": "CNBC",
+   "category": "Mercados",
+   "published": "4 Dec",
+   "title": "Top Chinese golf courses shut abruptly in 'biggest scale' crackdown",
+   "summary": "Golf has long had a tenuous relationship with Beijing, which has sought to build international champions while restricting golf course development.",
+   "url": "https://www.cnbc.com/2026/12/04/china-golf-course-shutdown.html"
+  },
+  {
+   "source": "CNBC",
+   "category": "Mercados",
+   "published": "4 Dec",
+   "title": "A piracy ring nabbed nearly $13 million in crypto from streaming ads. Its leader got 10 years in prison",
+   "summary": "The leader of a Vietnamese streaming piracy ring was sentenced to 10 years in prison after taking in nearly $13 million in USDT, or Tether, for seven years.",
+   "url": "https://www.cnbc.com/2026/12/04/hianime-piracy-vietnam-sentence.html"
+  },
+  {
+   "source": "CNBC",
+   "category": "Inflação",
+   "published": "4 Dec",
+   "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
+   "summary": "India's retail inflation in October reached 6.09%, and several economists expect it to remain elevated at this level till mid-2027.",
+   "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html"
+  },
+  {
+   "source": "CNBC",
+   "category": "Banca central",
+   "published": "3 Dec",
+   "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
+   "summary": "Trump said the pair discussed the economy and the labor market.",
+   "url": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html"
+  },
+  {
+   "source": "CNBC",
+   "category": "Fundos",
+   "published": "4 Dec",
+   "title": "Traders are placing multimillion-dollar bets on a year-end stock market melt-up, Susquehanna says",
+   "summary": "Options traders are piling into bullish bets on U.S. equities, positioning for a year-end rally as underinvested hedge funds may scramble to catch up.",
+   "url": "https://www.cnbc.com/2026/12/04/traders-bets-stock-market-gains-susquehanna.html"
+  },
+  {
+   "source": "CNBC",
+   "category": "Mercados",
+   "published": "3 Dec",
+   "title": "Modi’s push to redraw India's electoral map gets parliamentary approval as rivals warn of power grab",
+   "summary": "Modi says delimitation bills will ensure \"greater say for women in the decision-making process\" and \"ensure a greater canvas for fulfilling the aspirations of a rising India.\"",
+   "url": "https://www.cnbc.com/2026/12/03/india-modi-democracy-parliament-expansion.html"
+  },
+  {
+   "source": "CNBC",
+   "category": "Mercados",
+   "published": "4 Dec",
+   "title": "How much data is too much? Inside Max Verstappen's data-driven approach to Formula 1",
+   "summary": "Max Verstappen told CNBC how he balances data, experience and instinct as Formula 1 teams process ever growing amounts of information.",
+   "url": "https://www.cnbc.com/2026/12/04/max-verstappen-f1-data-driven-ai.html"
+  },
+  {
+   "source": "CNBC",
+   "category": "Tecnologia",
+   "published": "3 Dec",
+   "title": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
+   "summary": "Nvidia chips were used to train an Iranian-owned satellite's AI, according to documents reviewed by CNBC. The satellite targeted U.S. military bases.",
+   "url": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html"
+  },
+  {
+   "source": "CNBC",
+   "category": "Mercados",
+   "published": "4 Dec",
+   "title": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
+   "summary": "Foundation CEO Sankaet Pathak fired co-founder Mike LeBlanc after LeBlanc pressed him to repay a $4.6 million loan the startup made to Pathak, sources told CNBC.",
+   "url": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html"
+  },
+  {
+   "source": "CNBC",
+   "category": "Mercados",
+   "published": "3 Dec",
+   "title": "Regulator wants to rein in prediction markets' incentive programs, marketing practices",
+   "summary": "It’s the latest move by the Commodity Futures Trading Commission to rein in prediction markets, even as it supports the industry’s growth.",
+   "url": "https://www.cnbc.com/2026/12/03/cftc-prediction-markets-incentives-marketing.html"
+  },
+  {
+   "source": "CNBC",
+   "category": "Mercados",
+   "published": "3 Dec",
+   "title": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
+   "summary": "Gold rallied Thursday as bitcoin slid with investors weighing fresh warnings regarding security risks surrounding encryption systems.",
+   "url": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html"
+  },
+  {
+   "source": "CNBC",
+   "category": "Mercados",
+   "published": "3 Dec",
+   "title": "Major crypto political donors lend Trump Media $450 million to help repay debt",
+   "summary": "Coinbase and Blockchain.com collectively lent Trump Media $450 million through affiliates to help repay debt tied to its bitcoin bet.",
+   "url": "https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html"
+  },
+  {
+   "source": "CNBC",
+   "category": "Bolsa",
+   "published": "3 Dec",
+   "title": "Bitcoin vs. AI: Inside the high-stakes competition for capital",
+   "summary": "Bitcoin's latest bear market may reflect a broader dynamic underway on Wall Street.",
+   "url": "https://www.cnbc.com/2026/12/03/bitcoin-vs-ai-inside-the-high-stakes-competition-for-capital.html"
+  },
+  {
+   "source": "MarketWatch",
+   "category": "Fundos",
+   "published": "4 Dec",
+   "title": "Nvidia&#x2019;s stock is &#x2018;attractive,&#x2019; and SK Hynix isn&#x2019;t headed for the collapse markets are pricing in, says early AI investor",
+   "summary": "Stephen Yiu is still betting on AI infrastructure stocks in his Blue Whale Growth Fund, even as the market and investors have wobbled.",
+   "url": "https://www.marketwatch.com/story/nvidias-stock-is-attractive-and-sk-hynix-isnt-headed-for-the-collapse-markets-are-pricing-in-says-early-ai-investor-ad22a31e?mod=mw_rss_topstories"
+  },
+  {
+   "source": "MarketWatch",
+   "category": "Bolsa",
+   "published": "4 Dec",
+   "title": "Anthropic is getting fast-tracked into the Nasdaq-100 just weeks after its market debut",
+   "summary": "Anthropic&#x2019;s stock has been on a tear, and index inclusion is the latest bit of good news for investors.",
+   "url": "https://www.marketwatch.com/story/anthropic-is-getting-fast-tracked-into-the-nasdaq-100-just-weeks-after-its-market-debut-f235a13e?mod=mw_rss_topstories"
+  },
+  {
+   "source": "MarketWatch",
+   "category": "Mercados",
+   "published": "4 Dec",
+   "title": "&#x2018;I&#x2019;m appalled&#x2019;: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
+   "summary": "&#x201c;The paucity of her personal details makes it impossible to stand in judgment.&#x201d;",
+   "url": "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b?mod=mw_rss_topstories"
+  },
+  {
+   "source": "MarketWatch",
+   "category": "Mercados",
+   "published": "4 Dec",
+   "title": "Warren Buffett found 3 &#x2018;magic beans&#x2019; to grow your wealth. I find them invaluable.",
+   "summary": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.",
+   "url": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories"
+  },
+  {
+   "source": "MarketWatch",
+   "category": "Bolsa",
+   "published": "4 Dec",
+   "title": "Nvidia&#x2019;s Jensen Huang is under fire and AI volatility is rising. Here&#x2019;s how exposed the S&P 500 really is.",
+   "summary": "Roughly $4 out of every $10 in the S&P 500 is riding directly on the AI buildout, according to one estimate",
+   "url": "https://www.marketwatch.com/story/nvidias-jensen-huang-is-battling-to-defend-his-stewardship-over-the-ai-ecosystem-and-heres-how-exposed-the-s-p-500-really-is-d5330984?mod=mw_rss_topstories"
+  },
+  {
+   "source": "MarketWatch",
+   "category": "Mercados",
+   "published": "3 Dec",
+   "title": "Tesla&#x2019;s annual meeting covers everything under the sun &#x2014; except what investors care about most",
+   "summary": "Elon Musk discusses robot hands, &#x201c;magic cats&#x201d; and the Cybercab, but the company doesn&#x2019;t share much new detail on SpaceX merger prospects.",
+   "url": "https://www.marketwatch.com/story/teslas-annual-meeting-covers-everything-under-the-sun-except-what-investors-care-about-most-867e9c4c?mod=mw_rss_topstories"
+  },
+  {
+   "source": "MarketWatch",
+   "category": "Mercados",
+   "published": "3 Dec",
+   "title": "&#x2018;It was 8 years of torture&#x2019;: My sister emptied my parents&#x2019; $1.8 million estate. She did it so easily.",
+   "summary": "&#x201c;She had unmonitored access to their entire estate but denied taking anything.&#x201d;",
+   "url": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories"
+  },
+  {
+   "source": "MarketWatch",
+   "category": "Mercados",
+   "published": "3 Dec",
+   "title": "I used air miles to purchase flights for my partner and me. He insists that&#x2019;s free money. Who&#x2019;s right?",
+   "summary": "&#x201c;Since I didn&#x2019;t spend any real money on the flights, he said I should split the rest of the trip&#x2019;s costs with him 50/50.&#x201d;",
+   "url": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories"
+  },
+  {
+   "source": "MarketWatch",
+   "category": "Mercados",
+   "published": "3 Dec",
+   "title": "GameStop is auctioning off &#x2018;the most important videogame collection in history&#x2019; &#x2014;&#xa0;and critics are angry",
+   "summary": "GameStop has put a vast collection of consoles, games and other gear up for auction on eBay. As bids reach $100 million, some fans say the collection belongs in a museum instead.",
+   "url": "https://www.marketwatch.com/story/gamestop-is-auctioning-off-the-most-important-videogame-collection-in-history-and-critics-are-angry-e4ffabf0?mod=mw_rss_topstories"
+  },
+  {
+   "source": "MarketWatch",
+   "category": "Tecnologia",
+   "published": "3 Dec",
+   "title": "Hackers could steal your data and unlock it years later &#x2014; unless a Y2K-style tech overhaul happens",
+   "summary": "AI is coming for encryption, and the fix will be costly.",
+   "url": "https://www.marketwatch.com/story/hackers-could-steal-your-data-and-unlock-it-years-later-unless-a-y2k-style-tech-overhaul-takes-place-d82e094e?mod=mw_rss_topstories"
+  },
+  {
+   "source": "BBC",
+   "category": "Tecnologia",
+   "published": "4 Dec",
+   "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+   "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
+   "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "source": "BBC",
+   "category": "Tecnologia",
+   "published": "3 Dec",
+   "title": "The biggest revelations of Jensen Huang's week in Washington",
+   "summary": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
+   "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "source": "BBC",
+   "category": "Mercados",
+   "published": "4 Dec",
+   "title": "Bitcoin hits two-year low over AI encryption fears",
+   "summary": "Some of the world's biggest tech firms have urged organisations to update their encryption systems.",
+   "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "source": "BBC",
+   "category": "Economia",
+   "published": "4 Dec",
+   "title": "Who are the winners and losers from the Scottish Budget?",
+   "summary": "BBC Verify has examined what we know about how the Scottish Budget is likely to affect different groups across the country.",
+   "url": "https://www.bbc.co.uk/news/articles/cm868vjl9502o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "source": "BBC",
+   "category": "Tecnologia",
+   "published": "3 Dec",
+   "title": "Tech companies issue urgent call for advanced security over AI threat",
+   "summary": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
+   "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "source": "BBC",
+   "category": "Economia",
+   "published": "3 Dec",
+   "title": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
+   "summary": "The revelation came from Democratic congressman Gregory Meeks ahead of more testimony on Thursday by Jensen Huang.",
+   "url": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "source": "BBC",
+   "category": "Tecnologia",
+   "published": "3 Dec",
+   "title": "Huang's Nvidia comeback sends troubling message to women, tech leaders say",
+   "summary": "The tech boss returned to lead Nvidia again on 23 November, after being forced to resign last month.",
+   "url": "https://www.bbc.co.uk/news/articles/cr62pdz2d67eo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "source": "BBC",
+   "category": "Mercados",
+   "published": "2 Dec",
+   "title": "Decision on Rosebank oil field likely to be pushed into next year",
+   "summary": "The debate over whether to approve the oil field is proving to be highly divisive among Labour MPs.",
+   "url": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "source": "BBC",
+   "category": "Fundos",
+   "published": "3 Dec",
+   "title": "Licence fee decision will be made with cost of living in mind, PM says",
+   "summary": "Andy Burnham's comments come after speculation that streaming subscribers may be made to pay a levy to fund the BBC.",
+   "url": "https://www.bbc.co.uk/news/articles/c61wrz3njvlgo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "source": "New York Times",
+   "category": "Tecnologia",
+   "published": "4 Dec",
+   "title": "Takeaways From a Contentious Senate Hearing With Jensen Huang, Nvidia’s CEO",
+   "summary": "For about three hours, the questioning of the Nvidia chief executive was fierce. “You don’t have credibility here,” one senator told him.",
+   "url": "https://www.nytimes.com/2026/12/03/business/jensen-huang-senate-hearing-takeaways.html"
+  },
+  {
+   "source": "New York Times",
+   "category": "Banca central",
+   "published": "4 Dec",
+   "title": "Trump Said Fed Chairman Called Him to Laud Strong Economy",
+   "summary": "The Federal Reserve is expected to raise interest rates next week, despite President Trump’s ongoing push for lower borrowing costs.",
+   "url": "https://www.nytimes.com/2026/12/03/business/economy/president-trump-federal-reserve.html"
+  },
+  {
+   "source": "New York Times",
+   "category": "Tecnologia",
+   "published": "3 Dec",
+   "title": "Jensen Huang Grilled About Affair With Alice Huang in Senate Testimony",
+   "summary": "The chief executive of Nvidia revealed new details about his relationship with Alice Huang, whom U.S. officials believe to be an asset for Chinese intelligence.",
+   "url": "https://www.nytimes.com/2026/12/03/business/jensen-huang-alice-huang-senate-hearing.html"
+  },
+  {
+   "source": "New York Times",
+   "category": "Mercados",
+   "published": "3 Dec",
+   "title": "Saudi Arabia Battles for Its Economy as Houthis Hit Oil and Financial Targets",
+   "summary": "The kingdom started the year optimistic for bumper growth and gains in diversifying beyond energy. Two wars have instead brought economic contraction and uncertainty.",
+   "url": "https://www.nytimes.com/2026/12/03/business/saudi-arabia-war-economy.html"
+  },
+  {
+   "source": "New York Times",
+   "category": "Tecnologia",
+   "published": "3 Dec",
+   "title": "Republicans Unleash on Nvidia CEO Jensen Huang, Deepening a Rift With Trump",
+   "summary": "The harsh questioning of Jensen Huang, the Nvidia chief, and demand for answers from Howard Lutnick, the commerce secretary, were a sharp break with the president.",
+   "url": "https://www.nytimes.com/2026/12/03/business/nvidia-ceo-jensen-huang-gop-trump.html"
+  },
+  {
+   "source": "New York Times",
+   "category": "Tecnologia",
+   "published": "3 Dec",
+   "title": "A Timeline of Jensen Huang’s Exit and Return as Nvidia CEO",
+   "summary": "In a matter of weeks, Jensen Huang left and returned to the chip company.",
+   "url": "https://www.nytimes.com/2026/12/03/business/nvidia-ceo-jensen-huang-return-timeline.html"
+  },
+  {
+   "source": "New York Times",
+   "category": "Tecnologia",
+   "published": "3 Dec",
+   "title": "Nvidia’s general counsel suggests Chinese military companies helped shape U.S. chip rules, lawmakers say.",
+   "summary": "",
+   "url": "https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress/nvidias-general-counsel-suggests-chinese-military-companies-helped-shape-us-chip-rules-lawmakers-say"
+  },
+  {
+   "source": "New York Times",
+   "category": "Tecnologia",
+   "published": "3 Dec",
+   "title": "Nvidia’s top lawyer suggests Huang had more knowledge about Megaspeed, House lawmakers say.",
+   "summary": "",
+   "url": "https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress/nvidias-top-lawyer-suggests-huang-had-more-knowledge-about-megaspeed-house-lawmakers-say"
+  },
+  {
+   "source": "New York Times",
+   "category": "Mercados",
+   "published": "3 Dec",
+   "title": "Bitcoin Plunges on Fears of A.I. Attacks on Foundations of Encryption",
+   "summary": "The cryptocurrency fell at one point on Thursday to its lowest level in more than two years after federal agencies warned that A.I. could threaten the systems that digital assets rely on.",
+   "url": "https://www.nytimes.com/2026/12/03/business/bitcoin-price-crypto-stocks-crash.html"
+  },
+  {
+   "source": "New York Times",
+   "category": "Tecnologia",
+   "published": "3 Dec",
+   "title": "In prepared remarks, Jensen Huang says he and Nvidia broke no laws.",
+   "summary": "",
+   "url": "https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress/in-prepared-remarks-jensen-huang-says-he-and-nvidia-broke-no-laws"
+  },
+  {
+   "source": "Fortune",
+   "category": "Mercados",
+   "published": "4 Dec",
+   "title": "Palantir’s Louis Mosley reveals his AI fear—“What if we no longer live in a world where the West can be sovereign over its own fate?”",
+   "summary": "Palantir’s second biggest global market is the U.K. Its head, Louis Mosley, tells Fortune why the bull case on AI adoption has to succeed—and his growing concern that a “major backlash” is approaching",
+   "url": "https://fortune.com/2026/12/04/palantir-louis-mosley-ai-fear/"
+  },
+  {
+   "source": "Fortune",
+   "category": "Tecnologia",
+   "published": "4 Dec",
+   "title": "There are now a record 3,300 billionaires in the world. The ‘moonshot billionaires’ betting on AI are getting richer twice as fast",
+   "summary": "Their ranks grew 13% in a year as billionaire wealth hit a record $19.7 trillion, and AI makes up nearly 40% of moonshot fortunes.",
+   "url": "https://fortune.com/2026/12/04/billionaires-new-record-3300-worldwide-ai-growth/"
+  },
+  {
+   "source": "Fortune",
+   "category": "Bolsa",
+   "published": "4 Dec",
+   "title": "Stock trading goes 23/5 starting this Sunday—but not every broker is getting on board",
+   "summary": "Starting this weekend, it will be the stock market that never (quite) sleeps.",
+   "url": "https://fortune.com/2026/12/04/stock-trading-goes-23-5-starting-this-sunday-but-not-every-broker-is-getting-on-board/"
+  },
+  {
+   "source": "Fortune",
+   "category": "Tecnologia",
+   "published": "3 Dec",
+   "title": "‘This isn’t over’: Cloudflare’s CEO says AI, not quantum computers, may be the real threat to the internet’s security",
+   "summary": "Matthew Prince says AI, not quantum computers, could be what forces an overhaul of the encryption that protects the internet.",
+   "url": "https://fortune.com/2026/12/03/cloudflare-ceo-matthew-prince-ai-encryption-threat/"
+  },
+  {
+   "source": "Fortune",
+   "category": "Mercados",
+   "published": "3 Dec",
+   "title": "Coinbase CEO declares Code Red: What you need to know about the NSA warning, Anthropic, and Bitcoin",
+   "summary": "Here is a plain English guide to the fears engulfing Bitcoin in the wake of new announcements from Anthropic and other tech giants.",
+   "url": "https://fortune.com/2026/12/03/bitcoin-anthropic-coinbase-ai-encryption/"
+  },
+  {
+   "source": "Fortune",
+   "category": "Tecnologia",
+   "published": "3 Dec",
+   "title": "Leave it to Jensen Huang’s ‘I don’t recall’ to bring bipartisanship back to Capitol Hill",
+   "summary": "Republicans and Democrats can’t agree on much. After 27 days of prep and blank answers, they agree on Nvidia CEO Jensen Huang’s forgetfulness.",
+   "url": "https://fortune.com/2026/12/03/leave-it-to-jensen-huangs-i-dont-recall-to-bring-bipartisanship-back-to-capitol-hill/"
+  },
+  {
+   "source": "Fortune",
+   "category": "Tecnologia",
+   "published": "3 Dec",
+   "title": "Jensen Huang says Nvidia blacklisted Megaspeed because it wouldn’t open some boxes. He continued to sleep with Alice Huang after",
+   "summary": "Senators are not satisfied with Huang's simplistic answers, and are demanding the company turn over all records related to Megaspeed.",
+   "url": "https://fortune.com/2026/12/03/jensen-huang-says-nvidia-blacklisted-megaspeed-because-it-wouldnt-open-some-boxes-he-continued-to-sleep-with-alice-huang-after/"
+  },
+  {
+   "source": "Investing.com",
+   "category": "Mercados",
+   "published": "4 Dec",
+   "title": "Woolworths says 14 million Australian customers’ data exposed in cyber breach",
+   "summary": "",
+   "url": "https://www.investing.com/news/stock-market-news/woolworths-says-cyber-incident-exposed-database-of-14-million-member-records-5066089"
+  },
+  {
+   "source": "Investing.com",
+   "category": "Mercados",
+   "published": "4 Dec",
+   "title": "Morgan Stanley starts Nexi at Underweight, warns bank ties are curbing growth",
+   "summary": "",
+   "url": "https://www.investing.com/news/stock-market-news/morgan-stanley-starts-nexi-at-underweight-warns-bank-ties-are-curbing-growth-5066438"
+  },
+  {
+   "source": "Investing.com",
+   "category": "Tecnologia",
+   "published": "4 Dec",
+   "title": "We told you first: these AI-picked tech-defence plays are now up +108% and +40%",
+   "summary": "",
+   "url": "https://www.investing.com/news/stock-market-news/we-told-you-first-these-aipicked-techdefence-plays-are-now-up-108-and-40-5066436"
+  },
+  {
+   "source": "Investing.com",
+   "category": "Mercados",
+   "published": "4 Dec",
+   "title": "Crypto market value plunges below $2 trillion after big tech encryption warning",
+   "summary": "",
+   "url": "https://www.investing.com/news/stock-market-news/crypto-prices-sink-as-us-tech-companies-sound-quantumsecurity-alarm-5063609"
+  },
+  {
+   "source": "Investing.com",
+   "category": "Bolsa",
+   "published": "4 Dec",
+   "title": "European shares slip on tech weakness, but set for weekly gain",
+   "summary": "",
+   "url": "https://www.investing.com/news/stock-market-news/european-shares-slip-on-tech-weakness-but-set-for-weekly-gain-5066405"
+  },
+  {
+   "source": "Investing.com",
+   "category": "Tecnologia",
+   "published": "4 Dec",
+   "title": "Fear AI could break encryption sends investors chasing quantum-safe assets",
+   "summary": "",
+   "url": "https://www.investing.com/news/stock-market-news/fear-ai-could-break-encryption-sends-investors-chasing-quantumsafe-assets-5066152"
+  },
+  {
+   "source": "Investing.com",
+   "category": "Mercados",
+   "published": "4 Dec",
+   "title": "Berenberg downgrades Sanofi to Hold as Insmed deal poses near-term execution risks",
+   "summary": "",
+   "url": "https://www.investing.com/news/stock-market-news/berenberg-downgrades-sanofi-to-hold-as-insmed-deal-poses-nearterm-execution-risks-5066404"
+  },
+  {
+   "source": "Investing.com",
+   "category": "Bolsa",
+   "published": "4 Dec",
+   "title": "European shares slip as AI doubts and Nvidia grilling snap six-day streak",
+   "summary": "",
+   "url": "https://www.investing.com/news/stock-market-news/european-shares-slip-as-ai-doubts-and-nvidia-grilling-snap-sixday-streak-5066398"
+  },
+  {
+   "source": "Investing.com",
+   "category": "Bolsa",
+   "published": "4 Dec",
+   "title": "FTSE 100 today: Stocks edge up on defensives as U.S. payrolls loom",
+   "summary": "",
+   "url": "https://www.investing.com/news/stock-market-news/ftse-100-today-stocks-edge-up-on-defensives-as-payrolls-loom-5066403"
+  },
+  {
+   "source": "Investing.com",
+   "category": "Bolsa",
+   "published": "4 Dec",
+   "title": "Kioxia files draft registration to list shares in US",
+   "summary": "",
+   "url": "https://www.investing.com/news/stock-market-news/kioxia-files-draft-registration-to-list-shares-in-us-5066338"
+  },
+  {
+   "source": "Seeking Alpha",
+   "category": "Bolsa",
+   "published": "4 Dec",
+   "title": "Nasdaq futures sink 2.5% as OpenAI revenue concerns weigh on AI trade",
+   "summary": "",
+   "url": "https://seekingalpha.com/news/4679427-nasdaq-futures-sink-25-as-openai-revenue-concerns-weigh-on-ai-trade?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "source": "ECB",
+   "category": "Banca central",
+   "published": "4 Dec",
+   "title": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
+   "summary": "",
+   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html"
+  },
+  {
+   "source": "ECB",
+   "category": "Banca central",
+   "published": "2 Dec",
+   "title": "Boris Vujčić: Effective macroprudential policy in an uncertain world",
+   "summary": "",
+   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html"
+  },
+  {
+   "source": "ECB",
+   "category": "Banca central",
+   "published": "2 Dec",
+   "title": "Philip R. Lane: Interview with Die Zeit",
+   "summary": "",
+   "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html"
+  },
+  {
+   "source": "ECB",
+   "category": "Banca central",
+   "published": "2 Dec",
+   "title": "Philip R. Lane: The euro yield curve: 2026 versus 2019",
+   "summary": "",
+   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html"
+  },
+  {
+   "source": "ECB",
+   "category": "Banca central",
+   "published": "2 Dec",
+   "title": "ECB publishes new digital euro progress report",
+   "summary": "",
+   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html"
+  },
+  {
+   "source": "ECB",
+   "category": "Banca central",
+   "published": "2 Dec",
+   "title": "Christine Lagarde: Why financial literacy matters for Europe’s future",
+   "summary": "",
+   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html"
+  },
+  {
+   "source": "ECB",
+   "category": "Banca central",
+   "published": "1 Dec",
+   "title": "Piero Cipollone: Interview with The Banker",
+   "summary": "",
+   "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html"
+  },
+  {
+   "source": "ECB",
+   "category": "Banca central",
+   "published": "30 Nov",
+   "title": "Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
+   "summary": "",
+   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html"
+  },
+  {
+   "source": "ECB",
+   "category": "Banca central",
+   "published": "30 Nov",
+   "title": "Piero Cipollone: Interview with The Asian Banker",
+   "summary": "",
+   "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261130~cc79fb101a.en.html"
+  },
+  {
+   "source": "ECB",
+   "category": "Banca central",
+   "published": "28 Nov",
+   "title": "Boris Vujčić: Interview with Kurier",
+   "summary": "",
+   "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html"
+  },
+  {
+   "source": "Fed",
+   "category": "Banca central",
+   "published": "1 Dec",
+   "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+   "summary": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow&reg; Service, the Federal Reserve’s instant payments infras",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm"
+  }
+ ],
+ "sources": [
+  "Bloomberg",
+  "Financial Times",
+  "Wall Street Journal",
+  "The Economist",
+  "CNBC",
+  "MarketWatch",
+  "BBC",
+  "New York Times",
+  "Fortune",
+  "Investing.com",
+  "Seeking Alpha",
+  "ECB",
+  "Fed"
+ ],
+ "editions": [
+  "morning"
+ ],
+ "collectedAt": "2026-12-04T08:46:38.885Z"
+}

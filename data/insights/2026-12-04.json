@@ -1,0 +1,202 @@
+{
+ "auto": true,
+ "date": "2026-12-04",
+ "basedOn": "2026-12-04T08:46:38.885Z",
+ "generatedAt": "2026-12-04T08:46:56.746Z",
+ "resumo": "Today's talk is mostly about **tech and stocks**. Rising: tech, bonds. Falling: stocks.",
+ "classes": [
+  {
+   "nome": "Tecnologia",
+   "tendencia": "a subir",
+   "forca": 3,
+   "leitura": "28 stories today. Top one: Opinion | AI Will Make Medical Bills Even Higher (Wall Street Journal).",
+   "a_favor": [
+    "Opinion | AI Will Make Medical Bills Even Higher"
+   ],
+   "riscos": [],
+   "perfil": "Long horizon and tolerance for high volatility."
+  },
+  {
+   "nome": "Ações",
+   "tendencia": "a descer",
+   "forca": 3,
+   "leitura": "14 stories today. Top one: Stock Market News, Dec. 3, 2026: Bitcoin Slides on Worries AI Could Crack Crypto (Wall Street Journal).",
+   "a_favor": [
+    "European shares slip on tech weakness, but set for weekly g…"
+   ],
+   "riscos": [
+    "Stock Market News, Dec. 3, 2026: Bitcoin Slides on Worries…"
+   ],
+   "perfil": "Long horizon and tolerance for temporary losses."
+  },
+  {
+   "nome": "Juros (bancos centrais)",
+   "tendencia": "estável",
+   "forca": 3,
+   "leitura": "14 stories today. Top one: She Brought Meta and Trump Together&#x2014;Just in Time for the Democratic Onslaught (Wall Street Journal).",
+   "a_favor": [],
+   "riscos": [],
+   "perfil": "Affects everyone's deposits, loans and bonds."
+  },
+  {
+   "nome": "Economia",
+   "tendencia": "estável",
+   "forca": 2,
+   "leitura": "3 stories today. Top one: Is AI to blame for the graduate recession? (The Economist).",
+   "a_favor": [],
+   "riscos": [],
+   "perfil": "Background for saving and investing decisions."
+  },
+  {
+   "nome": "Fundos",
+   "tendencia": "estável",
+   "forca": 2,
+   "leitura": "3 stories today. Top one: Traders are placing multimillion-dollar bets on a year-end stock market melt-up, Susquehanna says (CNBC).",
+   "a_favor": [],
+   "riscos": [],
+   "perfil": "People who want to diversify with professional management."
+  },
+  {
+   "nome": "Matérias-primas",
+   "tendencia": "estável",
+   "forca": 2,
+   "leitura": "3 stories today. Top one: Gold jumps almost 3% as bitcoin slides on latest encryption panic (CNBC).",
+   "a_favor": [],
+   "riscos": [],
+   "perfil": "A small slice of a portfolio, for diversification only."
+  },
+  {
+   "nome": "Obrigações",
+   "tendencia": "a subir",
+   "forca": 1,
+   "leitura": "2 stories today. Top one: French government bonds rally on Lisnard polling surge (Financial Times).",
+   "a_favor": [
+    "French government bonds rally on Lisnard polling surge"
+   ],
+   "riscos": [],
+   "perfil": "Medium horizon and tolerance for price swings."
+  }
+ ],
+ "temas": [
+  "Concentration: the risk of betting on one sector",
+  "Volatility is not the same as losing money",
+  "What the ECB does and why it touches your money"
+ ],
+ "brief": {
+  "one_liner": "Central banks hold their ground while tech titans face a bruising week on Capitol Hill and crypto takes a tumble.",
+  "number": {
+   "value": "2.5%",
+   "caption": "ECB deposit rate holding steady as inflation runs at 3.7% in the Euro area"
+  },
+  "stories": [
+   {
+    "i": 32,
+    "title": "Indian central bank surprises with a chunky rate hike",
+    "whats_going_on": "India's central bank raised interest rates by a sharper-than-expected 50 basis points. Retail inflation in the country hit 6.09% in October, prompting policymakers to act aggressively.",
+    "what_it_means": "Stubborn price pressures are forcing global central banks to stay vigilant. Economists expect Indian inflation to remain elevated until mid-2027.",
+    "why_care": "For anyone with international investments or emerging market exposure, higher local borrowing costs can cool economic growth pretty quickly."
+   },
+   {
+    "i": 55,
+    "title": "Bitcoin stumbles to a two-year low on AI encryption fears",
+    "whats_going_on": "Bitcoin slid heavily, hitting a two-year low as investors panicked over emerging artificial intelligence threats to cryptography. Major tech companies and the NSA have urged organisations to urgently update their encryption systems.",
+    "what_it_means": "Digital assets are facing a dual threat from regulatory scrutiny and foundational security concerns. Traders are desperately seeking safe havens as volatility spikes.",
+    "why_care": "If you hold crypto or speculative digital assets, expect a bumpy ride while the tech world figures out how to patch its security armor."
+   },
+   {
+    "i": 40,
+    "title": "Gold sparkles as digital tokens lose their shine",
+    "whats_going_on": "Gold prices jumped nearly 3% on Thursday as investors fled bitcoin and rushed into traditional safe-haven assets. The move followed fresh warnings regarding the security risks surrounding current encryption systems.",
+    "what_it_means": "When digital confidence wobbles, ancient monetary metals still get the nod from nervous capital. Traditional hedges are proving their worth during tech sector jitters.",
+    "why_care": "A good reminder of why diversification matters—when one speculative corner of the market sneezes, old-school assets often catch the inflows."
+   },
+   {
+    "i": 53,
+    "title": "Nvidia boss faces a brutal grilling on Capitol Hill",
+    "whats_going_on": "Nvidia CEO Jensen Huang faced an intense, multi-hour grilling from US lawmakers over chip smuggling, national security, and ties to China. The bruising hearings highlighted how heavily global markets rely on a handful of tech giants.",
+    "what_it_means": "Washington is turning up the heat on artificial intelligence heavyweights as geopolitical tensions mount. Regulatory crosshairs are becoming a permanent fixture for semiconductor firms.",
+    "why_care": "Since a massive chunk of mainstream equity portfolios is tied directly to the AI buildout, political friction at the top can send ripples straight through your pension funds."
+   }
+  ],
+  "basedOn": "2026-12-04T08:46:38.885Z",
+  "generatedAt": "2026-12-04T08:47:03.794Z"
+ },
+ "pack": {
+  "carousel": {
+   "title": "Why old-school gold is shining again",
+   "slides": [
+    {
+     "kind": "hook",
+     "h": "Why **gold** is beating **crypto**",
+     "big": "",
+     "t": ""
+    },
+    {
+     "kind": "stat",
+     "h": "Safe havens get a **boost**",
+     "big": "3%",
+     "t": "Gold prices jumped nearly three percent as investors fled digital tokens."
+    },
+    {
+     "kind": "point",
+     "h": "Tech security sparks market **panic**",
+     "big": "",
+     "t": "Fears over encryption flaws hit digital assets hard this week."
+    },
+    {
+     "kind": "myth",
+     "h": "\"Tech is always the safest bet\"",
+     "big": "",
+     "t": "Even major digital assets can stumble when security concerns grow."
+    },
+    {
+     "kind": "point",
+     "h": "What this means for **you**",
+     "big": "",
+     "t": "Diversification protects your savings when one market sector takes a hit."
+    },
+    {
+     "kind": "cta",
+     "h": "Save this and **follow** us",
+     "big": "",
+     "t": "Never miss our daily fresh financial news updates."
+    }
+   ]
+  },
+  "linkedin": "Markets have had an eventful week, reminding us all why balance in our portfolios matters so much. While gold prices jumped nearly 3% as investors sought safe havens, bitcoin hit a two-year low following fresh concerns over encryption security and emerging AI threats. \n\nMeanwhile, in global monetary news, India's central bank surprised analysts with a chunky 50 basis point rate hike after inflation hit 6.09% in October. Back in Europe, current indicators show Portuguese inflation at 3.4% with the ECB deposit rate holding at 2.5%.\n\nThese shifts are a timely reminder that speculative assets can be bumpy rides. When one corner of the market sneezes, traditional assets often catch the inflows. \n\nHow does your portfolio handle market shifts? Let us know below.\n\n#FinancialLiteracy #Investing #PaperMint",
+  "reel": {
+   "hook": "Why did gold just jump while crypto crashed?",
+   "script": [
+    "Gold prices just jumped nearly three percent.",
+    "At the same time, bitcoin hit a two year low.",
+    "Why? Panic over encryption security and AI threats.",
+    "It is a classic reminder of why we diversify.",
+    "Follow PaperMint for daily finance news made simple."
+   ],
+   "caption": "Gold sparkles while crypto stumbles on security fears. Here is why diversification matters for everyday savers."
+  },
+  "faq": [
+   {
+    "q": "Why did gold prices jump recently?",
+    "a": "Gold prices rose nearly three percent as investors moved money out of digital assets and into traditional safe havens. This shift followed security concerns regarding current encryption systems."
+   },
+   {
+    "q": "Why did bitcoin hit a two-year low?",
+    "a": "Bitcoin dropped sharply due to investor panic over emerging artificial intelligence threats to cryptography. Organisations have been urged to update their encryption systems quickly."
+   },
+   {
+    "q": "What is happening with inflation in Portugal?",
+    "a": "Portugal's inflation rate stands at 3.4 percent as of November 2026 according to Eurostat data. The twelve-month average inflation rate is sitting at 3 percent."
+   },
+   {
+    "q": "What is the current ECB deposit rate?",
+    "a": "The European Central Bank deposit rate is currently 2.5 percent, a level it has maintained since September 2026."
+   },
+   {
+    "q": "Why did India raise interest rates?",
+    "a": "India's central bank raised rates by 50 basis points after retail inflation in the country hit 6.09 percent in October, prompting policymakers to cool economic growth."
+   }
+  ],
+  "generatedAt": "2026-12-04T08:47:11.936Z"
+ }
+}
