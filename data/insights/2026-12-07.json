@@ -1,0 +1,200 @@
+{
+ "auto": true,
+ "date": "2026-12-07",
+ "basedOn": "2026-12-07T20:16:19.453Z",
+ "generatedAt": "2026-12-07T20:16:21.774Z",
+ "resumo": "Today's talk is mostly about **stocks and tech**. Rising: tech, the economy. Falling: stocks.",
+ "classes": [
+  {
+   "nome": "Ações",
+   "tendencia": "a descer",
+   "forca": 3,
+   "leitura": "21 stories today. Top one: Stocks Fall as Pressure on Nvidia Keeps Mounting: Markets Wrap (Bloomberg).",
+   "a_favor": [],
+   "riscos": [
+    "Stocks Fall as Pressure on Nvidia Keeps Mounting: Markets W…"
+   ],
+   "perfil": "Long horizon and tolerance for temporary losses."
+  },
+  {
+   "nome": "Tecnologia",
+   "tendencia": "a subir",
+   "forca": 3,
+   "leitura": "18 stories today. Top one: Brazil Plans Spending Curbs, Higher Taxes on Banks, Big Tech (Bloomberg).",
+   "a_favor": [
+    "Brazil Plans Spending Curbs, Higher Taxes on Banks, Big Tech"
+   ],
+   "riscos": [],
+   "perfil": "Long horizon and tolerance for high volatility."
+  },
+  {
+   "nome": "Juros (bancos centrais)",
+   "tendencia": "estável",
+   "forca": 3,
+   "leitura": "14 stories today. Top one: Next ECB president vows to ‘act decisively’ in event of bond market turmoil (Financial Times).",
+   "a_favor": [],
+   "riscos": [],
+   "perfil": "Affects everyone's deposits, loans and bonds."
+  },
+  {
+   "nome": "Depósitos e poupança",
+   "tendencia": "estável",
+   "forca": 3,
+   "leitura": "6 stories today. Top one: Schumer Lays Out Lofty Aims for Dems Ahead of 2028 Retirement (Bloomberg).",
+   "a_favor": [],
+   "riscos": [],
+   "perfil": "Emergency fund and short-term goals."
+  },
+  {
+   "nome": "Economia",
+   "tendencia": "a subir",
+   "forca": 2,
+   "leitura": "5 stories today. Top one: Warning ticket prices will rise if more budget airlines collapse (BBC).",
+   "a_favor": [
+    "Warning ticket prices will rise if more budget airlines col…"
+   ],
+   "riscos": [],
+   "perfil": "Background for saving and investing decisions."
+  },
+  {
+   "nome": "Fundos",
+   "tendencia": "estável",
+   "forca": 2,
+   "leitura": "3 stories today. Top one: Michael Jordan donates $20 million to NBA Players Legacy Fund (CNBC).",
+   "a_favor": [],
+   "riscos": [],
+   "perfil": "People who want to diversify with professional management."
+  },
+  {
+   "nome": "Obrigações",
+   "tendencia": "estável",
+   "forca": 1,
+   "leitura": "2 stories today. Top one: Ballooning AI debt could crowd out weak government borrowers, BIS warns (Financial Times).",
+   "a_favor": [],
+   "riscos": [],
+   "perfil": "Medium horizon and tolerance for price swings."
+  }
+ ],
+ "temas": [
+  "Volatility is not the same as losing money",
+  "Concentration: the risk of betting on one sector",
+  "What the ECB does and why it touches your money"
+ ],
+ "brief": {
+  "one_liner": "Tech titans hit turbulence as Nvidia slips and banking woes surface, leaving global investors navigating choppy waters.",
+  "number": {
+   "value": "3.314%",
+   "caption": "12-month Euribor average in November 2026"
+  },
+  "stories": [
+   {
+    "i": 4,
+    "title": "Nvidia Stumbles As Tech Giants Face Fresh Market Jitters",
+    "whats_going_on": "Nvidia shares slid 7% following a delay to its quarterly report and ongoing scrutiny surrounding CEO Jensen Huang. The wider tech sector felt the pressure as investors reassessed the booming artificial-intelligence trade.",
+    "what_it_means": "Market bellwethers like Nvidia carry heavy weight in global indices, meaning a wobble at the top can easily pull down broader portfolios. When high-flying tech stocks hit turbulence, broader market sentiment tends to follow.",
+    "why_care": "If you hold diversified global funds or tech-heavy pensions, high-profile sell-offs can cause sudden portfolio dips. It is a timely reminder of why spreading your money across different sectors matters."
+   },
+   {
+    "i": 22,
+    "title": "Commercial Property Credit Squeeze Claims First Banking Victim",
+    "whats_going_on": "An Indiana bank with nearly $6 billion in assets collapsed due to heavy exposure to troubled loans on apartment buildings, highlighting stress in the commercial real estate sector. The failure comes as part of a wider $1.8 trillion apartment-debt problem.",
+    "what_it_means": "High interest rates and shifting property markets have left landlords struggling to refinance maturing loans. When these debts go bad, regional lenders holding the risk can quickly find themselves in deep trouble.",
+    "why_care": "While bank collapses are rare, stress in commercial property reminds borrowers and savers why lenders scrutinise loan books so closely. It can also lead to tighter credit conditions for everyday loans and mortgages."
+   },
+   {
+    "i": 1,
+    "title": "Financing Costs And Rules Hit Neocloud Spending Outlook",
+    "whats_going_on": "Neocloud capital spending is projected to drop by an estimated 37% due to rising financing costs and expectations of tighter government regulations. Companies operating in this space are facing a sharp reality check after years of runaway growth.",
+    "what_it_means": "Higher interest rates make borrowing money to build expensive data centres and infrastructure much more costly. At the same time, policy shifts create uncertainty for companies relying on rapid tech expansion.",
+    "why_care": "For anyone investing in tech or infrastructure funds, cooling capital expenditure means companies must prove they can make profits rather than just burning cash on growth."
+   },
+   {
+    "i": 60,
+    "title": "Wall Street Opens For 23-Hour Trading Across Time Zones",
+    "whats_going_on": "US stock exchange activity officially expanded to allow 23-hour trading, kicking off with early sessions in Asian financial hubs. Investors can now trade major US equities almost around the clock.",
+    "what_it_means": "Exchanges are looking to capture global demand by letting international participants trade during their own working hours. However, extended hours can also lead to thinner liquidity and sharper overnight price swings.",
+    "why_care": "Nonstop trading can be tempting for active day traders, but round-the-clock access often amplifies financial stress and emotional decision-making. Long-term savers usually benefit most by ignoring after-hours noise entirely."
+   }
+  ],
+  "basedOn": "2026-12-07T20:16:19.453Z",
+  "generatedAt": "2026-12-07T20:17:21.776Z"
+ },
+ "pack": {
+  "carousel": {
+   "title": "Why 23-hour trading is a trap",
+   "slides": [
+    {
+     "kind": "hook",
+     "h": "Can you **trade** too **much**?",
+     "big": "",
+     "t": ""
+    },
+    {
+     "kind": "stat",
+     "h": "US stocks go **round** the **clock**",
+     "big": "23h",
+     "t": "Major markets are now open almost all day and night."
+    },
+    {
+     "kind": "point",
+     "h": "More **hours** means more **stress**",
+     "big": "",
+     "t": "Non-stop access tempts you to check your portfolio too often."
+    },
+    {
+     "kind": "myth",
+     "h": "\"More **trading** brings better **returns**\"",
+     "big": "",
+     "t": "Constant checking usually leads to emotional decisions and costly mistakes."
+    },
+    {
+     "kind": "point",
+     "h": "Ignore the **noise** to **save**",
+     "big": "",
+     "t": "Long-term investors win by staying calm and ignoring after-hours trading."
+    },
+    {
+     "kind": "cta",
+     "h": "Share this with a **saver**",
+     "big": "",
+     "t": "Follow PaperMint for fresh finance news made simple."
+    }
+   ]
+  },
+  "linkedin": "Wall Street just unlocked 23-hour trading, giving day traders round-the-clock access to US equities.\n\nWhile trading from your phone at 3 AM sounds like the future, it is mostly a recipe for high anxiety and impulsive choices. When markets never sleep, it is tempting to react to every minor headline.\n\nFor everyday savers and long-term investors, the best strategy has not changed: switch off the noise.\n\n#PersonalFinance #Investing #PaperMint",
+  "reel": {
+   "hook": "Wall Street just opened for twenty-three hour trading. Should you care?",
+   "script": [
+    "Markets never sleep anymore.",
+    "You can now trade US stocks nearly round the clock.",
+    "Sounds exciting, right?",
+    "Actually, it is a trap for your peace of mind.",
+    "Ignore the noise and stick to your long-term plan."
+   ],
+   "caption": "23-hour trading is here, but everyday savers can safely ignore the after-hours noise."
+  },
+  "faq": [
+   {
+    "q": "What is 23-hour trading?",
+    "a": "It is a new system allowing investors to trade major US stocks almost around the clock across different global time zones."
+   },
+   {
+    "q": "Does longer trading time mean higher returns?",
+    "a": "No. Extended hours often encourage emotional decision-making and impulsive trades rather than better financial results."
+   },
+   {
+    "q": "How does this affect long-term savers?",
+    "a": "It has very little impact. Long-term savers generally benefit most by ignoring short-term price movements and after-hours noise."
+   },
+   {
+    "q": "Why are tech stocks in the news?",
+    "a": "Nvidia shares recently slid by 7% amid a delayed report and ongoing scrutiny, reminding investors why diversified funds matter."
+   },
+   {
+    "q": "What is happening with commercial property?",
+    "a": "An Indiana bank collapsed due to troubled apartment loans, highlighting wider stress in the commercial real estate sector."
+   }
+  ],
+  "generatedAt": "2026-12-07T20:17:26.006Z"
+ }
+}

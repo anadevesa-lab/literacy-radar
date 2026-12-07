@@ -1,150 +1,258 @@
 {
- "titulo": "Markets Navigate Tech Scrutiny, US Yields, and Buffett's Passing",
- "resumo": "December opened with significant market movements as US borrowing costs jumped with a **two-year Treasury note yield rise of 0.11 percentage points**, reflecting shifting rate expectations. Meanwhile, technology equities faced intense scrutiny as Nvidia's leadership testified on Capitol Hill regarding export controls and chip smuggling into China. Global investors also mourned the passing of legendary investor Warren Buffett at age 96, whose **multibillion-dollar bet on Japanese trading houses** remains a landmark part of his legacy. At the same time, central banks maintained vigilance, with euro area inflation recorded at 3.7% and the ECB deposit rate held at 2.5%. **Corporate insiders capitalized on recent dips**, buying company stock at the highest rate in three years.",
+ "titulo": "Tech Volatility and AI Jitters Dent Market Confidence",
+ "resumo": "Financial markets faced a tumultuous period as artificial intelligence enthusiasm collided with mounting regulatory and corporate governance scandals. **Nvidia tumbled significantly** after its chief executive faced sharp congressional questioning regarding chip exports to China and internal control weaknesses. Meanwhile, **weaker macroeconomic data**, including an unexpected drop in US employment, amplified anxieties over growth and monetary tightening. Amid the tech-sector turbulence, investors also navigated geopolitical pressures and sharp swings in digital assets.",
  "sumup": {
-  "frase": "Markets balance rising borrowing costs and AI sector scrutiny with **cautious optimism**.",
+  "frase": "Markets navigated severe tech volatility and **regulatory scrutiny** while awaiting key central bank rate decisions.",
   "palavra": "Cautious",
-  "porque": "Investors weighed rising US bond yields and regulatory probes against robust tech demand and corporate insider buying."
+  "porque": "Investors digested governance scandals in major tech firms alongside shifting labor data and anticipated monetary tightening."
  },
  "drivers": [
   {
-   "factor": "US Treasury yields jump",
+   "factor": "Nvidia governance and export scrutiny",
    "efeito": "negative",
-   "texto": "US borrowing costs rose to their highest level in two weeks, sending the price of the two-year Treasury note lower as its yield jumped 0.11 percentage points. The surge reflects ongoing market reassessments regarding upcoming Federal Reserve decisions and inflation risks."
+   "texto": "Nvidia shares slid and the company delayed its quarterly SEC filing after citing material weaknesses in internal controls following congressional hearings. The turmoil weighed heavily on major indexes and broader US tech stocks."
   },
   {
-   "factor": "Nvidia regulatory and congressional scrutiny",
+   "factor": "Weak US payrolls data",
    "efeito": "mixed",
-   "texto": "Nvidia CEO Jensen Huang testified before congressional committees on Capitol Hill addressing restricted chips reaching China and corporate governance questions. Despite the scrutiny, neocloud companies and AI infrastructure stocks found support following deal announcements."
+   "texto": "The US economy unexpectedly shed 6,000 jobs in November while the unemployment rate sank to 4%. Two-year Treasury yields rallied following the release as markets debated future monetary policy paths."
   },
   {
-   "factor": "US energy infrastructure overhaul",
-   "efeito": "positive",
-   "texto": "Congress approved milestone legislation designed to supercharge data center growth, renewable energy, and fossil fuels. The sweeping overhaul aims to cut red tape for power and infrastructure projects, boosting sectors tied to the artificial intelligence boom."
+   "factor": "Cryptocurrency selloff",
+   "efeito": "negative",
+   "texto": "Bitcoin plunged below $50,000 for the first time in two years amid mounting security fears related to advanced artificial intelligence capabilities. The sharp sell-off triggered extensive liquidations across digital asset platforms."
   },
   {
-   "factor": "Yen weakness tests Tokyo",
-   "efeito": "neutral",
-   "texto": "The Japanese yen slid past 160 per dollar, testing Tokyo's tolerance for currency weakness. Traders anticipated potential intervention by Japanese authorities following upcoming central bank decisions."
+   "factor": "Rising government bond yields",
+   "efeito": "negative",
+   "texto": "US borrowing costs rose as the two-year Treasury note yield jumped 0.11 percentage points during the period. Meanwhile, the 10-year yield stood at 5.08%, marking a 15bp increase over the month."
   }
  ],
  "themes": [
   {
-   "titulo": "The End of an Investment Era",
-   "texto": "The death of Warren Buffett at 96 marked a monumental moment for global markets and Berkshire Hathaway. Tributes poured in from Wall Street and Main Street celebrating his disciplined approach, value investing philosophy, and historic bets like his multibillion-dollar investment in Japan's five major trading houses. His legacy continues to influence how informed savers and new investors view long-term index funds and disciplined capital allocation."
+   "titulo": "Artificial Intelligence Buildout Under Scrutiny",
+   "texto": "The high-flying artificial intelligence sector faced a reality check as regulatory pressures and corporate governance issues caught up with market leaders. Investors reassessed valuations as congressional scrutiny intensified over semiconductor supply chains and compliance. Despite these hurdles, institutional interest in infrastructure development remains a pivotal force across global exchanges."
   },
   {
-   "titulo": "AI Infrastructure and Regulatory Headwinds",
-   "texto": "The intersection of artificial intelligence, energy demand, and government policy took center stage as Congress passed legislation to accelerate data center development. At the same time, tech giants faced tighter compliance frameworks, with Nvidia hiring a chief compliance officer and implementing tracking software for overseas chip buyers following probes into restricted technology reaching China."
+   "titulo": "Shifting Labor Markets and Central Bank Policy",
+   "texto": "Labor data showed an unexpected contraction of 6,000 jobs in November, even as the unemployment rate dipped to 4%. With inflation in the euro area at 3.7% and Portuguese inflation at 3.4%, central banks continue to weigh restrictive policy stances. Bond markets reacted sensitively, with US 10-year yields holding near 5.08%."
   },
   {
-   "titulo": "European Macroeconomic and Rate Environment",
-   "texto": "Euro area inflation stood at 3.7% in November, while inflation in Portugal reached 3.4% with a 12-month average of 3%. With the ECB deposit rate steady at 2.5% and the 12-month Euribor averaging 3.314%, savers and borrowers continued to navigate normalization in funding costs, alongside a new mortgage rate of 3.06% and term deposit rate of 1.83% in Portugal."
+   "titulo": "Cryptocurrency Vulnerability and Security",
+   "texto": "Digital assets experienced severe downward pressure, with Bitcoin falling below $50,000 amid concerns that advanced artificial intelligence could compromise existing cryptography. Major crypto exchanges and blockchain networks accelerated plans to transition toward post-quantum security measures to reassure jittery investors."
   }
  ],
  "questoes": [
   {
-   "q": "Will upcoming Federal Reserve decisions trigger another major market selloff?",
-   "porque": "Rising US borrowing costs and shifting rate expectations have heightened sensitivity to central bank rhetoric.",
-   "sinais": "Official statements and interest rate decisions from the Federal Reserve."
+   "q": "Will tighter export controls and governance scandals derail the broader artificial intelligence rally?",
+   "porque": "Semiconductor giants anchor major equity indices, meaning compliance failures directly threaten tech sector valuations.",
+   "sinais": "Upcoming corporate filings and congressional testimony outcomes will clarify the regulatory impact."
   },
   {
-   "q": "How will tighter compliance affect Nvidia's international chip distribution and growth?",
-   "porque": "New tracking software and congressional scrutiny could alter supply chains for high-end AI hardware.",
-   "sinais": "Corporate compliance updates and subsequent trade data out of key export markets."
+   "q": "How will the Federal Reserve adjust its policy path following an unexpected drop in November payrolls?",
+   "porque": "Contrasting labor indicators complicate the central bank's task of balancing inflation control with economic growth.",
+   "sinais": "The official rate announcement and accompanying economic projections will dictate short-term fixed income trends."
   },
   {
-   "q": "Will Japanese authorities intervene to support the yen past 160 per dollar?",
-   "porque": "Excessive currency weakness poses import cost pressures and tests the limits of official tolerance.",
-   "sinais": "Direct market currency intervention or policy announcements from Tokyo."
+   "q": "Can decentralized digital assets successfully implement post-quantum cryptographic defenses before security risks materialize?",
+   "porque": "Market confidence in cryptocurrencies relies heavily on perceived immutability against emerging technological threats.",
+   "sinais": "Developer consensus adoption rates and network upgrade schedules will signal readiness."
   }
  ],
  "mercados": [
+  {
+   "k": "spx",
+   "name": "S&P 500",
+   "source": "S&P Dow Jones Indices",
+   "kind": "price",
+   "value": 7405.98,
+   "asOf": "2026-12-03",
+   "chg": 0.8,
+   "ytd": 8.2,
+   "unit": "%"
+  },
+  {
+   "k": "ndq",
+   "name": "Nasdaq Composite",
+   "source": "Nasdaq",
+   "kind": "price",
+   "value": 24186.78,
+   "asOf": "2026-12-04",
+   "chg": -1.2,
+   "ytd": 4.1,
+   "unit": "%"
+  },
+  {
+   "k": "vix",
+   "name": "VIX (US equity volatility)",
+   "source": "Cboe",
+   "kind": "level",
+   "value": 21.67,
+   "asOf": "2026-12-04",
+   "chg": -1.3,
+   "ytd": 44.9,
+   "unit": "%"
+  },
+  {
+   "k": "ust2",
+   "name": "US Treasury 2-year yield",
+   "source": "US Treasury / Federal Reserve",
+   "kind": "yield",
+   "value": 4.86,
+   "asOf": "2026-12-03",
+   "chg": 12,
+   "ytd": 139,
+   "unit": "bp"
+  },
+  {
+   "k": "ust10",
+   "name": "US Treasury 10-year yield",
+   "source": "US Treasury / Federal Reserve",
+   "kind": "yield",
+   "value": 5.08,
+   "asOf": "2026-12-03",
+   "chg": 15,
+   "ytd": 90,
+   "unit": "bp"
+  },
+  {
+   "k": "ea2",
+   "name": "Euro area 2-year yield (AAA)",
+   "source": "European Central Bank",
+   "kind": "yield",
+   "value": 3.0137,
+   "asOf": "2026-12-04",
+   "chg": -1,
+   "ytd": 91,
+   "unit": "bp"
+  },
+  {
+   "k": "ea10",
+   "name": "Euro area 10-year yield (AAA)",
+   "source": "European Central Bank",
+   "kind": "yield",
+   "value": 3.265,
+   "asOf": "2026-12-04",
+   "chg": -4,
+   "ytd": 32,
+   "unit": "bp"
+  },
   {
    "k": "eurusd",
    "name": "EUR/USD",
    "source": "European Central Bank",
    "kind": "fx",
-   "value": 1.0907,
-   "asOf": "2026-12-01",
-   "chg": 0.1,
-   "ytd": -7.2,
+   "value": 1.0865,
+   "asOf": "2026-12-07",
+   "chg": -0.3,
+   "ytd": -7.5,
    "unit": "%"
+  },
+  {
+   "k": "brent",
+   "name": "Brent crude (USD a barrel)",
+   "source": "US Energy Information Administration",
+   "kind": "price",
+   "value": 98.28,
+   "asOf": "2026-12-01",
+   "chg": -0.9,
+   "ytd": 60.2,
+   "unit": "%"
+  },
+  {
+   "k": "hy",
+   "name": "US high-yield credit spread",
+   "source": "ICE BofA",
+   "kind": "yield",
+   "value": 3.55,
+   "asOf": "2026-12-04",
+   "chg": -5,
+   "ytd": 74,
+   "unit": "bp"
   }
  ],
  "momentos": [
   {
-   "data": "1 Dec 2026",
-   "facto": "US stock markets showed stabilization as Nasdaq climbed and Nvidia shares rose following private briefings."
+   "data": "1 Dec",
+   "facto": "Brent crude opened the month trading at 98.28 dollars a barrel."
   },
   {
-   "data": "2 Dec 2026",
-   "facto": "Financial markets and global investors mourned the passing of Berkshire Hathaway chairman Warren Buffett at age 96."
+   "data": "2 Dec",
+   "facto": "The Financial Times reported that legendary investor Warren Buffett passed away at the age of 96."
   },
   {
-   "data": "2 Dec 2026",
-   "facto": "Nvidia CEO Jensen Huang appeared before congressional committees on Capitol Hill to address export controls and restricted chips."
+   "data": "3 Dec",
+   "facto": "The S&P 500 closed at 7405.98 while the US 10-year Treasury yield reached 5.08%."
   },
   {
-   "data": "2 Dec 2026",
-   "facto": "US borrowing costs rose as the two-year Treasury note yield jumped by 0.11 percentage points."
+   "data": "4 Dec",
+   "facto": "The Nasdaq Composite registered at 24186.78 as markets absorbed weaker US payroll data and tech sell-offs."
   },
   {
-   "data": "2 Dec 2026",
-   "facto": "Congress approved milestone legislation to supercharge data center growth and energy infrastructure development."
+   "data": "4 Dec",
+   "facto": "Bitcoin plunged below $50,000 for the first time in two years amid fears of AI-driven security threats."
   },
   {
-   "data": "2 Dec 2026",
-   "facto": "The Japanese yen traded past 160 per dollar, keeping traders on alert for potential currency intervention by Tokyo."
+   "data": "7 Dec",
+   "facto": "The EUR/USD exchange rate stood at 1.0865 as currency traders balanced positions ahead of central bank meetings."
   }
  ],
  "numeros": [
   {
-   "valor": "3.7%",
-   "contexto": "Euro area annual inflation rate recorded in November 2026 by Eurostat."
+   "valor": "7405.98",
+   "contexto": "The level of the S&P 500 on December 3, reflecting an 8.2% gain over the year."
   },
   {
-   "valor": "2.5%",
-   "contexto": "ECB deposit rate maintained since September 2026."
+   "valor": "5.08%",
+   "contexto": "The US Treasury 10-year yield recorded on December 3, up 90bp over the year."
+  },
+  {
+   "valor": "3.7%",
+   "contexto": "The headline inflation rate for the euro area in November 2026."
   },
   {
    "valor": "3.4%",
-   "contexto": "Inflation rate in Portugal for November 2026 according to Eurostat HICP data."
+   "contexto": "The inflation rate in Portugal recorded in November 2026."
   },
   {
-   "valor": "1.0907",
-   "contexto": "EUR/USD exchange rate level recorded at the start of December 2026."
+   "valor": "98.28",
+   "contexto": "The price of Brent crude in USD per barrel at the start of December."
   }
  ],
  "classes": [
   {
-   "nome": "Equities",
+   "nome": "US Equities",
    "balanco": "mixed",
-   "leitura": "Technology stocks experienced regulatory turbulence and congressional testimony, while broader markets stabilized and corporate insiders increased share purchases."
+   "leitura": "While the S&P 500 retained a positive yearly gain of 8.2%, recent sessions saw sharp pullbacks led by technology megacap declines."
   },
   {
    "nome": "Government Bonds",
-   "balanco": "falling",
-   "leitura": "US Treasury prices fell as yields jumped higher, reflecting mounting borrowing costs and shifting rate expectations."
+   "balanco": "rising",
+   "leitura": "Yields drifted higher over the month, with the US 10-year yield touching 5.08% amid ongoing fiscal and monetary supply pressures."
   },
   {
-   "nome": "Foreign Exchange",
-   "balanco": "mixed",
-   "leitura": "The EUR/USD exchange rate held relatively steady near 1.0907, while the Japanese yen weakened past 160 per dollar."
+   "nome": "Cryptocurrencies",
+   "balanco": "falling",
+   "leitura": "Digital assets suffered heavy liquidations, with Bitcoin plunging below the $50,000 threshold on technological security concerns."
   },
   {
    "nome": "Commodities",
+   "balanco": "mixed",
+   "leitura": "Brent crude hovered near 98.28 dollars a barrel, supported by geopolitical tensions despite broader macroeconomic headwinds."
+  },
+  {
+   "nome": "Foreign Exchange",
    "balanco": "steady",
-   "leitura": "Gold faced recovery challenges amid tightening policy risks and labor market uncertainty, alongside shifting oil market dynamics."
+   "leitura": "The EUR/USD pair held near 1.0865 as currency markets awaited upcoming central bank policy decisions."
   }
  ],
  "vigiar": [
-  "Upcoming monetary policy announcements and interest rate decisions from the Federal Reserve.",
-  "Official trade compliance updates and regulatory rulings regarding advanced semiconductor exports.",
-  "Japanese authorities' responses to ongoing yen depreciation past the 160 threshold.",
-  "Inflation prints and economic data releases across the euro area and Portugal."
+  "The outcome of upcoming Federal Reserve monetary policy announcements and interest rate decisions.",
+  "Nvidia's resolution of its delayed SEC financial filings and internal control reviews.",
+  "Broader adoption milestones for post-quantum cryptographic upgrades across digital asset networks.",
+  "Geopolitical developments in the Middle East and their impact on global crude oil supply routes."
  ],
- "days": 1,
+ "days": 4,
  "final": false,
- "generatedAt": "2026-12-02T03:41:29.856Z"
+ "generatedAt": "2026-12-07T20:18:01.636Z"
 }
