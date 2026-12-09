@@ -1,0 +1,87 @@
+{
+ "auto": true,
+ "date": "2026-12-09",
+ "basedOn": "2026-12-09T21:46:51.820Z",
+ "generatedAt": "2026-12-09T21:46:57.499Z",
+ "resumo": "Today's talk is mostly about **central-bank rates and tech**. Rising: central-bank rates, stocks.",
+ "classes": [
+  {
+   "nome": "Juros (bancos centrais)",
+   "tendencia": "a subir",
+   "forca": 3,
+   "leitura": "28 stories today. Top one: Stock Market Today: Warsh Defends Fed Inflation Record After Rate Hike (Wall Street Journal).",
+   "a_favor": [
+    "Stock Market Today: Warsh Defends Fed Inflation Record Afte…"
+   ],
+   "riscos": [
+    "The recent stock market slide complicates the Fed’s interes…"
+   ],
+   "perfil": "Affects everyone's deposits, loans and bonds."
+  },
+  {
+   "nome": "Tecnologia",
+   "tendencia": "estável",
+   "forca": 3,
+   "leitura": "24 stories today. Top one: Nvidia&#x2019;s Auditor, PwC, Now Holds the Real Power Over Jensen Huang (Wall Street Journal).",
+   "a_favor": [],
+   "riscos": [],
+   "perfil": "Long horizon and tolerance for high volatility."
+  },
+  {
+   "nome": "Ações",
+   "tendencia": "a subir",
+   "forca": 3,
+   "leitura": "15 stories today. Top one: Canada stocks higher at close of trade; S&P/TSX Composite up 0.72% (Investing.com).",
+   "a_favor": [
+    "Canada stocks higher at close of trade; S&P/TSX Composite u…"
+   ],
+   "riscos": [],
+   "perfil": "Long horizon and tolerance for temporary losses."
+  },
+  {
+   "nome": "Fundos",
+   "tendencia": "estável",
+   "forca": 3,
+   "leitura": "6 stories today. Top one: Hong Kong passes ‘game-changing’ tax cuts for asset managers (Financial Times).",
+   "a_favor": [],
+   "riscos": [],
+   "perfil": "People who want to diversify with professional management."
+  },
+  {
+   "nome": "Inflação",
+   "tendencia": "misto",
+   "forca": 2,
+   "leitura": "4 stories today. Top one: Mexico stocks higher at close of trade; S&P/BMV IPC up 0.38% (Investing.com).",
+   "a_favor": [
+    "Mexico stocks higher at close of trade; S&P/BMV IPC up 0.38%"
+   ],
+   "riscos": [
+    "November Home Sales Plunge to Lowest Point Since 2010 Amid…"
+   ],
+   "perfil": "Affects everyone's purchasing power."
+  },
+  {
+   "nome": "Depósitos e poupança",
+   "tendencia": "estável",
+   "forca": 2,
+   "leitura": "4 stories today. Top one: I&#x2019;m 68, retired and live on $98,000 a year. Would a $400,000 lump-sum settlement kill me in taxes? (MarketWatch).",
+   "a_favor": [],
+   "riscos": [],
+   "perfil": "Emergency fund and short-term goals."
+  },
+  {
+   "nome": "Matérias-primas",
+   "tendencia": "estável",
+   "forca": 2,
+   "leitura": "3 stories today. Top one: Scotland’s oil and gas specialists turn to defence as North Sea dries up (Financial Times).",
+   "a_favor": [],
+   "riscos": [],
+   "perfil": "A small slice of a portfolio, for diversification only."
+  }
+ ],
+ "temas": [
+  "What the ECB does and why it touches your money",
+  "Concentration: the risk of betting on one sector",
+  "Volatility is not the same as losing money"
+ ]
+}
