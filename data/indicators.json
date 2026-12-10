@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T21:46:57.497Z",
+ "updatedAt": "2026-12-10T23:35:54.917Z",
  "items": [
   {
    "k": "inf_pt",
@@ -88,12 +88,12 @@
   {
    "k": "pt10y",
    "label": "PT 10-year government bond",
-   "value": 3.92,
+   "value": 3.74,
    "unit": "%",
    "dec": 2,
-   "period": "Oct 2026 average",
-   "prev": 3.85,
-   "prevPeriod": "Sep 2026",
+   "period": "Nov 2026 average",
+   "prev": 3.92,
+   "prevPeriod": "Oct 2026",
    "source": "ECB",
    "url": "https://data.ecb.europa.eu/data/datasets/IRS"
   }

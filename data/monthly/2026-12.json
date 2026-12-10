@@ -1,62 +1,67 @@
 {
- "titulo": "Tech Volatility and AI Jitters Dent Market Confidence",
- "resumo": "Financial markets faced a tumultuous period as artificial intelligence enthusiasm collided with mounting regulatory and corporate governance scandals. **Nvidia tumbled significantly** after its chief executive faced sharp congressional questioning regarding chip exports to China and internal control weaknesses. Meanwhile, **weaker macroeconomic data**, including an unexpected drop in US employment, amplified anxieties over growth and monetary tightening. Amid the tech-sector turbulence, investors also navigated geopolitical pressures and sharp swings in digital assets.",
+ "titulo": "Hawkish Fed Hike and AI Turbulence Shake Global Markets",
+ "resumo": "Financial markets faced renewed pressure in early December as the Federal Reserve raised interest rates and guided towards additional tightening into 2027. **Technology equities slumped** following acute corporate governance turmoil at Nvidia, alongside financing strains across artificial intelligence infrastructure projects. Energy markets remained tight with Brent crude climbing to $101.36 a barrel, adding persistence to inflation pressures. European sovereign bond yields eased slightly, even as **euro area inflation stood firm at 3.7%**.",
  "sumup": {
-  "frase": "Markets navigated severe tech volatility and **regulatory scrutiny** while awaiting key central bank rate decisions.",
-  "palavra": "Cautious",
-  "porque": "Investors digested governance scandals in major tech firms alongside shifting labor data and anticipated monetary tightening."
+  "frase": "Markets retreated as **monetary tightening** and spreading **AI doubts** eroded investor confidence.",
+  "palavra": "Risk-off",
+  "porque": "The Fed hiked rates, Nvidia faced intense scrutiny, and high crude stoked stagflation worries."
  },
  "drivers": [
   {
-   "factor": "Nvidia governance and export scrutiny",
+   "factor": "Federal Reserve hikes interest rates",
    "efeito": "negative",
-   "texto": "Nvidia shares slid and the company delayed its quarterly SEC filing after citing material weaknesses in internal controls following congressional hearings. The turmoil weighed heavily on major indexes and broader US tech stocks."
+   "texto": "The Federal Reserve raised rates on 9 December despite political pushback, signaling up to three further increases in 2027. The US 2-year yield rose 4bp this month to 4.78%, while the S&P 500 slipped 1.2% month-to-date to 7258.07."
   },
   {
-   "factor": "Weak US payrolls data",
+   "factor": "Nvidia governance and export crisis",
+   "efeito": "negative",
+   "texto": "Nvidia delayed its 10-Q filing citing material internal control weaknesses and cut CEO Jensen Huang's base pay to $1 amid congressional probes into Chinese chip smuggling. Tech sentiment soured broadly, dragging the Nasdaq down 1.7% to 24063.38."
+  },
+  {
+   "factor": "Persistent crude oil strength",
+   "efeito": "negative",
+   "texto": "Brent crude rose 2.2% this month to $101.36 a barrel, extending its year-to-date surge to 65.2% amid Middle East tensions. Elevated energy costs fueled sticky headline inflation, complicating global central bank trajectories."
+  },
+  {
+   "factor": "US labour market unexpected contraction",
    "efeito": "mixed",
-   "texto": "The US economy unexpectedly shed 6,000 jobs in November while the unemployment rate sank to 4%. Two-year Treasury yields rallied following the release as markets debated future monetary policy paths."
+   "texto": "US non-farm payrolls dropped by an unexpected 6,000 jobs in November, raising stagflation alarms in light of the Fed's hawkish stance. The 10-year US Treasury yield dipped 1bp this month to 4.92% as growth anxieties offset inflation fears."
   },
   {
-   "factor": "Cryptocurrency selloff",
+   "factor": "AI infrastructure financing hurdles",
    "efeito": "negative",
-   "texto": "Bitcoin plunged below $50,000 for the first time in two years amid mounting security fears related to advanced artificial intelligence capabilities. The sharp sell-off triggered extensive liquidations across digital asset platforms."
-  },
-  {
-   "factor": "Rising government bond yields",
-   "efeito": "negative",
-   "texto": "US borrowing costs rose as the two-year Treasury note yield jumped 0.11 percentage points during the period. Meanwhile, the 10-year yield stood at 5.08%, marking a 15bp increase over the month."
+   "texto": "Nscale paused construction work on Anthropic data centres due to funding delays, calling a $44.6 billion project pipeline into question. US high-yield credit spreads widened 5bp this month to 3.65 as credit markets priced in rising defaults."
   }
  ],
  "themes": [
   {
-   "titulo": "Artificial Intelligence Buildout Under Scrutiny",
-   "texto": "The high-flying artificial intelligence sector faced a reality check as regulatory pressures and corporate governance issues caught up with market leaders. Investors reassessed valuations as congressional scrutiny intensified over semiconductor supply chains and compliance. Despite these hurdles, institutional interest in infrastructure development remains a pivotal force across global exchanges."
+   "titulo": "Federal Reserve monetary divergence",
+   "texto": "Under Kevin Warsh, the Fed pushed forward with higher policy rates to suppress inflation, lifting 2-year US yields to 4.78%. Conversely, European benchmark rates remained steady, with the ECB deposit rate at 2.5% and the euro area 2-year yield slipping 5bp to 2.9764%. This widening interest-rate differential weighed on the euro, keeping EUR/USD depressed at 1.0855, down 7.6% year-to-date."
   },
   {
-   "titulo": "Shifting Labor Markets and Central Bank Policy",
-   "texto": "Labor data showed an unexpected contraction of 6,000 jobs in November, even as the unemployment rate dipped to 4%. With inflation in the euro area at 3.7% and Portuguese inflation at 3.4%, central banks continue to weigh restrictive policy stances. Bond markets reacted sensitively, with US 10-year yields holding near 5.08%."
+   "titulo": "AI valuation and governance reckoning",
+   "texto": "Mounting geopolitical scrutiny over chip diversions to China and internal governance failures pushed market leaders like Nvidia onto the defensive. Strains extended into heavy capital commitments as neocloud firms hit debt hurdles, threatening extensive data-centre expansions. Investors began demanding clearer returns, spurring rotation away from concentrated tech positions that had dominated year-to-date performance."
   },
   {
-   "titulo": "Cryptocurrency Vulnerability and Security",
-   "texto": "Digital assets experienced severe downward pressure, with Bitcoin falling below $50,000 amid concerns that advanced artificial intelligence could compromise existing cryptography. Major crypto exchanges and blockchain networks accelerated plans to transition toward post-quantum security measures to reassure jittery investors."
+   "titulo": "High inflation and credit strain",
+   "texto": "Headline inflation remained stubborn at 3.7% in the euro area and 3.4% in Portugal for November, compounded by Brent crude trading above $100 per barrel. Rising corporate borrowing costs began exposing balance-sheet vulnerabilities, as seen in the ICE BofA high-yield spread widening to 3.65. Analysts warned that prolonged tight financing conditions pose increasing downside risks to highly leveraged corporate debt."
   }
  ],
  "questoes": [
   {
-   "q": "Will tighter export controls and governance scandals derail the broader artificial intelligence rally?",
-   "porque": "Semiconductor giants anchor major equity indices, meaning compliance failures directly threaten tech sector valuations.",
-   "sinais": "Upcoming corporate filings and congressional testimony outcomes will clarify the regulatory impact."
+   "q": "Will tighter monetary policy trigger corporate debt defaults?",
+   "porque": "The Federal Reserve indicated further interest rate increases for 2027 despite credit spreads widening and signs of labour deceleration.",
+   "sinais": "Upcoming corporate delinquency statistics and high-yield credit spread movements."
   },
   {
-   "q": "How will the Federal Reserve adjust its policy path following an unexpected drop in November payrolls?",
-   "porque": "Contrasting labor indicators complicate the central bank's task of balancing inflation control with economic growth.",
-   "sinais": "The official rate announcement and accompanying economic projections will dictate short-term fixed income trends."
+   "q": "Can AI capital spending survive tightening financing conditions?",
+   "porque": "Data-centre funding stalls and delays threaten billions in planned capital commitments across the artificial intelligence supply chain.",
+   "sinais": "Quarterly corporate capital expenditure announcements and updates on paused infrastructure projects."
   },
   {
-   "q": "Can decentralized digital assets successfully implement post-quantum cryptographic defenses before security risks materialize?",
-   "porque": "Market confidence in cryptocurrencies relies heavily on perceived immutability against emerging technological threats.",
-   "sinais": "Developer consensus adoption rates and network upgrade schedules will signal readiness."
+   "q": "Will crude above $100 prolong central bank tightening?",
+   "porque": "Brent crude's 65.2% year-to-date advance exerts persistent upward pressure on consumer prices across both the US and Europe.",
+   "sinais": "Monthly HICP and CPI inflation prints alongside crude shipping flow updates."
   }
  ],
  "mercados": [
@@ -65,10 +70,10 @@
    "name": "S&P 500",
    "source": "S&P Dow Jones Indices",
    "kind": "price",
-   "value": 7405.98,
-   "asOf": "2026-12-03",
-   "chg": 0.8,
-   "ytd": 8.2,
+   "value": 7258.07,
+   "asOf": "2026-12-09",
+   "chg": -1.2,
+   "ytd": 6,
    "unit": "%"
   },
   {
@@ -76,10 +81,10 @@
    "name": "Nasdaq Composite",
    "source": "Nasdaq",
    "kind": "price",
-   "value": 24186.78,
-   "asOf": "2026-12-04",
-   "chg": -1.2,
-   "ytd": 4.1,
+   "value": 24063.38,
+   "asOf": "2026-12-09",
+   "chg": -1.7,
+   "ytd": 3.5,
    "unit": "%"
   },
   {
@@ -87,10 +92,10 @@
    "name": "VIX (US equity volatility)",
    "source": "Cboe",
    "kind": "level",
-   "value": 21.67,
-   "asOf": "2026-12-04",
-   "chg": -1.3,
-   "ytd": 44.9,
+   "value": 20.73,
+   "asOf": "2026-12-09",
+   "chg": -5.1,
+   "ytd": 38.7,
    "unit": "%"
   },
   {
@@ -98,10 +103,10 @@
    "name": "US Treasury 2-year yield",
    "source": "US Treasury / Federal Reserve",
    "kind": "yield",
-   "value": 4.86,
-   "asOf": "2026-12-03",
-   "chg": 12,
-   "ytd": 139,
+   "value": 4.78,
+   "asOf": "2026-12-09",
+   "chg": 4,
+   "ytd": 131,
    "unit": "bp"
   },
   {
@@ -109,10 +114,10 @@
    "name": "US Treasury 10-year yield",
    "source": "US Treasury / Federal Reserve",
    "kind": "yield",
-   "value": 5.08,
-   "asOf": "2026-12-03",
-   "chg": 15,
-   "ytd": 90,
+   "value": 4.92,
+   "asOf": "2026-12-09",
+   "chg": -1,
+   "ytd": 74,
    "unit": "bp"
   },
   {
@@ -120,10 +125,10 @@
    "name": "Euro area 2-year yield (AAA)",
    "source": "European Central Bank",
    "kind": "yield",
-   "value": 3.0137,
-   "asOf": "2026-12-04",
-   "chg": -1,
-   "ytd": 91,
+   "value": 2.9764,
+   "asOf": "2026-12-09",
+   "chg": -5,
+   "ytd": 87,
    "unit": "bp"
   },
   {
@@ -131,10 +136,10 @@
    "name": "Euro area 10-year yield (AAA)",
    "source": "European Central Bank",
    "kind": "yield",
-   "value": 3.265,
-   "asOf": "2026-12-04",
-   "chg": -4,
-   "ytd": 32,
+   "value": 3.2302,
+   "asOf": "2026-12-09",
+   "chg": -8,
+   "ytd": 28,
    "unit": "bp"
   },
   {
@@ -142,10 +147,10 @@
    "name": "EUR/USD",
    "source": "European Central Bank",
    "kind": "fx",
-   "value": 1.0865,
-   "asOf": "2026-12-07",
-   "chg": -0.3,
-   "ytd": -7.5,
+   "value": 1.0855,
+   "asOf": "2026-12-10",
+   "chg": -0.4,
+   "ytd": -7.6,
    "unit": "%"
   },
   {
@@ -153,10 +158,10 @@
    "name": "Brent crude (USD a barrel)",
    "source": "US Energy Information Administration",
    "kind": "price",
-   "value": 98.28,
-   "asOf": "2026-12-01",
-   "chg": -0.9,
-   "ytd": 60.2,
+   "value": 101.36,
+   "asOf": "2026-12-08",
+   "chg": 2.2,
+   "ytd": 65.2,
    "unit": "%"
   },
   {
@@ -164,95 +169,95 @@
    "name": "US high-yield credit spread",
    "source": "ICE BofA",
    "kind": "yield",
-   "value": 3.55,
-   "asOf": "2026-12-04",
-   "chg": -5,
-   "ytd": 74,
+   "value": 3.65,
+   "asOf": "2026-12-09",
+   "chg": 5,
+   "ytd": 84,
    "unit": "bp"
   }
  ],
  "momentos": [
   {
-   "data": "1 Dec",
-   "facto": "Brent crude opened the month trading at 98.28 dollars a barrel."
-  },
-  {
    "data": "2 Dec",
-   "facto": "The Financial Times reported that legendary investor Warren Buffett passed away at the age of 96."
-  },
-  {
-   "data": "3 Dec",
-   "facto": "The S&P 500 closed at 7405.98 while the US 10-year Treasury yield reached 5.08%."
+   "facto": "Legendary Berkshire Hathaway investor Warren Buffett passed away at the age of 96."
   },
   {
    "data": "4 Dec",
-   "facto": "The Nasdaq Composite registered at 24186.78 as markets absorbed weaker US payroll data and tech sell-offs."
-  },
-  {
-   "data": "4 Dec",
-   "facto": "Bitcoin plunged below $50,000 for the first time in two years amid fears of AI-driven security threats."
+   "facto": "US non-farm payrolls unexpectedly fell by 6,000 jobs in November while Nvidia delayed its quarterly filing."
   },
   {
    "data": "7 Dec",
-   "facto": "The EUR/USD exchange rate stood at 1.0865 as currency traders balanced positions ahead of central bank meetings."
+   "facto": "Tesla and SpaceX terminated talks on their proposed mega-merger after reaching a valuation deadlock."
+  },
+  {
+   "data": "8 Dec",
+   "facto": "The US Department of Justice charged executives with conspiracy to divert restricted Nvidia technology to China."
+  },
+  {
+   "data": "9 Dec",
+   "facto": "The Federal Reserve raised interest rates and signaled further rate increases ahead for 2027."
+  },
+  {
+   "data": "10 Dec",
+   "facto": "US inflation registered 3.7% as Nscale paused Anthropic data-centre construction over financing delays."
   }
  ],
  "numeros": [
   {
-   "valor": "7405.98",
-   "contexto": "The level of the S&P 500 on December 3, reflecting an 8.2% gain over the year."
-  },
-  {
-   "valor": "5.08%",
-   "contexto": "The US Treasury 10-year yield recorded on December 3, up 90bp over the year."
+   "valor": "$101.36",
+   "contexto": "Price of Brent crude per barrel on 8 December, representing a 65.2% year-to-date increase."
   },
   {
    "valor": "3.7%",
-   "contexto": "The headline inflation rate for the euro area in November 2026."
+   "contexto": "Euro area headline inflation in November 2026, matched by the latest US inflation figure."
   },
   {
-   "valor": "3.4%",
-   "contexto": "The inflation rate in Portugal recorded in November 2026."
+   "valor": "-6,000",
+   "contexto": "Unexpected contraction in US non-farm payrolls reported for November 2026."
   },
   {
-   "valor": "98.28",
-   "contexto": "The price of Brent crude in USD per barrel at the start of December."
+   "valor": "4.78%",
+   "contexto": "US Treasury 2-year yield on 9 December following the Fed's interest rate hike."
+  },
+  {
+   "valor": "2.5%",
+   "contexto": "European Central Bank deposit facility rate, unchanged since 16 September 2026."
   }
  ],
  "classes": [
   {
    "nome": "US Equities",
-   "balanco": "mixed",
-   "leitura": "While the S&P 500 retained a positive yearly gain of 8.2%, recent sessions saw sharp pullbacks led by technology megacap declines."
-  },
-  {
-   "nome": "Government Bonds",
-   "balanco": "rising",
-   "leitura": "Yields drifted higher over the month, with the US 10-year yield touching 5.08% amid ongoing fiscal and monetary supply pressures."
-  },
-  {
-   "nome": "Cryptocurrencies",
    "balanco": "falling",
-   "leitura": "Digital assets suffered heavy liquidations, with Bitcoin plunging below the $50,000 threshold on technological security concerns."
+   "leitura": "Major indices retreated, with the Nasdaq sliding 1.7% and the S&P 500 falling 1.2% this month as tech valuation concerns intensified."
+  },
+  {
+   "nome": "Sovereign Bonds",
+   "balanco": "mixed",
+   "leitura": "US 2-year yields rose 4bp to 4.78% following the Fed hike, while euro area 10-year yields fell 8bp to 3.2302%."
   },
   {
    "nome": "Commodities",
-   "balanco": "mixed",
-   "leitura": "Brent crude hovered near 98.28 dollars a barrel, supported by geopolitical tensions despite broader macroeconomic headwinds."
+   "balanco": "rising",
+   "leitura": "Brent crude maintained upward momentum, gaining 2.2% this month to reach $101.36 a barrel amid persistent supply risks."
   },
   {
    "nome": "Foreign Exchange",
-   "balanco": "steady",
-   "leitura": "The EUR/USD pair held near 1.0865 as currency markets awaited upcoming central bank policy decisions."
+   "balanco": "falling",
+   "leitura": "The euro weakened 0.4% against the greenback to 1.0855, pressured by widening policy rate differentials with the United States."
+  },
+  {
+   "nome": "Corporate Credit",
+   "balanco": "falling",
+   "leitura": "US high-yield spreads widened by 5bp this month to 3.65 as tighter borrowing conditions sparked concern over leveraged corporate debt."
   }
  ],
  "vigiar": [
-  "The outcome of upcoming Federal Reserve monetary policy announcements and interest rate decisions.",
-  "Nvidia's resolution of its delayed SEC financial filings and internal control reviews.",
-  "Broader adoption milestones for post-quantum cryptographic upgrades across digital asset networks.",
-  "Geopolitical developments in the Middle East and their impact on global crude oil supply routes."
+  "The upcoming US CPI and labour market revisions following the surprise decline of 6,000 jobs in November.",
+  "Congressional hearings and DOJ investigations concerning AI chip export compliance at Nvidia and its partners.",
+  "Global oil supply stability as Brent crude hovers above $100 a barrel amid Middle Eastern tensions.",
+  "Financing renegotiations for stalled AI data-centre projects, including Nscale's Anthropic development."
  ],
- "days": 4,
+ "days": 7,
  "final": false,
- "generatedAt": "2026-12-07T20:18:01.636Z"
+ "generatedAt": "2026-12-10T23:38:18.957Z"
 }

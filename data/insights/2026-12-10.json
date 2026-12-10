@@ -1,0 +1,154 @@
+{
+ "auto": true,
+ "date": "2026-12-10",
+ "basedOn": "2026-12-10T23:35:50.876Z",
+ "generatedAt": "2026-12-10T23:35:54.919Z",
+ "resumo": "US shares suffered sharp losses with the Dow falling 1,500 points after the **Federal Reserve increased interest rates**, heightening credit concerns and pressuring debt-heavy technology sectors.",
+ "classes": [
+  {
+   "nome": "Global Equities",
+   "tendencia": "falling",
+   "forca": 3,
+   "leitura": "Stocks slid sharply as the Dow dropped over 1,500 points following higher US interest rate expectations.",
+   "a_favor": [
+    "Long-term demand remains in nuclear energy",
+    "Lower valuations following steep market declines"
+   ],
+   "riscos": [
+    "Dow dropped over 1,500 points",
+    "Tech sector faces AI financing woes"
+   ],
+   "perfil": "Suits long-term investors comfortable with high volatility and potential capital drawdowns."
+  },
+  {
+   "nome": "Corporate Credit",
+   "tendencia": "falling",
+   "forca": 2,
+   "leitura": "Credit conditions are showing classic signs of deterioration after the central bank raised borrowing costs.",
+   "a_favor": [
+    "Higher nominal yields on new issuance",
+    "Less leveraged issuers maintain resilience"
+   ],
+   "riscos": [
+    "Signs of classic credit deterioration emerge",
+    "Higher rates choke off corporate debt"
+   ],
+   "perfil": "Suits income-focused investors willing to assess borrower default risks carefully."
+  },
+  {
+   "nome": "Cash and Deposits",
+   "tendencia": "rising",
+   "forca": 2,
+   "leitura": "Returns on liquid holdings strengthen as the Fed delivered a quarter-percentage-point rate increase.",
+   "a_favor": [
+    "Higher policy rates support deposit yields",
+    "Capital preservation during equity market declines"
+   ],
+   "riscos": [
+    "Persistent inflation erodes real purchasing power",
+    "Reinvestment risk if monetary policy eases"
+   ],
+   "perfil": "Suits conservative savers prioritising capital stability and immediate liquidity over capital growth."
+  },
+  {
+   "nome": "Commodities and Energy",
+   "tendencia": "mixed",
+   "forca": 1,
+   "leitura": "Lower petrol prices reduced headline inflation, though uranium shares fell alongside the broader technology sector.",
+   "a_favor": [
+    "Robust long-term demand for uranium fuel",
+    "Electricity inflation persists across certain markets"
+   ],
+   "riscos": [
+    "Declining petrol prices reduce near-term revenue",
+    "Short-term pullbacks driven by broader sell-offs"
+   ],
+   "perfil": "Suits tactical investors seeking inflation diversification through cyclical physical assets."
+  }
+ ],
+ "temas": [
+  "Understanding interest rate hikes and bond valuations",
+  "How central bank policy affects corporate debt",
+  "Analysing headline inflation versus underlying price components",
+  "Managing portfolio risk during sudden equity market drawdowns"
+ ],
+ "ai": true,
+ "pack": {
+  "carousel": {
+   "title": "Why inflation still hurts your cash",
+   "slides": [
+    {
+     "kind": "hook",
+     "h": "Why your **savings** are quietly shrinking",
+     "big": "",
+     "t": ""
+    },
+    {
+     "kind": "stat",
+     "h": "Euro area **inflation** stays stubborn",
+     "big": "3.7%",
+     "t": "Prices keep climbing faster than most everyday bank accounts pay out."
+    },
+    {
+     "kind": "point",
+     "h": "Bank accounts are **falling behind**",
+     "big": "",
+     "t": "New Portuguese term deposits average just 2.01%, trailing behind price rises."
+    },
+    {
+     "kind": "myth",
+     "h": "‘Savings accounts **never lose** value’",
+     "big": "",
+     "t": "When inflation beats your interest rate, your cash loses buying power."
+    },
+    {
+     "kind": "point",
+     "h": "Always check your **real return**",
+     "big": "",
+     "t": "Subtract inflation from your interest rate to see what you actually gain."
+    },
+    {
+     "kind": "cta",
+     "h": "**Save this** right now",
+     "big": "",
+     "t": "Follow PaperMint for daily finance news freshly minted."
+    }
+   ]
+  },
+  "linkedin": "Markets took a tumble today following fresh inflation data that cemented expectations of tighter central bank policy. When inflation refuses to quieten down, borrowing costs stay elevated and share prices feel the strain.\n\nYet for everyday savers, the bigger story sits right at home.\n\nEuro area inflation reached 3.7% in November, with Portugal recording 3.4%. Meanwhile, the average rate on new term deposits in Portugal stands at 2.01%.\n\nWhen your bank offers 2.01% but prices rise at 3.4%, your savings are quietly losing purchasing power. Even safe cash comes with a real-world cost.\n\nNavigating sticky inflation is not about reckless risks. It starts with knowing your real return: interest minus inflation.\n\nKeeping an emergency cushion is essential. But keeping long-term money entirely in low-yield accounts carries its own quiet cost.\n\n#PersonalFinance #Savings #Inflation",
+  "reel": {
+   "hook": "Your savings account might be losing you money right now.",
+   "script": [
+    "Inflation data just rattled global markets, but the real impact is in your pocket.",
+    "In Portugal, annual inflation is sitting at 3.4 per cent.",
+    "Yet average new term deposits pay only 2.01 per cent.",
+    "That means your cash is growing slower than everyday prices are rising.",
+    "Always work out your real return before locking your cash away."
+   ],
+   "caption": "Is your cash beating inflation? Here is what current rates mean for your savings. Follow PaperMint for daily finance tips."
+  },
+  "faq": [
+   {
+    "q": "Why did stock markets slide after the latest inflation report?",
+    "a": "Higher inflation figures suggest central banks may keep interest rates higher for longer or even raise them further. When borrowing costs rise, company profits can take a hit, which often prompts investors to sell shares."
+   },
+   {
+    "q": "How does inflation affect my cash in the bank?",
+    "a": "Inflation reduces what your money can buy over time. If your bank pays less interest than the inflation rate, your savings lose real purchasing power year after year."
+   },
+   {
+    "q": "What is the gap between Portuguese inflation and savings rates?",
+    "a": "Portuguese inflation was 3.4% in November, while new term deposits averaged 2.01%. This creates a negative real return, meaning deposit interest does not keep up with rising prices."
+   },
+   {
+    "q": "What does Euribor have to do with my mortgage?",
+    "a": "Euribor is the benchmark rate used to determine monthly payments on variable-rate mortgages. With 12-month Euribor at 3.314%, home loan repayments remain relatively costly for borrowers."
+   },
+   {
+    "q": "Does this mean I should stop keeping cash in the bank?",
+    "a": "Not at all, as an emergency fund is essential for unexpected costs. The goal is simply to ensure money meant for the distant future is not slowly eroded by inflation."
+   }
+  ],
+  "generatedAt": "2026-12-10T23:37:32.567Z"
+ }
+}
