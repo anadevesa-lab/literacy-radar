@@ -1,0 +1,113 @@
+{
+ "auto": true,
+ "date": "2026-12-11",
+ "basedOn": "2026-12-11T23:57:03.368Z",
+ "generatedAt": "2026-12-11T23:57:05.386Z",
+ "resumo": "Global markets experienced relief as **crude oil tumbled up to 7.1%**, aiding equity stabilisation, although elevated borrowing rates and debt risks continue to weigh across asset classes.",
+ "classes": [
+  {
+   "nome": "US Equities",
+   "tendencia": "mixed",
+   "forca": 1,
+   "leitura": "Equities rallied on Friday following steep losses, though major indices still closed lower over the week.",
+   "a_favor": [
+    "Lower energy prices providing cost relief",
+    "Technology sector rebound after sharp sell-off"
+   ],
+   "riscos": [
+    "Growing debt fears surrounding technology projects",
+    "Hawkish central bank signals regarding rates"
+   ],
+   "perfil": "Suits growth-oriented investors accepting moderate-to-high capital volatility."
+  },
+  {
+   "nome": "Crude Oil",
+   "tendencia": "falling",
+   "forca": 2,
+   "leitura": "Brent crude sank as much as 7.1% to a four-month low amid Middle East developments.",
+   "a_favor": [
+    "Potential escalation risks regarding export routes"
+   ],
+   "riscos": [
+    "Middle East peace hopes easing supply risks",
+    "Weak global demand projections"
+   ],
+   "perfil": "Suits speculative investors seeking short-term commodity exposure."
+  },
+  {
+   "nome": "Government Bonds",
+   "tendencia": "rising",
+   "forca": 2,
+   "leitura": "Bond prices rose as ten-year Treasury yields dropped rapidly, moving below their September peaks.",
+   "a_favor": [
+    "Falling yields offering capital gains on bonds",
+    "Safe-haven flows amid broader market uncertainty"
+   ],
+   "riscos": [
+    "Officials warning that inflation is worsening",
+    "Threat of further interest rate hikes"
+   ],
+   "perfil": "Suits defensive investors seeking stable income and capital preservation."
+  },
+  {
+   "nome": "Corporate Debt",
+   "tendencia": "falling",
+   "forca": 1,
+   "leitura": "Credit segments showed strain from escalating default fears, capital expenditure hurdles, and approaching debt maturities.",
+   "a_favor": [
+    "Yield premiums available on corporate issuance"
+   ],
+   "riscos": [
+    "Soaring default risks and refinancing showdowns",
+    "High interest rates straining balance sheets"
+   ],
+   "perfil": "Suits income-focused investors tolerant of default and credit risks."
+  }
+ ],
+ "temas": [
+  "How falling oil prices influence equity market inflation expectations",
+  "Understanding the inverse relationship between bond prices and yields",
+  "Operational and cybersecurity risks in pension and investment platforms",
+  "Assessing credit risk and maturity walls in corporate debt"
+ ],
+ "ai": true,
+ "brief": {
+  "one_liner": "Oil tumbled to four-month lows and Wall Street steadied, while UK growth stalled and central bankers warned inflation is far from beaten.",
+  "number": {
+   "value": "-7.1%",
+   "caption": "Fall in Brent crude oil to reach a four-month low"
+  },
+  "stories": [
+   {
+    "i": 3,
+    "title": "Crude awakening: oil prices slide to four-month lows",
+    "whats_going_on": "Brent crude tumbled by as much as 7.1% on Friday, touching its lowest level in four months. The sharp decline was driven by hopes of cooling tensions in the Middle East following political changes in Israel and US moves to restrict military action.",
+    "what_it_means": "Cheaper crude takes immediate pressure off transport networks, shipping costs, and energy-intensive manufacturing. If the drop holds, it could help accelerate the slowdown of headline inflation across Europe and the US.",
+    "why_care": "Falling fuel costs generally ease pressure on everyday household budgets and can help push inflation down, which in turn influences central bank interest rate choices."
+   },
+   {
+    "i": 57,
+    "title": "Britain hits the brakes as October growth stalls",
+    "whats_going_on": "The UK economy failed to grow at all in October, recording 0.0% growth according to official data. The result came in weaker than analysts had forecast, even though broader growth across earlier months remained marginally positive.",
+    "what_it_means": "The flatline suggests that high borrowing costs and cautious consumer spending are continuing to dampen business momentum. It presents a tricky puzzle for the Bank of England as it weighs stubborn inflation against a sluggish domestic economy.",
+    "why_care": "Sluggish economic growth often prompts central banks to consider rate cuts, which can lower mortgage rates over time while also reducing the interest paid on cash savings accounts."
+   },
+   {
+    "i": 8,
+    "title": "Check your inbox: Hargreaves Lansdown issues scam alert",
+    "whats_going_on": "Investment giant Hargreaves Lansdown has warned high-value clients that they face an increased risk of targeted scams following a cyber attack on the platform earlier this week. The broker urged savers to exercise extreme caution with incoming correspondence.",
+    "what_it_means": "Major wealth platforms are increasingly in the crosshairs of cybercriminals seeking credentials and account data. It serves as a reminder that protecting your account security is just as important as choosing where to invest.",
+    "why_care": "Legitimate investment platforms and banks will never contact you out of the blue asking for your password, PIN, or to move funds into a so-called safe account."
+   },
+   {
+    "i": 42,
+    "title": "Fed hawks circle as inflation refuses to play nice",
+    "whats_going_on": "Federal Reserve official Austan Goolsbee warned on Friday that inflation is getting worse, citing stubbornly high prices in services and tech infrastructure. Fellow policymaker Christopher Waller also pushed the case for further interest rate hikes rather than cuts.",
+    "what_it_means": "Hopes for smooth and rapid borrowing cost cuts are hitting a wall of caution from US central bankers. Because the Fed sets the tone for global finance, prolonged US rate firmness keeps global borrowing conditions tighter for longer.",
+    "why_care": "Higher central bank rates generally keep returns on fixed-term cash deposits and money market funds healthy, but they also keep home loans and credit card borrowing costs dearer."
+   }
+  ],
+  "basedOn": "2026-12-11T23:57:03.368Z",
+  "generatedAt": "2026-12-11T23:57:50.790Z"
+ }
+}
