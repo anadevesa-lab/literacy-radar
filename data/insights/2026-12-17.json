@@ -1,77 +1,132 @@
 {
  "auto": true,
  "date": "2026-12-17",
- "basedOn": "2026-12-17T13:50:07.395Z",
- "generatedAt": "2026-12-17T13:50:28.533Z",
- "resumo": "Financial markets navigate **sticky inflation** and central bank decisions amid artificial intelligence advancements.",
+ "basedOn": "2026-12-17T20:00:30.260Z",
+ "generatedAt": "2026-12-17T20:00:51.862Z",
+ "resumo": "Today's talk is mostly about **tech and stocks**. Rising: tech, stocks, central-bank rates. Falling: bonds.",
  "classes": [
   {
-   "nome": "Equities",
-   "tendencia": "mixed",
+   "nome": "Tecnologia",
+   "tendencia": "a subir",
    "forca": 3,
-   "leitura": "Chip deals and tech optimism lifted futures, but bank stocks hit a bear market.",
+   "leitura": "26 stories today. Top one: Google to pay record $1bn over 'pushing' AI tools on children and schools (BBC).",
    "a_favor": [
-    "Tech optimism and chip deals",
-    "Encouraging cancer vaccine trial results"
+    "Google to pay record $1bn over 'pushing' AI tools on childr…"
    ],
-   "riscos": [
-    "Flattening Treasury yield curve",
-    "High valuation of value stocks"
-   ],
-   "perfil": "Suits investors with a higher risk tolerance seeking long-term capital growth."
+   "riscos": [],
+   "perfil": "Long horizon and tolerance for high volatility."
   },
   {
-   "nome": "Bonds",
-   "tendencia": "falling",
-   "forca": 2,
-   "leitura": "Bond investors face low compensation for ballooning deficits and sticky inflation risks.",
+   "nome": "Ações",
+   "tendencia": "a subir",
+   "forca": 3,
+   "leitura": "22 stories today. Top one: Moderna and Merck say mid-stage bladder cancer vaccine trial results encouraging, shares jump (Investing.com).",
    "a_favor": [
-    "Inflation-protected securities targeting Fed levels"
+    "Moderna and Merck say mid-stage bladder cancer vaccine tria…"
    ],
    "riscos": [
-    "Ballooning fiscal deficits",
-    "Sticky inflation expectations"
+    "Is Nvidia shielding executives from its recent stock price…"
    ],
-   "perfil": "Suits cautious investors prioritizing regular income and capital preservation."
+   "perfil": "Long horizon and tolerance for temporary losses."
   },
   {
-   "nome": "Cash and Deposits",
-   "tendencia": "steady",
-   "forca": 2,
-   "leitura": "Deposit rates hold steady as central banks maintain restrictive monetary policy stances.",
+   "nome": "Juros (bancos centrais)",
+   "tendencia": "a subir",
+   "forca": 3,
+   "leitura": "11 stories today. Top one: European shares Hold gains as ECB raises rates and BoE springs hold (Investing.com).",
    "a_favor": [
-    "ECB deposit rate at 2.5%",
-    "New term deposit rate at 2.01%"
+    "European shares Hold gains as ECB raises rates and BoE spri…"
    ],
-   "riscos": [
-    "Inflation eroding purchasing power",
-    "Rate cuts reducing future yields"
-   ],
-   "perfil": "Suits conservative savers requiring immediate liquidity and zero volatility."
+   "riscos": [],
+   "perfil": "Affects everyone's deposits, loans and bonds."
   },
   {
-   "nome": "Real Estate",
-   "tendencia": "mixed",
+   "nome": "Obrigações",
+   "tendencia": "a descer",
    "forca": 2,
-   "leitura": "Landlords offer tenant deals amidst low rental mobility and high new mortgage rates.",
-   "a_favor": [
-    "Steady rental demand support",
-    "New mortgage rate averaging 3.12%"
-   ],
+   "leitura": "4 stories today. Top one: Late signs of a Santa Rally? What history says about a ‘death cross’ in stocks during a rate-hiking cycle and… (Fortune).",
+   "a_favor": [],
    "riscos": [
-    "Landlords offering concessions",
-    "Tough operating market conditions"
+    "Late signs of a Santa Rally? What history says about a ‘dea…"
    ],
-   "perfil": "Suits patient investors seeking physical asset backing and rental income."
+   "perfil": "Medium horizon and tolerance for price swings."
+  },
+  {
+   "nome": "Depósitos e poupança",
+   "tendencia": "estável",
+   "forca": 2,
+   "leitura": "3 stories today. Top one: My £83 a year pension forecast was a shock - it's never too late to start saving (BBC).",
+   "a_favor": [],
+   "riscos": [],
+   "perfil": "Emergency fund and short-term goals."
+  },
+  {
+   "nome": "Economia",
+   "tendencia": "estável",
+   "forca": 1,
+   "leitura": "2 stories today. Top one: Poundland rescued in last-minute deal that will save more than 10,000 jobs (BBC).",
+   "a_favor": [],
+   "riscos": [],
+   "perfil": "Background for saving and investing decisions."
+  },
+  {
+   "nome": "Crédito à habitação",
+   "tendencia": "estável",
+   "forca": 1,
+   "leitura": "2 stories today. Top one: What's happening to UK interest rates and what does it mean for mortgages? (BBC).",
+   "a_favor": [],
+   "riscos": [],
+   "perfil": "Anyone with, or about to take, a mortgage."
   }
  ],
  "temas": [
-  "Inflation impact",
-  "Central bank rates",
-  "Cybersecurity risks",
-  "Artificial intelligence regulation"
+  "Concentration: the risk of betting on one sector",
+  "Volatility is not the same as losing money",
+  "What the ECB does and why it touches your money"
  ],
- "ai": true,
+ "brief": {
+  "one_liner": "Central banks keep cranking borrowing costs while tech stocks stage a festive rebound, leaving savers and borrowers walking a tightrope.",
+  "number": {
+   "value": "2.5%",
+   "caption": "The ECB deposit rate following its third rate hike of the year."
+  },
+  "stories": [
+   {
+    "i": 12,
+    "title": "ECB hikes rates again to tame stubborn inflation",
+    "whats_going_on": "The European Central Bank raised its benchmark deposit rate to 2.5%, marking its third rate increase this year. Policymakers are battling persistent energy-driven inflation pressures that continue to ripple through the wider economy.",
+    "what_it_means": "Central banks are keeping monetary policy tight to cool price growth, even as growth wobbles. Euro area inflation sits at 3.7%, keeping pressure on households.",
+    "why_care": "Higher deposit rates are gentle news for your savings accounts, but anyone with a variable loan or mortgage will feel the pinch as borrowing costs drift upward.",
+    "ai_generated": false
+   },
+   {
+    "i": 33,
+    "title": "Europe holds its ground as central banks diverge",
+    "whats_going_on": "European shares held their gains on Thursday as the European Central Bank pressed ahead with rate hikes while the Bank of England opted to hold its rates steady. Markets are digesting these mixed policy signals across the continent.",
+    "what_it_means": "Different regions face different economic pressures, leading central banks to take distinct paths. Investors are carefully watching how these monetary divergences impact currency and equity valuations.",
+    "why_care": "Cross-border economic shifts can influence everything from the returns on your international investment funds to the cost of your next European holiday.",
+    "ai_generated": false
+   },
+   {
+    "i": 56,
+    "title": "Tech stocks roar back as Wall Street finds its mojo",
+    "whats_going_on": "The Nasdaq soared on Thursday as traders piled back into artificial intelligence stocks, led by a sharp rebound in Nvidia shares. This late-year rally helped restore investor confidence after weeks of choppy trading.",
+    "what_it_means": "Sentiment in the technology sector can shift on a dime, swinging major indexes up and down. Analysts note that momentum trades are giving way to a more selective, tactical approach for the year ahead.",
+    "why_care": "If your pension or portfolio holds broad market index funds, your wealth is tied directly to these tech sector rollercoasters.",
+    "ai_generated": false
+   },
+   {
+    "i": 17,
+    "title": "Global coal demand hits record high amid energy crunch",
+    "whats_going_on": "Oil and gas disruptions stemming from conflict around the Strait of Hormuz forced a sharp reversal in global energy markets, pushing coal use to an all-time high according to the International Energy Agency.",
+    "what_it_means": "Geopolitical shocks can abruptly derail green transitions by forcing countries to fall back on reliable fossil fuels. This emergency pivot highlights the fragility of international energy supply chains.",
+    "why_care": "When global energy inputs get more expensive and chaotic, it eventually trickles down to your utility bills and the cost of everyday consumer goods.",
+    "ai_generated": false
+   }
+  ],
+  "basedOn": "2026-12-17T20:00:30.260Z",
+  "generatedAt": "2026-12-17T20:01:51.863Z"
+ },
  "pack": {
   "carousel": {
    "title": "Finding value when markets get weird",
