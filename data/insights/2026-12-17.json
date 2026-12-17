@@ -1,0 +1,153 @@
+{
+ "auto": true,
+ "date": "2026-12-17",
+ "basedOn": "2026-12-17T13:50:07.395Z",
+ "generatedAt": "2026-12-17T13:50:28.533Z",
+ "resumo": "Financial markets navigate **sticky inflation** and central bank decisions amid artificial intelligence advancements.",
+ "classes": [
+  {
+   "nome": "Equities",
+   "tendencia": "mixed",
+   "forca": 3,
+   "leitura": "Chip deals and tech optimism lifted futures, but bank stocks hit a bear market.",
+   "a_favor": [
+    "Tech optimism and chip deals",
+    "Encouraging cancer vaccine trial results"
+   ],
+   "riscos": [
+    "Flattening Treasury yield curve",
+    "High valuation of value stocks"
+   ],
+   "perfil": "Suits investors with a higher risk tolerance seeking long-term capital growth."
+  },
+  {
+   "nome": "Bonds",
+   "tendencia": "falling",
+   "forca": 2,
+   "leitura": "Bond investors face low compensation for ballooning deficits and sticky inflation risks.",
+   "a_favor": [
+    "Inflation-protected securities targeting Fed levels"
+   ],
+   "riscos": [
+    "Ballooning fiscal deficits",
+    "Sticky inflation expectations"
+   ],
+   "perfil": "Suits cautious investors prioritizing regular income and capital preservation."
+  },
+  {
+   "nome": "Cash and Deposits",
+   "tendencia": "steady",
+   "forca": 2,
+   "leitura": "Deposit rates hold steady as central banks maintain restrictive monetary policy stances.",
+   "a_favor": [
+    "ECB deposit rate at 2.5%",
+    "New term deposit rate at 2.01%"
+   ],
+   "riscos": [
+    "Inflation eroding purchasing power",
+    "Rate cuts reducing future yields"
+   ],
+   "perfil": "Suits conservative savers requiring immediate liquidity and zero volatility."
+  },
+  {
+   "nome": "Real Estate",
+   "tendencia": "mixed",
+   "forca": 2,
+   "leitura": "Landlords offer tenant deals amidst low rental mobility and high new mortgage rates.",
+   "a_favor": [
+    "Steady rental demand support",
+    "New mortgage rate averaging 3.12%"
+   ],
+   "riscos": [
+    "Landlords offering concessions",
+    "Tough operating market conditions"
+   ],
+   "perfil": "Suits patient investors seeking physical asset backing and rental income."
+  }
+ ],
+ "temas": [
+  "Inflation impact",
+  "Central bank rates",
+  "Cybersecurity risks",
+  "Artificial intelligence regulation"
+ ],
+ "ai": true,
+ "pack": {
+  "carousel": {
+   "title": "Finding value when markets get weird",
+   "slides": [
+    {
+     "kind": "hook",
+     "h": "Are you watching the **wrong target**?",
+     "big": "",
+     "t": ""
+    },
+    {
+     "kind": "stat",
+     "h": "Inflation sits at **3.7 percent**",
+     "big": "3.7%",
+     "t": "Euro area figures show price growth remains steady across the region."
+    },
+    {
+     "kind": "point",
+     "h": "Stock market bargains feel **very weird**",
+     "big": "",
+     "t": "Traditional ways of finding cheap shares are yielding unusual results right now."
+    },
+    {
+     "kind": "myth",
+     "h": "\"Tech shares are always **too expensive**\"",
+     "big": "",
+     "t": "Markets bounce back quickly when optimism returns to the sector."
+    },
+    {
+     "kind": "point",
+     "h": "What this means for **your money**",
+     "big": "",
+     "t": "Keep your eyes on the long term and ignore short-term market noise."
+    },
+    {
+     "kind": "cta",
+     "h": "Found this **helpful**? Save and share",
+     "big": "",
+     "t": "Follow PaperMint for fresh financial news daily."
+    }
+   ]
+  },
+  "linkedin": "Stock markets can sometimes feel like a bit of a maze, especially when traditional ways of finding bargains start looking really weird. Recent reports show that investors are hunting for value in unexpected places, while tech shares bounce back on renewed optimism.\n\nAt the same time, broader economic indicators remind us why keeping an eye on the bigger picture matters. Euro area inflation is currently sitting at 3.7%, while the European Central Bank deposit rate holds at 2.5%.\n\nWhen markets move fast and headlines shout about corrections past and present, it is easy to get swept up in the noise. The secret for everyday savers? Stick to your strategy, tune out the drama, and remember that chasing quick wins rarely beats steady patience. How are you navigating the current market mood?\n\n#PersonalFinance #Investing #PaperMint",
+  "reel": {
+   "hook": "Why hunting for stock market bargains feels so weird right now.",
+   "script": [
+    "Markets are doing some strange things lately.",
+    "Traditional ways of finding cheap shares just are not working the same way.",
+    "Meanwhile, tech stocks are bouncing back as optimism returns.",
+    "With euro area inflation at 3.7 percent, the economy keeps shifting.",
+    "Stay focused on your long-term goals and ignore the daily noise."
+   ],
+   "caption": "Markets feel weird and bargains are harder to spot. Here is what you need to know about the latest shifts."
+  },
+  "faq": [
+   {
+    "q": "Why do stock market bargains feel weird right now?",
+    "a": "Traditional valuation methods are producing unusual results as investors search for value in unexpected sectors. Markets often behave unpredictably when economic conditions shift."
+   },
+   {
+    "q": "What is the current inflation rate in the euro area?",
+    "a": "Euro area inflation stands at 3.7%. This indicator helps us understand how consumer prices are changing across the region."
+   },
+   {
+    "q": "What is the current ECB deposit rate?",
+    "a": "The European Central Bank deposit rate is currently 2.5%. This rate influences borrowing costs and savings returns across the bloc."
+   },
+   {
+    "q": "Why are tech stocks bouncing back?",
+    "a": "Tech shares recently jumped following a return of investor optimism. Markets frequently react swiftly to shifting sentiment in major sectors."
+   },
+   {
+    "q": "How should everyday savers react to market corrections?",
+    "a": "Savers should focus on long-term goals rather than reacting to short-term volatility. Past performance is not a guide to future results."
+   }
+  ],
+  "generatedAt": "2026-12-17T13:51:40.038Z"
+ }
+}
