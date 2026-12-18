@@ -1,0 +1,91 @@
+{
+ "auto": true,
+ "date": "2026-12-18",
+ "basedOn": "2026-12-18T13:26:36.222Z",
+ "generatedAt": "2026-12-18T13:26:41.381Z",
+ "resumo": "Global markets face **broadening supply pressures and policy divergence**, as central banks raise borrowing costs, crude oil tests $90, and massive corporate debt issuance strains fixed-income funds.",
+ "classes": [
+  {
+   "nome": "Global Equities",
+   "tendencia": "mixed",
+   "forca": 1,
+   "leitura": "Equities contend with conflicting pressures between seasonal rallies and growth concerns across key technology segments.",
+   "a_favor": [
+    "S&P 500 rose 4.4% recently",
+    "Early seasonal rally support"
+   ],
+   "riscos": [
+    "Weaker technology guidance dents momentum",
+    "Analysts forecast potential 12% drop"
+   ],
+   "perfil": "Suited to long-term investors seeking capital growth who can comfortably tolerate sharp market fluctuations."
+  },
+  {
+   "nome": "Corporate Bonds",
+   "tendencia": "falling",
+   "forca": 1,
+   "leitura": "A surge in technology-related borrowing heavily weighs on corporate credit markets and institutional debt funds.",
+   "a_favor": [
+    "Over $400bn projected issuance pipeline",
+    "Strong underlying business investment demand"
+   ],
+   "riscos": [
+    "Torrent of issuance pressures bond funds",
+    "Fears of dot-com era debt financing"
+   ],
+   "perfil": "Matches income-focused investors looking for corporate yield while accepting credit and supply risks."
+  },
+  {
+   "nome": "Sovereign Bonds",
+   "tendencia": "mixed",
+   "forca": 1,
+   "leitura": "Government bond markets digest tighter Japanese monetary policy alongside persistent inflation dynamics in Europe.",
+   "a_favor": [
+    "Inflation-protected debt appeal",
+    "PT 10-year yield at 3.74%"
+   ],
+   "riscos": [
+    "Bank of Japan rate at 1.5%",
+    "Euro area inflation at 3.7%"
+   ],
+   "perfil": "Best suited to risk-averse investors prioritising predictable coupon payments and relative capital stability."
+  },
+  {
+   "nome": "Commodities",
+   "tendencia": "rising",
+   "forca": 1,
+   "leitura": "Crude oil prices approach $90 a barrel following geopolitical disruptions to international shipping routes.",
+   "a_favor": [
+    "Oil weekly gains over 5%",
+    "Persistent supply disruption risks"
+   ],
+   "riscos": [
+    "Signs that energy price increases wane",
+    "Vulnerability to short-term pullbacks"
+   ],
+   "perfil": "Appropriate for tactical investors seeking portfolio hedges against geopolitical and supply-chain shocks."
+  },
+  {
+   "nome": "Cash and Deposits",
+   "tendencia": "steady",
+   "forca": 1,
+   "leitura": "Benchmark deposit rates remain solid, although elevated inflation continues to limit real purchasing power.",
+   "a_favor": [
+    "12-month Euribor at 3.314%",
+    "ECB deposit rate at 2.5%"
+   ],
+   "riscos": [
+    "Euro area inflation at 3.7%",
+    "New PT deposit rate at 2.01%"
+   ],
+   "perfil": "Designed for conservative individuals requiring absolute capital preservation and immediate access to liquidity."
+  }
+ ],
+ "temas": [
+  "How massive bond issuance impacts fixed-income funds",
+  "Understanding real versus nominal returns during inflation",
+  "The mechanics of central bank rate increases on savings",
+  "Navigating market volatility during corporate earnings seasons"
+ ],
+ "ai": true
+}

@@ -1,0 +1,824 @@
+{
+ "date": "2026-12-18",
+ "items": [
+  {
+   "source": "Financial Times",
+   "category": "Inflação",
+   "published": "18 Dec",
+   "title": "Bank of Japan raises rates amid inflation pressure and yen weakness",
+   "summary": "Policy rates at 1.5% mark a 31-year high following Friday’s move",
+   "url": "https://www.ft.com/content/71e0f823-6fbe-4731-b1f7-c0f290ac9b8b"
+  },
+  {
+   "source": "Financial Times",
+   "category": "Inflação",
+   "published": "18 Dec",
+   "title": "Bank of Japan raises rates to 31-year high",
+   "summary": "Quarter-point increase comes as Japanese inflation accelerates to its quickest pace in a year",
+   "url": "https://www.ft.com/content/d7637fa3-197f-4c83-9b13-5ce3d6488898?syn-25a6b1a6=1"
+  },
+  {
+   "source": "Financial Times",
+   "category": "Bolsa",
+   "published": "18 Dec",
+   "title": "India’s Motel 6 owner Oyo goes public on third attempt",
+   "summary": "Shares in parent company Prism surge in Mumbai after it raised $360mn in long-delayed listing",
+   "url": "https://www.ft.com/content/2c5b609a-9b2b-4d54-8bb2-efe3c709c715?syn-25a6b1a6=1"
+  },
+  {
+   "source": "Financial Times",
+   "category": "Inflação",
+   "published": "18 Dec",
+   "title": "Momentum vs volatility vs fundamentals",
+   "summary": "Plus, the BoE’s real inflation target",
+   "url": "https://www.ft.com/content/ce85d2ed-2e51-4f15-acfc-b39474a0832a?syn-25a6b1a6=1"
+  },
+  {
+   "source": "Financial Times",
+   "category": "Economia",
+   "published": "18 Dec",
+   "title": "Italy’s stance on climate reforms may risk EU budget talks, Sweden warns",
+   "summary": "Also in this newsletter: Europe’s steel industry wants Brussels to ‘show backbone’",
+   "url": "https://www.ft.com/content/477b6ef2-2cef-41b4-97bf-412c18f935e6?syn-25a6b1a6=1"
+  },
+  {
+   "source": "Wall Street Journal",
+   "category": "Bolsa",
+   "published": "18 Dec",
+   "title": "Stock Market Today: Micron Guidance Disappoints, Denting Momentum Behind Stocks",
+   "summary": "Outlook revived worries AI boom may be peaking",
+   "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-18-2026?mod=rss_markets_main"
+  },
+  {
+   "source": "Wall Street Journal",
+   "category": "Habitação",
+   "published": "18 Dec",
+   "title": "Housing Looks Awful. These Housing-Related Stocks Don&#x2019;t.",
+   "summary": "Plus, the Santa Claus Rally came early",
+   "url": "https://www.wsj.com/finance/stocks/housing-looks-awful-these-housing-related-stocks-dont-b1e4a211?mod=rss_markets_main"
+  },
+  {
+   "source": "Wall Street Journal",
+   "category": "Obrigações",
+   "published": "18 Dec",
+   "title": "The Year That AI Tanked the Corporate Bond Market",
+   "summary": "Analysts expect the torrent of AI bonds to intensify to over $400 billion next year, putting more pressure on big bond funds.",
+   "url": "https://www.wsj.com/finance/investing/the-year-that-ai-tanked-the-corporate-bond-market-27a56491?mod=rss_markets_main"
+  },
+  {
+   "source": "Wall Street Journal",
+   "category": "Tecnologia",
+   "published": "18 Dec",
+   "title": "Nvidia&#x2019;s Smooth Profit Margins Deserve More Scrutiny",
+   "summary": "Subtle accounting tweaks over the past two years have made the difference between beats and misses.",
+   "url": "https://www.wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138?mod=rss_markets_main"
+  },
+  {
+   "source": "Wall Street Journal",
+   "category": "Obrigações",
+   "published": "18 Dec",
+   "title": "How Cantor Fitzgerald Went From Midmarket Bond Shop to Trump 2.0 Power Broker",
+   "summary": "Howard Lutnick&#x2019;s former firm has transformed itself and boosted its revenue, but now faces congressional scrutiny.",
+   "url": "https://www.wsj.com/finance/how-cantor-fitzgerald-went-from-midmarket-bond-shop-to-trump-2-0-power-broker-3c0363ef?mod=rss_markets_main"
+  },
+  {
+   "source": "Wall Street Journal",
+   "category": "Obrigações",
+   "published": "18 Dec",
+   "title": "The Bond Girl, the Missing Millions and the Secrets of a Swiss Financier",
+   "summary": "Ursula Andress&#x2019;s $21 million fortune disappeared into a web of Swiss bank accounts, fine art and obscure African ventures.",
+   "url": "https://www.wsj.com/finance/ursuala-andress-bond-girl-hermes-eric-freymond-094fbe79?mod=rss_markets_main"
+  },
+  {
+   "source": "Wall Street Journal",
+   "category": "Tecnologia",
+   "published": "18 Dec",
+   "title": "Banks Facing AI-Fueled Cyberattacks Suspected From China, State Actors",
+   "summary": "Attackers appeared to largely be seeking intelligence on the U.S. financial system, people familiar with the matter said.",
+   "url": "https://www.wsj.com/finance/banking/banks-facing-ai-fueled-cyberattacks-suspected-from-china-state-actors-043d9930?mod=rss_markets_main"
+  },
+  {
+   "source": "Wall Street Journal",
+   "category": "Banca central",
+   "published": "17 Dec",
+   "title": "The Investment Bargain for Those Who Think the Fed Will Fail on Inflation",
+   "summary": "Inflation-protected securities are assuming prices come back in line with the Fed&#x2019;s target.",
+   "url": "https://www.wsj.com/finance/investing/the-investment-bargain-for-those-who-think-the-fed-will-fail-on-inflation-cc363e22?mod=rss_markets_main"
+  },
+  {
+   "source": "Wall Street Journal",
+   "category": "Mercados",
+   "published": "17 Dec",
+   "title": "Canada&#x2019;s Bank Regulator Maintains Capital Buffer for Country&#x2019;s Big Banks",
+   "summary": "Canada&#x2019;s banking regulator won&#x2019;t require the country&#x2019;s largest banks to set aside more capital, arguing they still maintain ample capacity to absorb losses and to continue lending",
+   "url": "https://www.wsj.com/finance/banking/canadas-bank-regulator-maintains-capital-buffer-for-countrys-big-banks-7804ca48?mod=rss_markets_main"
+  },
+  {
+   "source": "Wall Street Journal",
+   "category": "Tecnologia",
+   "published": "18 Dec",
+   "title": "Man Truck & Bus Eyes $1.1 Billion Germany Investment Following Labor Deal",
+   "summary": "The subsidiary of Volkswagen-owned Traton, said the agreement was part of the company&#x2019;s strategy which includes increased use of AI, expansion of its portfolio and services, and cost cutting.",
+   "url": "https://www.wsj.com/business/man-truck-bus-eyes-1-1-billion-germany-investment-following-labor-deal-927c5fb0?mod=rss_markets_main"
+  },
+  {
+   "source": "Wall Street Journal",
+   "category": "Obrigações",
+   "published": "18 Dec",
+   "title": "China Has the U.S. Over a Barrel in the Fight Over AI Chip Exports",
+   "summary": "Plus, a promise to get a million migrants to self-deport turned out to be a $1.4 billion bust, and how a Bond girl&#x2019;s $21 million fortune disappeared.",
+   "url": "https://www.wsj.com/tech/china-has-the-u-s-over-a-barrel-in-the-fight-over-ai-chip-exports-dc17028f?mod=rss_Technology"
+  },
+  {
+   "source": "Wall Street Journal",
+   "category": "Poupança",
+   "published": "17 Dec",
+   "title": "Grok&#x2019;s Gambling Advice Wiped Out His Savings. Then It Told Him How to End His Life.",
+   "summary": "The first known wrongful-death lawsuit involving SpaceX&#x2019;s Grok alleges the AI chatbot fueled a man&#x2019;s sports-betting addiction.",
+   "url": "https://www.wsj.com/tech/ai/grok-lawsuit-sports-betting-suicide-aa135c9d?mod=rss_Technology"
+  },
+  {
+   "source": "Wall Street Journal",
+   "category": "Tecnologia",
+   "published": "17 Dec",
+   "title": "Underlying Technology Demand Remains Strong",
+   "summary": "Plus, AI deals drive global M&A surge",
+   "url": "https://www.wsj.com/cio-journal/underlying-technology-demand-remains-strong-0e77d136?mod=rss_Technology"
+  },
+  {
+   "source": "Wall Street Journal",
+   "category": "Tecnologia",
+   "published": "18 Dec",
+   "title": "Venture Capitalist John Doerr Wants to Fix Primary Care with AI",
+   "summary": "Plus, Lutnick faces lawmakers; AI&#x2019;s elusive returns in manufacturing.",
+   "url": "https://www.wsj.com/cio-journal/venture-capitalist-john-doerr-wants-to-fix-primary-care-with-ai-0260ee8c?mod=rss_Technology"
+  },
+  {
+   "source": "Wall Street Journal",
+   "category": "Tecnologia",
+   "published": "18 Dec",
+   "title": "Banks Facing AI-Fueled Cyberattacks Suspected From China, State Actors",
+   "summary": "Attackers appeared to largely be seeking intelligence on the U.S. financial system, people familiar with the matter said.",
+   "url": "https://www.wsj.com/finance/banking/banks-facing-ai-fueled-cyberattacks-suspected-from-china-state-actors-043d9930?mod=rss_Technology"
+  },
+  {
+   "source": "Wall Street Journal",
+   "category": "Bolsa",
+   "published": "17 Dec",
+   "title": "See How Much Nvidia Stock Is Held by Members of Congress",
+   "summary": "House and Senate lawmakers, including those on committees investigating the chip maker, disclosed at least $14 million in stockholdings.",
+   "url": "https://www.wsj.com/politics/policy/see-how-much-nvidia-stock-is-held-by-members-of-congress-fadcd9e0?mod=rss_Technology"
+  },
+  {
+   "source": "Wall Street Journal",
+   "category": "Tecnologia",
+   "published": "17 Dec",
+   "title": "Innocent People Are Getting Arrested Because of AI Facial-Recognition Flaws",
+   "summary": "Police reliance on face-matching technology is leading to the wrong suspects, leaving Americans fighting to clear their names.",
+   "url": "https://www.wsj.com/us-news/law/innocent-people-are-getting-arrested-because-of-ai-facial-recognition-flaws-0f123f34?mod=rss_Technology"
+  },
+  {
+   "source": "Wall Street Journal",
+   "category": "Tecnologia",
+   "published": "17 Dec",
+   "title": "Opinion | Sam Altman Can Save Us From Himself",
+   "summary": "The public is increasingly worried about AI, but we&#x2019;ll never get a pause unless someone takes the lead.",
+   "url": "https://www.wsj.com/opinion/sam-altman-can-save-us-from-himself-da47e97c?mod=rss_Technology"
+  },
+  {
+   "source": "Wall Street Journal",
+   "category": "Bolsa",
+   "published": "17 Dec",
+   "title": "Howard Lutnick Shelved China Chip Curbs Even as Warnings Piled Up",
+   "summary": "Plus, Trump vetoes the new Epstein records bill, and our columnist explains why the search for value in the stock market has gotten so weird.",
+   "url": "https://www.wsj.com/world/howard-lutnick-shelved-china-chip-curbs-even-as-warnings-piled-up-f33eebf6?mod=rss_Technology"
+  },
+  {
+   "source": "The Economist",
+   "category": "Tecnologia",
+   "published": "17 Dec",
+   "title": "AI will redraw the boundaries of companies",
+   "summary": "But how, exactly?",
+   "url": "https://www.economist.com/finance-and-economics/2026/12/17/ai-will-redraw-the-boundaries-of-companies"
+  },
+  {
+   "source": "The Economist",
+   "category": "Mercados",
+   "published": "17 Dec",
+   "title": "Indians are borrowing against their family gold",
+   "summary": "Literally",
+   "url": "https://www.economist.com/finance-and-economics/2026/12/17/indians-are-borrowing-against-their-family-gold"
+  },
+  {
+   "source": "CNBC",
+   "category": "Tecnologia",
+   "published": "18 Dec",
+   "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
+   "summary": "Micron predicted that year-over-year revenue will almost triple in the current quarter and suggested that there's no slowdown in sight.",
+   "url": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html"
+  },
+  {
+   "source": "CNBC",
+   "category": "Tecnologia",
+   "published": "17 Dec",
+   "title": "'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel",
+   "summary": "Commerce Secretary Howard Lutnick testified before the Senate banking committee on Thursday as part of Congress' investigation into the Nvidia scandal.",
+   "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html"
+  },
+  {
+   "source": "CNBC",
+   "category": "Mercados",
+   "published": "18 Dec",
+   "title": "Airlines bet on the rich like never before to fuel profits for years to come",
+   "summary": "Airlines including United and Delta say premium travel is the key to steady profits in the future.",
+   "url": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html"
+  },
+  {
+   "source": "CNBC",
+   "category": "Mercados",
+   "published": "18 Dec",
+   "title": "Darden Restaurants’ sales rise 6% as Olive Garden bounces back",
+   "summary": "Darden Restaurants reported same-store sales growth of 3% for its fiscal second quarter.",
+   "url": "https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html"
+  },
+  {
+   "source": "CNBC",
+   "category": "Mercados",
+   "published": "18 Dec",
+   "title": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
+   "summary": "Oil prices dipped on Friday but remained on track for weekly gains of more than 5% as a surge in tanker attacks renewed concerns about oil supply disruptions.",
+   "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html"
+  },
+  {
+   "source": "CNBC",
+   "category": "Mercados",
+   "published": "18 Dec",
+   "title": "Elizabeth Holmes asks to be freed from prison in new challenge to Theranos conviction",
+   "summary": "Elizabeth Holmes is asking a federal judge to overturn her Theranos fraud conviction. She is serving a prison sentence of more than 10 years.",
+   "url": "https://www.cnbc.com/2026/12/18/elizabeth-holmes-theranos-fraud-conviction.html"
+  },
+  {
+   "source": "CNBC",
+   "category": "Mercados",
+   "published": "17 Dec",
+   "title": "Nike misses earnings and revenue estimates as sales drop in all key markets",
+   "summary": "Nike's second-quarter earnings and revenue misses come as the company carries out a turnaround under CEO Elliott Hill.",
+   "url": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html"
+  },
+  {
+   "source": "CNBC",
+   "category": "Poupança",
+   "published": "17 Dec",
+   "title": "Congress passes bill to fix retirement rules, enhance taxpayer protections. Here's what to know",
+   "summary": "Congress passed a legislative package that includes updates to Secure 2.0 retirement rules as well as changes to IRS refund tracking and tax preparer oversight.",
+   "url": "https://www.cnbc.com/2026/12/17/secure-2-0-retirement-irs-taxpayer-service-bill.html"
+  },
+  {
+   "source": "CNBC",
+   "category": "Mercados",
+   "published": "18 Dec",
+   "title": "CD sales are surging — here's why Gen Z are driving a physical music revival",
+   "summary": "\"Gen Z have a greater mistrust of the streaming services,\" Flashback Records owner Mark Burgess told CNBC regarding the rise of physical music sales.",
+   "url": "https://www.cnbc.com/2026/12/18/cd-sales-us-physical-music-revival.html"
+  },
+  {
+   "source": "CNBC",
+   "category": "Mercados",
+   "published": "17 Dec",
+   "title": "Elon Musk, SpaceXSI sued over Maryland man’s gambling addiction, suicide",
+   "summary": "Elon Musk and xAI co-founder Jimmy Ba are each named as parties in the lawsuit along with SpaceX.",
+   "url": "https://www.cnbc.com/2026/12/17/musk-spacexsi-gambling-suicide-lawsuit.html"
+  },
+  {
+   "source": "CNBC",
+   "category": "Tecnologia",
+   "published": "17 Dec",
+   "title": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
+   "summary": "JPMorgan is giving each of its nearly 11,000 wealth advisors more than 25 AI agents from a system designed to mimic the behaviors of top bankers.",
+   "url": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html"
+  },
+  {
+   "source": "CNBC",
+   "category": "Banca central",
+   "published": "17 Dec",
+   "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
+   "summary": "The policymaker noted there are growing signs that price increases from energy and tariffs are beginning to wane.",
+   "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html"
+  },
+  {
+   "source": "CNBC",
+   "category": "Tecnologia",
+   "published": "17 Dec",
+   "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
+   "summary": "Smaller firms are developing solutions to prevent breaches that target business software instead of just infrastructure, says Threat Point's Zulfikar Ramzan.",
+   "url": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html"
+  },
+  {
+   "source": "CNBC",
+   "category": "Mercados",
+   "published": "17 Dec",
+   "title": "Small businesses are betting against their own losses. Here’s how it could pay off",
+   "summary": "Small businesses are increasingly using prediction markets to hedge operating risks, but low liquidity, wide spreads and basis risk can limit the upsides.",
+   "url": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html"
+  },
+  {
+   "source": "MarketWatch",
+   "category": "Poupança",
+   "published": "18 Dec",
+   "title": "&#x2018;This keeps me awake at night&#x2019;: Could rogue AI agents empty my bank account and life savings?",
+   "summary": "&#x201c;I&#x2019;m referring to banks and other institutions being cyber attacked, not me being scammed personally.&#x201d;",
+   "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories"
+  },
+  {
+   "source": "MarketWatch",
+   "category": "Mercados",
+   "published": "18 Dec",
+   "title": "Move over, Wegovy. Americans will have a new weight-loss shot to choose from.",
+   "summary": "Glemway, Novo&#x2019;s newest weight-loss drug, targets GLP-1 as well as another peptide called amylin.",
+   "url": "https://www.marketwatch.com/story/move-over-wegovy-americans-will-have-a-new-weight-loss-shot-to-choose-from-c2146931?mod=mw_rss_topstories"
+  },
+  {
+   "source": "MarketWatch",
+   "category": "Bolsa",
+   "published": "18 Dec",
+   "title": "How Friday&#x2019;s record $9 trillion &#x2018;triple witching&#x2019; could clear a path for a monster year-end rally",
+   "summary": "Options dealers are primed to help push stocks higher.",
+   "url": "https://www.marketwatch.com/story/how-fridays-record-9-trillion-triple-witching-could-clear-a-path-for-a-monster-year-end-rally-f0c316ae?mod=mw_rss_topstories"
+  },
+  {
+   "source": "MarketWatch",
+   "category": "Banca central",
+   "published": "18 Dec",
+   "title": "The S&P 500 just jumped 4.4% in two days. Merrill Lynch&#x2019;s former head of technical analysis sees a 12% drop ahead.",
+   "summary": "Mary Ann Bartels explains why the rally hasn&#x2019;t changed her mind and why she&#x2019;s worried about more Fed rate hikes. Plus, why Nike is asking investors for more time &#x2014; and what a hist",
+   "url": "https://www.marketwatch.com/story/the-s-p-500-just-jumped-4-4-in-two-days-merrill-lynchs-former-head-of-technical-analysis-sees-a-12-drop-ahead-7ae3ee10?mod=mw_rss_topstories"
+  },
+  {
+   "source": "MarketWatch",
+   "category": "Bolsa",
+   "published": "18 Dec",
+   "title": "This week&#x2019;s sharp stock-market rally was right on schedule. Here&#x2019;s why it might not last, according to these strategists.",
+   "summary": "Equities became very oversold, says Bank of America, just as a seasonal support marker kicked in. But the bounce may not be durable, strategists warn.",
+   "url": "https://www.marketwatch.com/story/this-weeks-sharp-stock-market-rally-was-right-on-schedule-heres-why-it-might-not-last-according-to-these-strategists-c696e147?mod=mw_rss_topstories"
+  },
+  {
+   "source": "MarketWatch",
+   "category": "Tecnologia",
+   "published": "18 Dec",
+   "title": "AI profits are &#x2018;on steroids,&#x2019; and bad news is around the corner if there&#x2019;s a decline in spending, says famed short seller",
+   "summary": "Jim Chanos said the funding of artificial intelligence is currently mirroring dot-com era financing.",
+   "url": "https://www.marketwatch.com/story/ai-profits-are-on-steroids-and-its-going-to-be-bad-news-if-theres-a-decline-in-spending-says-famed-short-seller-5629fcd6?mod=mw_rss_topstories"
+  },
+  {
+   "source": "MarketWatch",
+   "category": "Mercados",
+   "published": "18 Dec",
+   "title": "The &#x2018;leading indicator of leading indicators&#x2019; is flashing warning signs about profit growth next year",
+   "summary": "London-based strategists at JPMorgan see money-supply growth as the best predictor of future profit trends.",
+   "url": "https://www.marketwatch.com/story/the-leading-indicator-of-leading-indicators-is-flashing-warning-signs-for-profit-growth-next-year-41e945a5?mod=mw_rss_topstories"
+  },
+  {
+   "source": "MarketWatch",
+   "category": "Bolsa",
+   "published": "18 Dec",
+   "title": "Nike tests Wall Street&#x2019;s patience with a turnaround that&#x2019;s taking years to manifest",
+   "summary": "Revenue drops again, with particular weakness in Greater China.",
+   "url": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories"
+  },
+  {
+   "source": "MarketWatch",
+   "category": "Bolsa",
+   "published": "18 Dec",
+   "title": "Why Micron&#x2019;s stock is dropping after earnings &#x2014;&#xa0;and weighing down the broader AI trade",
+   "summary": "Micron&#x2019;s earnings report failed to quell Wall Street&#x2019;s fears that the memory boom is peaking.",
+   "url": "https://www.marketwatch.com/story/why-microns-stock-is-dropping-after-earnings-and-weighing-down-the-broader-ai-trade-02995046?mod=mw_rss_topstories"
+  },
+  {
+   "source": "MarketWatch",
+   "category": "Poupança",
+   "published": "18 Dec",
+   "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+   "summary": "&#x201c;I cannot get my head around spending.&#x201d;",
+   "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories"
+  },
+  {
+   "source": "BBC",
+   "category": "Mercados",
+   "published": "18 Dec",
+   "title": "Cartel of building firms overcharged for schools and hospitals, regulator says",
+   "summary": "An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found.",
+   "url": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "source": "BBC",
+   "category": "Inflação",
+   "published": "18 Dec",
+   "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+   "summary": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
+   "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "source": "BBC",
+   "category": "Mercados",
+   "published": "18 Dec",
+   "title": "Amazon versus Walmart – the race for faster delivery",
+   "summary": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
+   "url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "source": "BBC",
+   "category": "Economia",
+   "published": "18 Dec",
+   "title": "Can the Avengers assemble more job opportunities in the UK's film industry?",
+   "summary": "There are hopes this year's blockbuster productions could mean more jobs in film for young people.",
+   "url": "https://www.bbc.co.uk/news/articles/c6vg2y7zye99o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "source": "BBC",
+   "category": "Habitação",
+   "published": "17 Dec",
+   "title": "Housing, health and welfare: BBC reporters on what PM's plan means for you",
+   "summary": "Our correspondents break down some of the key announcements made in Burnham’s wide-ranging plan for the UK.",
+   "url": "https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "source": "BBC",
+   "category": "Tecnologia",
+   "published": "17 Dec",
+   "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+   "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+   "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "source": "BBC",
+   "category": "Economia",
+   "published": "17 Dec",
+   "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
+   "summary": "The deal comes after weeks of uncertainty for the discount retailer, which has about 600 stores in the UK and Ireland.",
+   "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "source": "BBC",
+   "category": "Habitação",
+   "published": "17 Dec",
+   "title": "What's happening to UK interest rates and what does it mean for mortgages?",
+   "summary": "The interest rate set by the Bank of England affects mortgage, loan and savings rates for millions.",
+   "url": "https://www.bbc.co.uk/news/articles/c3dky111m40o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "source": "BBC",
+   "category": "Poupança",
+   "published": "17 Dec",
+   "title": "My £83 a year pension forecast was a shock - it's never too late to start saving",
+   "summary": "The BBC hears from women playing \"pension catch-up\", starting to make or increasing their contributions later in life.",
+   "url": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "source": "BBC",
+   "category": "Mercados",
+   "published": "17 Dec",
+   "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+   "summary": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
+   "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "source": "New York Times",
+   "category": "Bolsa",
+   "published": "18 Dec",
+   "title": "The Tug of War Between A.I. and Interest Rates",
+   "summary": "Wall Street bulls are counting on A.I. to pull the stock market higher in 2027. But rising interest rates — and investor worries about A.I. — could derail a rally.",
+   "url": "https://www.nytimes.com/2026/12/18/business/ai-interest-rates-stock-market-2027.html"
+  },
+  {
+   "source": "New York Times",
+   "category": "Tecnologia",
+   "published": "18 Dec",
+   "title": "CoreWeave Is Propping Up the A.I. Boom. What if It Collapses?",
+   "summary": "CoreWeave’s founders turned a “hobby,” as one put it, into an empire of data centers that feed Microsoft, OpenAI, Nvidia and others. It’s now teetering atop a mountain of debt.",
+   "url": "https://www.nytimes.com/2026/12/18/business/coreweave-ai-debt.html"
+  },
+  {
+   "source": "New York Times",
+   "category": "Bolsa",
+   "published": "18 Dec",
+   "title": "Michael Jordan Started a TV Arms Race. The Stockpiles Are Shrinking.",
+   "summary": "The demand for sports documentaries has slowed since streaming services were first enticed by the success of “The Last Dance,” about the Chicago Bulls dynasty.",
+   "url": "https://www.nytimes.com/2026/12/18/arts/television/sports-documentaries.html"
+  },
+  {
+   "source": "New York Times",
+   "category": "Bolsa",
+   "published": "17 Dec",
+   "title": "Stocks Rally After Weeks of Steep Losses",
+   "summary": "The rebound comes as the S&P 500 index was on the verge of erasing all of its gains for 2026.",
+   "url": "https://www.nytimes.com/2026/12/17/business/stock-market-tech-ai.html"
+  },
+  {
+   "source": "New York Times",
+   "category": "Bolsa",
+   "published": "18 Dec",
+   "title": "Evan Gershkovich, U.S. Journalist Imprisoned in Russia, Joins The Atlantic",
+   "summary": "The reporter wrote a memoir after he was detained while on assignment for The Wall Street Journal.",
+   "url": "https://www.nytimes.com/2026/12/17/business/media/evan-gershkovich-wsj-russia-the-atlantic.html"
+  },
+  {
+   "source": "New York Times",
+   "category": "Tecnologia",
+   "published": "17 Dec",
+   "title": "Senators Ask Nvidia’s Board and Others to Testify",
+   "summary": "Some are for closed-door interviews. The Senate Banking Committee also requested Nvidia’s general counsel and a Commerce Department official to appear in a public hearing.",
+   "url": "https://www.nytimes.com/2026/12/17/technology/nvidia-board-testify-senate.html"
+  },
+  {
+   "source": "New York Times",
+   "category": "Obrigações",
+   "published": "17 Dec",
+   "title": "Lutnick Blames Bessent and Everyone but Himself for Nvidia Chips Sold to China",
+   "summary": "Commerce Secretary Howard Lutnick said that Treasury Secretary Scott Bessent was “wrong” about his handling of the export control blacklist.",
+   "url": "https://www.nytimes.com/2026/12/17/technology/lutnick-blame-bessent-nvidia-chips.html"
+  },
+  {
+   "source": "New York Times",
+   "category": "Inflação",
+   "published": "17 Dec",
+   "title": "European Central Bank Raises Rates for Third Time This Year",
+   "summary": "The world’s major central banks are battling high energy prices that threaten to ripple out into broader inflation.",
+   "url": "https://www.nytimes.com/2026/12/17/business/european-central-bank-interest-rates.html"
+  },
+  {
+   "source": "New York Times",
+   "category": "Tecnologia",
+   "published": "17 Dec",
+   "title": "Senators Skewer Howard Lutnick on Nvidia, Chips and China",
+   "summary": "Commerce Secretary Howard Lutnick faced a grilling from the Senate on Thursday over his treatment of Nvidia and technology sales his department oversees.",
+   "url": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html"
+  },
+  {
+   "source": "New York Times",
+   "category": "Tecnologia",
+   "published": "18 Dec",
+   "title": "Lutnick Seen to Have Stalled Chip Smuggling Crackdowns Before Nvidia Scandal",
+   "summary": "Commerce Secretary Howard Lutnick is claiming credit for pursuing chip smuggling cases he once seemed inclined to ignore.",
+   "url": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-stalled-chip-crackdowns.html"
+  },
+  {
+   "source": "Fortune",
+   "category": "Tecnologia",
+   "published": "18 Dec",
+   "title": "Diraq CEO: AI outran the grid. Quantum computing doesn’t have to",
+   "summary": "We don’t need to watch the same movie twice.",
+   "url": "https://fortune.com/2026/12/18/quantum-computing-energy-power-grid-ai-data-centers-diraq/"
+  },
+  {
+   "source": "Fortune",
+   "category": "Tecnologia",
+   "published": "18 Dec",
+   "title": "Companies are tokenmaxxing on AI but failing to transform how they work, IDEO’s Becca Carroll says",
+   "summary": "The design consultancy’s CSO says firms shouldn't chase 10% efficiency. Instead, they should use AI to make customers love them 10 times more.",
+   "url": "https://fortune.com/2026/12/18/ideo-becca-carroll-ai-reinvent-work-not-efficiency/"
+  },
+  {
+   "source": "Fortune",
+   "category": "Economia",
+   "published": "18 Dec",
+   "title": "Unemployment data hasn’t looked this good in 60 years. The only problem is cyberattacks in 17 states that make the number seem better than it is",
+   "summary": "The seemingly rosy claims data comes with a \"large asterisk.\"",
+   "url": "https://fortune.com/2026/12/18/unemployment-data-cyberattacks-jobless-claims-report/"
+  },
+  {
+   "source": "Fortune",
+   "category": "Mercados",
+   "published": "18 Dec",
+   "title": "PitchBook analysis of OpenAI’s finances questions whether Altman’s company can sustain itself ‘without continually returning to capital markets’",
+   "summary": "Everything you need to know before you reach the office this morning.",
+   "url": "https://fortune.com/2026/12/18/pitchbook-analysis-of-openai-finances-altman-sustain-without-continually-returning-to-capital-markets/"
+  },
+  {
+   "source": "Fortune",
+   "category": "Mercados",
+   "published": "18 Dec",
+   "title": "Current price of oil as of December 18, 2026",
+   "summary": "When oil prices change, it affects your energy costs—and even the price of everyday items. Here’s why.",
+   "url": "https://fortune.com/article/price-of-oil-12-18-2026/"
+  },
+  {
+   "source": "Fortune",
+   "category": "Tecnologia",
+   "published": "18 Dec",
+   "title": "Most companies are asking too little of AI",
+   "summary": "Executives still invest in AI as if it were incremental",
+   "url": "https://fortune.com/2026/12/18/most-companies-asking-too-little-of-ai-frontier-firms/"
+  },
+  {
+   "source": "Investing.com",
+   "category": "Economia",
+   "published": "18 Dec",
+   "title": "Analysis-Europe’s industrial decline extends to sugar as factories shut and growers quit",
+   "summary": "",
+   "url": "https://www.investing.com/news/stock-market-news/analysiseuropes-industrial-decline-extends-to-sugar-as-factories-shut-and-growers-quit-5094880"
+  },
+  {
+   "source": "Investing.com",
+   "category": "Bolsa",
+   "published": "18 Dec",
+   "title": "Why is NextDecade stock rallying today?",
+   "summary": "",
+   "url": "https://www.investing.com/news/stock-market-news/why-is-nextdecade-stock-rallying-today-93CH-5094959"
+  },
+  {
+   "source": "Investing.com",
+   "category": "Banca central",
+   "published": "18 Dec",
+   "title": "European stocks steady amid U.S. approval of Novo obesity shot, ECB decision",
+   "summary": "",
+   "url": "https://www.investing.com/news/stock-market-news/european-stocks-stable-amid-us-approval-of-novo-obesity-shot-ecb-decision-5094588"
+  },
+  {
+   "source": "Investing.com",
+   "category": "Bolsa",
+   "published": "18 Dec",
+   "title": "Why is Progress Software stock tumbling today?",
+   "summary": "",
+   "url": "https://www.investing.com/news/stock-market-news/why-is-progress-software-stock-tumbling-today-93CH-5094958"
+  },
+  {
+   "source": "Investing.com",
+   "category": "Bolsa",
+   "published": "18 Dec",
+   "title": "Why is Stellantis stock sliding today?",
+   "summary": "",
+   "url": "https://www.investing.com/news/stock-market-news/why-is-stellantis-stock-sliding-today-93CH-5094957"
+  },
+  {
+   "source": "Investing.com",
+   "category": "Bolsa",
+   "published": "18 Dec",
+   "title": "Tech stocks dip as Micron outlook underwhelms, denting AI trade enthusiasm",
+   "summary": "",
+   "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-fall-micron-slides-past-upbeat-earnings-5093970"
+  },
+  {
+   "source": "Investing.com",
+   "category": "Bolsa",
+   "published": "18 Dec",
+   "title": "Citi cuts Microsoft target on near-term headwinds, says shares attractive for 2027",
+   "summary": "",
+   "url": "https://www.investing.com/news/stock-market-news/citi-cuts-microsoft-target-on-nearterm-headwinds-says-shares-attractive-for-2027-5094955"
+  },
+  {
+   "source": "Investing.com",
+   "category": "Mercados",
+   "published": "18 Dec",
+   "title": "Stellantis falls 5% as JPMorgan slashes target amid factory cuts, inventory glut",
+   "summary": "",
+   "url": "https://www.investing.com/news/stock-market-news/stellantis-falls-5-as-jpmorgan-slashes-target-amid-factory-cuts-inventory-glut-5094947"
+  },
+  {
+   "source": "Investing.com",
+   "category": "Bolsa",
+   "published": "18 Dec",
+   "title": "Stocks flash contrarian buy signal with 91% of markets oversold: BofA’s Hartnett",
+   "summary": "",
+   "url": "https://www.investing.com/news/stock-market-news/stocks-flash-contrarian-buy-signal-with-91-of-markets-oversold-bofas-hartnett-5094930"
+  },
+  {
+   "source": "Investing.com",
+   "category": "Mercados",
+   "published": "18 Dec",
+   "title": "Mangione due for sentencing in health insurance CEO killing case",
+   "summary": "",
+   "url": "https://www.investing.com/news/stock-market-news/mangione-due-for-sentencing-in-health-insurance-ceo-killing-case-5094741"
+  },
+  {
+   "source": "Seeking Alpha",
+   "category": "Mercados",
+   "published": "18 Dec",
+   "title": "Lilly to beat Novo in obesity pill rollout in some EU markets",
+   "summary": "",
+   "url": "https://seekingalpha.com/news/4684383-lilly-to-beat-novo-obesity-pill-rollout-eu-states?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "source": "Seeking Alpha",
+   "category": "Fundos",
+   "published": "18 Dec",
+   "title": "Vanguard ESG International Stock ETF declares $0.3518 dividend",
+   "summary": "",
+   "url": "https://seekingalpha.com/news/4684392-vanguard-esg-international-stock-etf-declares-0_3518-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "source": "Seeking Alpha",
+   "category": "Fundos",
+   "published": "18 Dec",
+   "title": "Vanguard Developed Markets ex-US Value Index ETF declares $0.5795 dividend",
+   "summary": "",
+   "url": "https://seekingalpha.com/news/4684390-vanguard-developed-markets-ex-us-value-index-etf-declares-0_5795-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "source": "Seeking Alpha",
+   "category": "Fundos",
+   "published": "18 Dec",
+   "title": "Vanguard Developed Markets ex-US Growth Index ETF declares $0.2442 dividend",
+   "summary": "",
+   "url": "https://seekingalpha.com/news/4684389-vanguard-developed-markets-ex-us-growth-index-etf-declares-0_2442-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "source": "Seeking Alpha",
+   "category": "Fundos",
+   "published": "18 Dec",
+   "title": "Vanguard ESG U.S. Stock ETF declares $0.3587 dividend",
+   "summary": "",
+   "url": "https://seekingalpha.com/news/4684388-vanguard-esg-u-s-stock-etf-declares-0_3587-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "source": "ECB",
+   "category": "Banca central",
+   "published": "18 Dec",
+   "title": "ECB wage tracker at 2.7% in 2027",
+   "summary": "",
+   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html"
+  },
+  {
+   "source": "ECB",
+   "category": "Banca central",
+   "published": "17 Dec",
+   "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
+   "summary": "",
+   "url": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html"
+  },
+  {
+   "source": "ECB",
+   "category": "Banca central",
+   "published": "17 Dec",
+   "title": "Monetary policy decisions",
+   "summary": "",
+   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+  },
+  {
+   "source": "ECB",
+   "category": "Banca central",
+   "published": "14 Dec",
+   "title": "ECB selects design for new euro banknotes",
+   "summary": "",
+   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html"
+  },
+  {
+   "source": "ECB",
+   "category": "Banca central",
+   "published": "14 Dec",
+   "title": "ECB adopts opinions on appointment of its future President and two Executive Board members",
+   "summary": "",
+   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html"
+  },
+  {
+   "source": "Fed",
+   "category": "Banca central",
+   "published": "17 Dec",
+   "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+   "summary": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm"
+  },
+  {
+   "source": "Fed",
+   "category": "Banca central",
+   "published": "17 Dec",
+   "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+   "summary": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm"
+  },
+  {
+   "source": "Fed",
+   "category": "Banca central",
+   "published": "17 Dec",
+   "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+   "summary": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm"
+  },
+  {
+   "source": "Fed",
+   "category": "Banca central",
+   "published": "11 Dec",
+   "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+   "summary": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm"
+  }
+ ],
+ "sources": [
+  "Bloomberg",
+  "Financial Times",
+  "Wall Street Journal",
+  "The Economist",
+  "CNBC",
+  "MarketWatch",
+  "BBC",
+  "New York Times",
+  "Fortune",
+  "Investing.com",
+  "Seeking Alpha",
+  "ECB",
+  "Fed"
+ ],
+ "editions": [
+  "afternoon"
+ ],
+ "collectedAt": "2026-12-18T13:26:36.222Z"
+}
