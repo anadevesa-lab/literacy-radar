@@ -1,72 +1,81 @@
 {
  "auto": true,
  "date": "2026-12-22",
- "basedOn": "2026-12-22T14:39:41.229Z",
- "generatedAt": "2026-12-22T14:39:51.631Z",
- "resumo": "Global markets navigate a **tech sector rout** triggered by new U.S. chip export curbs and soaring cyber security risks.",
+ "basedOn": "2026-12-22T21:04:20.680Z",
+ "generatedAt": "2026-12-22T21:04:41.945Z",
+ "resumo": "Today's talk is mostly about **stocks and tech**. Rising: stocks.",
  "classes": [
   {
-   "nome": "Equities",
-   "tendencia": "falling",
+   "nome": "Ações",
+   "tendencia": "a subir",
+   "forca": 3,
+   "leitura": "26 stories today. Top one: Gilead shares rise as FDA approves new CAR-T therapy for blood cancer (Investing.com).",
+   "a_favor": [
+    "Gilead shares rise as FDA approves new CAR-T therapy for bl…"
+   ],
+   "riscos": [
+    "Stocks Fall on Chip Curbs as Nvidia Rating Is Cut: Markets…"
+   ],
+   "perfil": "Long horizon and tolerance for temporary losses."
+  },
+  {
+   "nome": "Tecnologia",
+   "tendencia": "estável",
+   "forca": 3,
+   "leitura": "15 stories today. Top one: Investors are bullish on AI returns &#x2014; even as 73% think spending peaks in two years (MarketWatch).",
+   "a_favor": [],
+   "riscos": [],
+   "perfil": "Long horizon and tolerance for high volatility."
+  },
+  {
+   "nome": "Juros (bancos centrais)",
+   "tendencia": "estável",
+   "forca": 3,
+   "leitura": "12 stories today. Top one: Kevin Warsh has staked the Fed’s reputation on inflation at 2%—Wall Street knows it may be impossible, but fe… (Fortune).",
+   "a_favor": [],
+   "riscos": [],
+   "perfil": "Affects everyone's deposits, loans and bonds."
+  },
+  {
+   "nome": "Obrigações",
+   "tendencia": "estável",
+   "forca": 3,
+   "leitura": "7 stories today. Top one: State Street My2031 Corporate Bond ETF declares $0.1037 dividend (Seeking Alpha).",
+   "a_favor": [],
+   "riscos": [],
+   "perfil": "Medium horizon and tolerance for price swings."
+  },
+  {
+   "nome": "Depósitos e poupança",
+   "tendencia": "estável",
    "forca": 2,
-   "leitura": "Chip and tech stocks slide after U.S. export controls and AI spending concerns weigh on markets.",
-   "a_favor": [
-    "Corporate insiders remain unusually bullish",
-    "Strong demand for specific AI servers"
-   ],
-   "riscos": [
-    "Stricter U.S. and China export curbs",
-    "Rising cyber threats and public debt concerns"
-   ],
-   "perfil": "Suits investors with a high risk tolerance seeking long-term growth."
+   "leitura": "4 stories today. Top one: Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids (BBC).",
+   "a_favor": [],
+   "riscos": [],
+   "perfil": "Emergency fund and short-term goals."
   },
   {
-   "nome": "Currencies",
-   "tendencia": "falling",
+   "nome": "Matérias-primas",
+   "tendencia": "estável",
    "forca": 2,
-   "leitura": "The single euro currency faces its biggest yearly drop in over a decade amid French bond market pressures.",
-   "a_favor": [
-    "Global trade transactions expanding via offshore hubs"
-   ],
-   "riscos": [
-    "High regional energy prices",
-    "Political debt concerns weighing on the single currency"
-   ],
-   "perfil": "Suits international traders and globally diversified investors."
+   "leitura": "4 stories today. Top one: Nvidia’s Political Problems Complicate a Drive to Make A.I. a Commodity (New York Times).",
+   "a_favor": [],
+   "riscos": [],
+   "perfil": "A small slice of a portfolio, for diversification only."
   },
   {
-   "nome": "Commodities",
-   "tendencia": "falling",
-   "forca": 1,
-   "leitura": "Copper slips below $12,000 a ton as traders balance supply concerns against broader risk-off moves.",
-   "a_favor": [
-    "Supply constraints from Chile to Congo"
-   ],
-   "riscos": [
-    "Broader tech stock sell-off dampening demand",
-    "Anticipated future market gluts"
-   ],
-   "perfil": "Suits tactical investors willing to weather high short-term price volatility."
-  },
-  {
-   "nome": "Credit and Debt",
-   "tendencia": "mixed",
-   "forca": 1,
-   "leitura": "European bank stocks face pressure from rising public debt, while private credit monitors mounting default risks.",
-   "a_favor": [
-    "Steady institutional appetite for yield"
-   ],
-   "riscos": [
-    "Rising corporate and public debt levels",
-    "Record levels of cyber attacks in finance"
-   ],
-   "perfil": "Suits cautious investors focused on income generation and capital preservation."
+   "nome": "Economia",
+   "tendencia": "estável",
+   "forca": 2,
+   "leitura": "3 stories today. Top one: What You Could Get in First Class on Your Domestic Flight (New York Times).",
+   "a_favor": [],
+   "riscos": [],
+   "perfil": "Background for saving and investing decisions."
   }
  ],
  "temas": [
-  "Understanding semiconductor export controls",
-  "Managing cybersecurity risks in finance",
-  "Evaluating corporate debt and defaults"
- ],
- "ai": true
+  "Volatility is not the same as losing money",
+  "Concentration: the risk of betting on one sector",
+  "What the ECB does and why it touches your money"
+ ]
 }
