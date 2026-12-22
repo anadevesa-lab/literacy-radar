@@ -1,0 +1,72 @@
+{
+ "auto": true,
+ "date": "2026-12-22",
+ "basedOn": "2026-12-22T14:39:41.229Z",
+ "generatedAt": "2026-12-22T14:39:51.631Z",
+ "resumo": "Global markets navigate a **tech sector rout** triggered by new U.S. chip export curbs and soaring cyber security risks.",
+ "classes": [
+  {
+   "nome": "Equities",
+   "tendencia": "falling",
+   "forca": 2,
+   "leitura": "Chip and tech stocks slide after U.S. export controls and AI spending concerns weigh on markets.",
+   "a_favor": [
+    "Corporate insiders remain unusually bullish",
+    "Strong demand for specific AI servers"
+   ],
+   "riscos": [
+    "Stricter U.S. and China export curbs",
+    "Rising cyber threats and public debt concerns"
+   ],
+   "perfil": "Suits investors with a high risk tolerance seeking long-term growth."
+  },
+  {
+   "nome": "Currencies",
+   "tendencia": "falling",
+   "forca": 2,
+   "leitura": "The single euro currency faces its biggest yearly drop in over a decade amid French bond market pressures.",
+   "a_favor": [
+    "Global trade transactions expanding via offshore hubs"
+   ],
+   "riscos": [
+    "High regional energy prices",
+    "Political debt concerns weighing on the single currency"
+   ],
+   "perfil": "Suits international traders and globally diversified investors."
+  },
+  {
+   "nome": "Commodities",
+   "tendencia": "falling",
+   "forca": 1,
+   "leitura": "Copper slips below $12,000 a ton as traders balance supply concerns against broader risk-off moves.",
+   "a_favor": [
+    "Supply constraints from Chile to Congo"
+   ],
+   "riscos": [
+    "Broader tech stock sell-off dampening demand",
+    "Anticipated future market gluts"
+   ],
+   "perfil": "Suits tactical investors willing to weather high short-term price volatility."
+  },
+  {
+   "nome": "Credit and Debt",
+   "tendencia": "mixed",
+   "forca": 1,
+   "leitura": "European bank stocks face pressure from rising public debt, while private credit monitors mounting default risks.",
+   "a_favor": [
+    "Steady institutional appetite for yield"
+   ],
+   "riscos": [
+    "Rising corporate and public debt levels",
+    "Record levels of cyber attacks in finance"
+   ],
+   "perfil": "Suits cautious investors focused on income generation and capital preservation."
+  }
+ ],
+ "temas": [
+  "Understanding semiconductor export controls",
+  "Managing cybersecurity risks in finance",
+  "Evaluating corporate debt and defaults"
+ ],
+ "ai": true
+}
