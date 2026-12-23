@@ -1,59 +1,105 @@
 {
  "auto": true,
  "date": "2026-12-23",
- "basedOn": "2026-12-23T14:25:27.786Z",
- "generatedAt": "2026-12-23T14:25:48.854Z",
- "resumo": "Financial markets navigate shifting trade tensions and inflation pressures, while **artificial intelligence developments** continue to influence technology and crypto sectors.",
+ "basedOn": "2026-12-23T20:55:21.956Z",
+ "generatedAt": "2026-12-23T20:55:31.608Z",
+ "resumo": "Today's talk is mostly about **stocks and central-bank rates**. Rising: stocks, central-bank rates, inflation.",
  "classes": [
   {
-   "nome": "Equities",
-   "tendencia": "mixed",
+   "nome": "Ações",
+   "tendencia": "a subir",
+   "forca": 3,
+   "leitura": "20 stories today. Top one: Stocks: S&P 500 clings to Santa Rally despite tech stocks like Nvidia ruining the party (Fortune).",
+   "a_favor": [
+    "Stocks: S&P 500 clings to Santa Rally despite tech stocks l…"
+   ],
+   "riscos": [
+    "Hepsiburada, the Turkish Amazon, fell as much as 59% on new…"
+   ],
+   "perfil": "Long horizon and tolerance for temporary losses."
+  },
+  {
+   "nome": "Juros (bancos centrais)",
+   "tendencia": "a subir",
+   "forca": 3,
+   "leitura": "17 stories today. Top one: US Stocks Extend Gains With Tech Shares Leading: Markets Wrap (Bloomberg).",
+   "a_favor": [
+    "US Stocks Extend Gains With Tech Shares Leading: Markets Wr…"
+   ],
+   "riscos": [],
+   "perfil": "Affects everyone's deposits, loans and bonds."
+  },
+  {
+   "nome": "Tecnologia",
+   "tendencia": "estável",
+   "forca": 3,
+   "leitura": "16 stories today. Top one: Why new US chip controls will be all but impossible to enforce (BBC).",
+   "a_favor": [],
+   "riscos": [],
+   "perfil": "Long horizon and tolerance for high volatility."
+  },
+  {
+   "nome": "Fundos",
+   "tendencia": "estável",
+   "forca": 3,
+   "leitura": "7 stories today. Top one: iShares Large Cap Accelerated Outcome ETF declares annual distribution of $0.2604 (Seeking Alpha).",
+   "a_favor": [],
+   "riscos": [],
+   "perfil": "People who want to diversify with professional management."
+  },
+  {
+   "nome": "Inflação",
+   "tendencia": "a subir",
    "forca": 2,
-   "leitura": "Chip stocks fell due to US export curbs, while healthcare and select tech firms saw strong performances.",
+   "leitura": "4 stories today. Top one: S&P futures gain with key inflation report, new U.S. chip-export rules in focus (Investing.com).",
    "a_favor": [
-    "Growth driven by AI and tech demand",
-    "Strong performance in health care segments"
+    "S&P futures gain with key inflation report, new U.S. chip-e…"
    ],
-   "riscos": [
-    "New US export curbs on chips",
-    "AI-powered cyberattack threats"
-   ],
-   "perfil": "Suits investors comfortable with high volatility and long-term capital growth."
+   "riscos": [],
+   "perfil": "Affects everyone's purchasing power."
   },
   {
-   "nome": "Cryptocurrencies",
-   "tendencia": "rising",
-   "forca": 1,
-   "leitura": "Bitcoin rallied after research eased investor fears regarding potential quantum computing threats to the network.",
-   "a_favor": [
-    "Easing quantum computing security jitters"
-   ],
-   "riscos": [
-    "Ongoing regulatory and technological scrutiny"
-   ],
-   "perfil": "Suits risk-tolerant speculators seeking alternative digital assets."
+   "nome": "Matérias-primas",
+   "tendencia": "estável",
+   "forca": 2,
+   "leitura": "4 stories today. Top one: Current price of oil as of Dec. 23, 2026 (Fortune).",
+   "a_favor": [],
+   "riscos": [],
+   "perfil": "A small slice of a portfolio, for diversification only."
   },
   {
-   "nome": "Energy Commodities",
-   "tendencia": "falling",
-   "forca": 1,
-   "leitura": "Oil prices dropped after statements indicated no immediate planned strikes on Iran, with expected supply increases.",
-   "a_favor": [
-    "Expected greater supplies of crude in 2027"
-   ],
-   "riscos": [
-    "Geopolitical tensions and refining capacity shortages"
-   ],
-   "perfil": "Suits active traders tracking short-term geopolitical commodity shifts."
+   "nome": "Economia",
+   "tendencia": "estável",
+   "forca": 2,
+   "leitura": "3 stories today. Top one: Don’t give my village in India ‘Universal Epic Income.’ Give it a share of the AI economy (Fortune).",
+   "a_favor": [],
+   "riscos": [],
+   "perfil": "Background for saving and investing decisions."
   }
  ],
  "temas": [
-  "Inflation and Price Pressures",
-  "AI and Technology Governance",
-  "Trade Restrictions and Chip Exports",
-  "Retirement and Financial Planning"
+  "Volatility is not the same as losing money",
+  "What the ECB does and why it touches your money",
+  "Concentration: the risk of betting on one sector"
  ],
- "ai": true,
+ "brief": {
+  "one_liner": "Tech shares spearheaded a lively market rally as global inflation figures and sweeping semiconductor trade curbs kept investors guessing.",
+  "number": {
+   "value": "3.8%",
+   "caption": "US Personal Consumption Expenditures index annual increase in November"
+  },
+  "stories": [
+   {
+    "i": 55,
+    "title": "Cyber threats threaten to bite into company profits",
+    "whats_going_on": "Top Australian pension fund investment bosses have warned that a surge in global cyberattacks will force companies to spend heavily on digital defences. This rising expenditure is expected to eat directly into corporate earnings.",
+    "what_it_means": "Businesses are finding that robust cybersecurity is no longer optional, turning a technical necessity into a major overhead cost. Investors are being warned to factor these recurring digital protection expenses into company valuations.",
+    "why_care": "Higher corporate spending on IT security could squeeze company profits, potentially dampening the long-term dividend payouts of shares in your retirement portfolio."
+   }
+  ],
+  "basedOn": "2026-12-23T20:55:21.956Z",
+  "generatedAt": "2026-12-23T20:55:36.802Z"
+ },
  "pack": {
   "carousel": {
    "title": "Why bank stocks are having a rough year",
