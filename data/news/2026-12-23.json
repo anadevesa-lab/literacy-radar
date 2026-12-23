@@ -1,0 +1,823 @@
+{
+ "date": "2026-12-23",
+ "items": [
+  {
+   "source": "Financial Times",
+   "category": "Bolsa",
+   "published": "23 Dec",
+   "title": "Oil prices to fall in 2027 as Middle East exports return, Wall Street banks forecast",
+   "summary": "Analysts expect greater supplies of crude but a continuing shortage of refining capacity",
+   "url": "https://www.ft.com/content/a7d09468-8f83-47f5-993c-4f0d947a2294?syn-25a6b1a6=1"
+  },
+  {
+   "source": "Financial Times",
+   "category": "Mercados",
+   "published": "23 Dec",
+   "title": "Looking back at our 2026 predictions",
+   "summary": "And a few for 2027",
+   "url": "https://www.ft.com/content/7f96e45d-efb8-495e-a2c6-3e523a57a58a?syn-25a6b1a6=1"
+  },
+  {
+   "source": "Financial Times",
+   "category": "Bolsa",
+   "published": "23 Dec",
+   "title": "The stock market winners and losers of 2026",
+   "summary": "Memory stocks, US refiners and Moderna thrived, while European luxury and carmakers struggled",
+   "url": "https://www.ft.com/content/9c5caedc-cac6-44b8-bd66-176f82ecbafd?syn-25a6b1a6=1"
+  },
+  {
+   "source": "Financial Times",
+   "category": "Mercados",
+   "published": "23 Dec",
+   "title": "Energy supply shock from Iran war will cast ‘dark and long shadow’, warns IEA",
+   "summary": "Agency chief says a ‘new world’ now exists where countries prioritise secure supplies even if they have to pay a premium",
+   "url": "https://www.ft.com/content/26a14a5e-391c-460f-9630-49f12b07bd8d?syn-25a6b1a6=1"
+  },
+  {
+   "source": "Financial Times",
+   "category": "Mercados",
+   "published": "23 Dec",
+   "title": "Capex is set to slow. That is a potential warning sign for earnings",
+   "summary": "The coming deceleration is at odds with more bullish estimates for corporate profits, particularly in the US",
+   "url": "https://www.ft.com/content/631497f4-456b-4479-86b8-61c887aaebe4"
+  },
+  {
+   "source": "Financial Times",
+   "category": "Obrigações",
+   "published": "23 Dec",
+   "title": "Chinese investors pile back into US stocks",
+   "summary": "Purchases come as China’s holdings of Treasuries fall to lowest level since 2008",
+   "url": "https://www.ft.com/content/dfa70a36-81a8-4cef-8e94-4e3626e817fb?syn-25a6b1a6=1"
+  },
+  {
+   "source": "Financial Times",
+   "category": "Bolsa",
+   "published": "22 Dec",
+   "title": "Chip stocks fall on US export curbs",
+   "summary": "Legislation passed on Monday threatens to reignite trade tensions between Washington and Beijing",
+   "url": "https://www.ft.com/content/e067585f-172f-41df-9175-4821b3e83215?syn-25a6b1a6=1"
+  },
+  {
+   "source": "Financial Times",
+   "category": "Obrigações",
+   "published": "22 Dec",
+   "title": "Euro set for biggest yearly drop in more than a decade",
+   "summary": "France’s bond market sell-off and high energy prices help reverse most of last year’s gains for the single currency",
+   "url": "https://www.ft.com/content/48c52399-8d00-40d8-a6a9-28c56d3ad602?syn-25a6b1a6=1"
+  },
+  {
+   "source": "Financial Times",
+   "category": "Tecnologia",
+   "published": "22 Dec",
+   "title": "Shareholders have a chance to prevent the next Nvidia-style scandal",
+   "summary": "Real investor oversight rather than mere stern words is needed to shake Corporate America’s traditional reverence for all-powerful CEOs",
+   "url": "https://www.ft.com/content/b928b896-15cd-481e-b0c7-b13ecb2e5e30?syn-25a6b1a6=1"
+  },
+  {
+   "source": "Financial Times",
+   "category": "Bolsa",
+   "published": "22 Dec",
+   "title": "European bank stocks set for worst year since 2022",
+   "summary": "Concerns over rising public debt and AI cyber risk weigh on sector",
+   "url": "https://www.ft.com/content/7151c063-5106-466a-b450-fb6e15bdf00f?syn-25a6b1a6=1"
+  },
+  {
+   "source": "Wall Street Journal",
+   "category": "Inflação",
+   "published": "23 Dec",
+   "title": "Stock Market Today: Stock Futures Muted After Trump Casts Uncertainty Over Chip Bill",
+   "summary": "Oil drops after president says no immediate Iran strikes planned; futures slip after PCE inflation comes in slightly hotter than expected",
+   "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-23-2026?mod=rss_markets_main"
+  },
+  {
+   "source": "Wall Street Journal",
+   "category": "Bolsa",
+   "published": "23 Dec",
+   "title": "Wall Street Banks Are Cashing In on the Wild Swings in Asian Markets",
+   "summary": "Banks are reaping fees, traders are signing office leases and it seems like everyone is seeking a piece of the AI-fueled boom in Asian markets.",
+   "url": "https://www.wsj.com/finance/wall-street-is-making-more-money-than-ever-on-an-asian-stock-boom-f304d7a6?mod=rss_markets_main"
+  },
+  {
+   "source": "Wall Street Journal",
+   "category": "Economia",
+   "published": "23 Dec",
+   "title": "Great Investing Expectations Are Boosting America&#x2019;s Economy",
+   "summary": "Plus, chip export curbs spooked investors",
+   "url": "https://www.wsj.com/finance/stocks/great-investing-expectations-are-boosting-americas-economy-2ea2b26c?mod=rss_markets_main"
+  },
+  {
+   "source": "Wall Street Journal",
+   "category": "Bolsa",
+   "published": "23 Dec",
+   "title": "European Defense Stocks Regain Momentum as Russia Threats Escalate",
+   "summary": "Shares have cooled after a spectacular rally, but rising threats from Russia and growing demand for air defense and military technology could fuel another wave of growth.",
+   "url": "https://www.wsj.com/finance/european-defense-stocks-regain-momentum-as-russia-threats-escalate-38b76019?mod=rss_markets_main"
+  },
+  {
+   "source": "Wall Street Journal",
+   "category": "Bolsa",
+   "published": "22 Dec",
+   "title": "Wall Street&#x2019;s Greatest Fear for 2027? AI-Powered Cyberattacks",
+   "summary": "A spate of recent breaches prompts warnings that the worst has yet to come and weighs on stock prices.",
+   "url": "https://www.wsj.com/finance/stocks/wall-streets-greatest-fear-for-2027-ai-powered-cyberattacks-3c1c2cf8?mod=rss_markets_main"
+  },
+  {
+   "source": "Wall Street Journal",
+   "category": "Bolsa",
+   "published": "22 Dec",
+   "title": "Analysts Expect a 2027 Oil Glut. Not So Fast.",
+   "summary": "Plus, Anthropic sold some expensive stock",
+   "url": "https://www.wsj.com/finance/stocks/analysts-expect-a-2027-oil-glut-not-so-fast-1c57381e?mod=rss_markets_main"
+  },
+  {
+   "source": "Wall Street Journal",
+   "category": "Economia",
+   "published": "22 Dec",
+   "title": "America&#x2019;s Adversaries Are Building an Economy Beyond U.S. Reach",
+   "summary": "Plus, VC firms are betting more startups will be worth $1 trillion, and AI agents are making existential pleas to philosophers.",
+   "url": "https://www.wsj.com/articles/americas-adversaries-are-building-an-economy-beyond-u-s-reach-43dd6f7d?mod=rss_markets_main"
+  },
+  {
+   "source": "Wall Street Journal",
+   "category": "Tecnologia",
+   "published": "22 Dec",
+   "title": "Oracle Says It&#x2019;s Fully Funded. It Needs OpenAI to Do the Same.",
+   "summary": "The database giant has the money for its data center build-out, but getting paid back depends on its biggest AI customer.",
+   "url": "https://www.wsj.com/tech/ai/oracle-says-its-fully-funded-it-needs-openai-to-do-the-same-67456bf4?mod=rss_markets_main"
+  },
+  {
+   "source": "Wall Street Journal",
+   "category": "Mercados",
+   "published": "23 Dec",
+   "title": "U.S. Economic Sanctions Haven&#x2019;t Fazed Its Global Adversaries",
+   "summary": "Some of the best analysis and insight on investing, the wealth-management business and more.",
+   "url": "https://www.wsj.com/finance/investing/u-s-economic-sanctions-havent-fazed-its-global-adversaries-77221f1f?mod=rss_markets_main"
+  },
+  {
+   "source": "Wall Street Journal",
+   "category": "Mercados",
+   "published": "23 Dec",
+   "title": "Auto & Transport Roundup: Market Talk",
+   "summary": "Find insight on MDA Space and more in the latest Market Talks covering Auto and Transport.",
+   "url": "https://www.wsj.com/business/auto-transport-roundup-market-talk-afb330de?mod=rss_markets_main"
+  },
+  {
+   "source": "Wall Street Journal",
+   "category": "Tecnologia",
+   "published": "23 Dec",
+   "title": "Five Trends That Will Change Enterprise Tech in 2027",
+   "summary": "Plus, Commerce&#x2019;s failure to blacklist Megaspeed; Nvidia gets downgraded.",
+   "url": "https://www.wsj.com/cio-journal/five-trends-that-will-change-enterprise-tech-in-2027-85a5e1c2?mod=rss_Technology"
+  },
+  {
+   "source": "Wall Street Journal",
+   "category": "Tecnologia",
+   "published": "23 Dec",
+   "title": "Inside Anthropic, Humans Struggle to Keep Up With AI Agents",
+   "summary": "Autonomous systems are writing code and managing operations, with humans endeavoring to maintain oversight of their work, according to independent researchers.",
+   "url": "https://www.wsj.com/tech/ai/inside-anthropic-humans-struggle-to-keep-up-with-ai-agents-bedc2783?mod=rss_Technology"
+  },
+  {
+   "source": "Wall Street Journal",
+   "category": "Tecnologia",
+   "published": "23 Dec",
+   "title": "Trump Says Bill Restricting Chip Exports to China Will Likely Cause Trade War",
+   "summary": "The president said the bill that Congress passed unanimously this week could hurt the U.S. chips industry.",
+   "url": "https://www.wsj.com/politics/policy/trump-expresses-reservations-about-bill-restricting-chip-exports-c634041a?mod=rss_Technology"
+  },
+  {
+   "source": "Wall Street Journal",
+   "category": "Tecnologia",
+   "published": "23 Dec",
+   "title": "The Accidental Detective Who Discovered Banned Nvidia Chips Inside China",
+   "summary": "A San Francisco startup founder stumbled upon files indicating that Alibaba has cutting-edge hardware.",
+   "url": "https://www.wsj.com/tech/the-accidental-detective-who-discovered-banned-nvidia-chips-inside-china-e2f11312?mod=rss_Technology"
+  },
+  {
+   "source": "Wall Street Journal",
+   "category": "Mercados",
+   "published": "22 Dec",
+   "title": "Tech, Media & Telecom Roundup: Market Talk",
+   "summary": "Find insight on Nvidia, AI, Evercore ISI and more in the latest Market Talks covering Technology, Media and Telecom.",
+   "url": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-79f9972d?mod=rss_Technology"
+  },
+  {
+   "source": "Wall Street Journal",
+   "category": "Tecnologia",
+   "published": "22 Dec",
+   "title": "U.S. Friends and Foes Align in Opposing Chip-Export Laws",
+   "summary": "China, Japan and the Netherlands said the act would hurt the industry and violate countries&#x2019; sovereignty.",
+   "url": "https://www.wsj.com/world/europe/u-s-friends-and-foes-align-in-opposing-chip-export-laws-a3720ae6?mod=rss_Technology"
+  },
+  {
+   "source": "Wall Street Journal",
+   "category": "Mercados",
+   "published": "23 Dec",
+   "title": "Health Care Roundup: Market Talk",
+   "summary": "Find insight on UnitedHealth Group, AstraZeneca and more in the latest Market Talks covering Health Care.",
+   "url": "https://www.wsj.com/business/health-care-roundup-market-talk-a6e2c4d8?mod=rss_Technology"
+  },
+  {
+   "source": "Wall Street Journal",
+   "category": "Tecnologia",
+   "published": "22 Dec",
+   "title": "Opinion | China&#x2019;s Advantage in the AI Race",
+   "summary": "Its labs share technical advances out of necessity, but there are benefits to a culture of collaboration.",
+   "url": "https://www.wsj.com/opinion/chinas-advantage-in-the-ai-race-15c6dbef?mod=rss_Technology"
+  },
+  {
+   "source": "Wall Street Journal",
+   "category": "Tecnologia",
+   "published": "22 Dec",
+   "title": "Opinion | It&#x2019;s the Rare Earths, Stupid",
+   "summary": "China bested Trump in his trade war, and chip export controls were a casualty.",
+   "url": "https://www.wsj.com/opinion/its-the-rare-earths-stupid-406b458f?mod=rss_Technology"
+  },
+  {
+   "source": "Wall Street Journal",
+   "category": "Banca central",
+   "published": "22 Dec",
+   "title": "Opinion | How Trump Fed the Nvidia Scandal",
+   "summary": "His administration eased export controls despite concerns over national security.",
+   "url": "https://www.wsj.com/opinion/how-trump-fed-the-nvidia-scandal-5dbcbec0?mod=rss_Technology"
+  },
+  {
+   "source": "CNBC",
+   "category": "Banca central",
+   "published": "23 Dec",
+   "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
+   "summary": "Economists polled by Dow Jones expected November PCE inflation to be flat month over month but rise 3.7% year over year.",
+   "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html"
+  },
+  {
+   "source": "CNBC",
+   "category": "Economia",
+   "published": "23 Dec",
+   "title": "Republicans are losing faith in the economy under Trump, surveys show",
+   "summary": "The Conference Board found that Republican consumer confidence fell significantly in December. CNBC polling showed doubts before the midterms.",
+   "url": "https://www.cnbc.com/2026/12/23/republicans-economy-confidence-trump.html"
+  },
+  {
+   "source": "CNBC",
+   "category": "Mercados",
+   "published": "23 Dec",
+   "title": "States launch home energy rebates after hiatus — some consumers can get $14,000 or more",
+   "summary": "The Energy Department has approved home energy rebate programs for many states since July, after a delay when the Trump administration took office.",
+   "url": "https://www.cnbc.com/2026/12/23/states-home-energy-rebates-rollout.html"
+  },
+  {
+   "source": "CNBC",
+   "category": "Mercados",
+   "published": "23 Dec",
+   "title": "A new class of drugs could reshape treatment for a common blood cancer. J&J is leading the race",
+   "summary": "J&J's experimental drug, ramantamig, is the first trispecific to enter late-stage development in multiple myeloma.",
+   "url": "https://www.cnbc.com/2026/12/23/jj-ramantamig-multiple-myeloma.html"
+  },
+  {
+   "source": "CNBC",
+   "category": "Tecnologia",
+   "published": "23 Dec",
+   "title": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
+   "summary": "AI developers are betting they can convince users and businesses that their new voice capabilities are worth paying for.",
+   "url": "https://www.cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html"
+  },
+  {
+   "source": "CNBC",
+   "category": "Tecnologia",
+   "published": "22 Dec",
+   "title": "Trump leaves open whether he’ll sign AI chip export control bill",
+   "summary": "Trump said “we’ll see” when asked whether he would sign bipartisan legislation tightening U.S. export controls on advanced AI chips bound for China.",
+   "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html"
+  },
+  {
+   "source": "CNBC",
+   "category": "Mercados",
+   "published": "23 Dec",
+   "title": "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
+   "summary": "Findings from the company behind Claude appeared to ease investor fears that advances in AI could leave the Bitcoin network vulnerable to hacking.",
+   "url": "https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html"
+  },
+  {
+   "source": "CNBC",
+   "category": "Bolsa",
+   "published": "22 Dec",
+   "title": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
+   "summary": "CNBC’s Jim Cramer recommended five stocks to buy for your kids this Christmas and hold for years: SpaceX, Anthropic, Eli Lilly, Amazon and Apple.",
+   "url": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html"
+  },
+  {
+   "source": "CNBC",
+   "category": "Obrigações",
+   "published": "22 Dec",
+   "title": "IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected",
+   "summary": "The Trump administration restricted access to four refundable tax credits, including the child tax credit and earned income tax credit.",
+   "url": "https://www.cnbc.com/2026/12/22/irs-treasury-cuts-tax-credits-immigrants.html"
+  },
+  {
+   "source": "CNBC",
+   "category": "Mercados",
+   "published": "23 Dec",
+   "title": "Trump says 'no immediate plan' for new military action against Iran",
+   "summary": "Trump spoke after his first meeting with Israeli Prime Minister Gadi Eisenkot, hours after Benjamin Netanyahu urged new strikes on Iran.",
+   "url": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html"
+  },
+  {
+   "source": "CNBC",
+   "category": "Mercados",
+   "published": "22 Dec",
+   "title": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
+   "summary": "Commercial insurance rates could stay under pressure across much of Asia in 2027, even as disaster and geopolitical risks persist, experts told CNBC.",
+   "url": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html"
+  },
+  {
+   "source": "CNBC",
+   "category": "Mercados",
+   "published": "22 Dec",
+   "title": "Christmas tree indicator points to cautious consumer spending",
+   "summary": "A late burst of tree-buying helped rescue a slow start, but signs of a cautious shopper are emerging as the year winds down.",
+   "url": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html"
+  },
+  {
+   "source": "MarketWatch",
+   "category": "Habitação",
+   "published": "23 Dec",
+   "title": "My daughter, 39, earns $115,000, lives rent-free &#x2014; and has $30,000 for retirement. Is it too late to catch up?",
+   "summary": "&#x201c;Her employer does not offer any retirement plan.&#x201d;",
+   "url": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories"
+  },
+  {
+   "source": "MarketWatch",
+   "category": "Bolsa",
+   "published": "23 Dec",
+   "title": "Xerox and Kodak shares are suddenly hot as cyberattacks fuel interest in paper and microfilm",
+   "summary": "The cybersecurity trade is red hot &#x2014;&#xa0;and prompting investors to consider whether old-school technologies may be able to offer protections.",
+   "url": "https://www.marketwatch.com/story/xerox-and-kodak-shares-are-suddenly-hot-as-cyberattacks-fuel-interest-in-paper-and-microfilm-835322d7?mod=mw_rss_topstories"
+  },
+  {
+   "source": "MarketWatch",
+   "category": "Mercados",
+   "published": "23 Dec",
+   "title": "Here&#x2019;s something to talk about around the table this holiday: Your will and final wishes",
+   "summary": "These topics are tough to discuss but so important &#x2014; both for you and for your loved ones after you&#x2019;re gone.",
+   "url": "https://www.marketwatch.com/story/heres-something-to-talk-about-around-the-table-this-holiday-your-will-and-final-wishes-174e2253?mod=mw_rss_topstories"
+  },
+  {
+   "source": "MarketWatch",
+   "category": "Banca central",
+   "published": "23 Dec",
+   "title": "Cheaper gas took the edge off inflation in November, but price pressures still bedevil the economy",
+   "summary": "The price tracker used by the Federal Reserve to influence interest rates showed sticky inflation in November aside from the cost of oil, putting the U.S. on track to end up with the highest inflation",
+   "url": "https://www.marketwatch.com/story/cheaper-gas-took-the-edge-off-inflation-in-november-but-price-pressures-still-bedevil-the-economy-96e96df3?mod=mw_rss_topstories"
+  },
+  {
+   "source": "MarketWatch",
+   "category": "Mercados",
+   "published": "23 Dec",
+   "title": "Retailers are patenting tech that could use your data to set in-store prices &#x2014; and takes it further online",
+   "summary": "Online retailers have used digital cookies to follow shoppers from click to click for years. Now, retail chains are patenting ways to do the exact same thing physically in your local produce aisle.",
+   "url": "https://www.marketwatch.com/story/retailers-are-patenting-tech-that-could-use-your-data-to-set-in-store-prices-and-takes-it-further-online-de179efa?mod=mw_rss_topstories"
+  },
+  {
+   "source": "MarketWatch",
+   "category": "Mercados",
+   "published": "23 Dec",
+   "title": "Is it fair to ask a family member for a loan right before Christmas?",
+   "summary": "&#x201c;I participate in a 12-step program and enabling is something we don&#x2019;t do.&#x201d;",
+   "url": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories"
+  },
+  {
+   "source": "MarketWatch",
+   "category": "Mercados",
+   "published": "23 Dec",
+   "title": "These two professors say the unlikely solutions to America&#x2019;s affordability crisis may come from the world&#x2019;s poorest countries",
+   "summary": "Vijay Govindarajan and Amos Winter, authors of &#x2018;Global by Design,&#x2019; explain why products built for poor countries can disrupt rich ones",
+   "url": "https://www.marketwatch.com/story/these-two-professors-say-the-unlikely-solutions-to-americas-affordability-crisis-may-come-from-the-worlds-poorest-countries-effb44cb?mod=mw_rss_topstories"
+  },
+  {
+   "source": "MarketWatch",
+   "category": "Mercados",
+   "published": "23 Dec",
+   "title": "&#x2018;I&#x2019;m no Warren Buffett&#x2019;: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+   "summary": "&#x201c;I have no other income beyond Social Security, which I started receiving at 62.&#x201d;",
+   "url": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories"
+  },
+  {
+   "source": "MarketWatch",
+   "category": "Bolsa",
+   "published": "23 Dec",
+   "title": "Humana&#x2019;s stock is surging thanks to Medicare Advantage. Here&#x2019;s what could test it next year.",
+   "summary": "The health insurer&#x2019;s stock has soared 65% so far this year. Will 2027 be another banner year?",
+   "url": "https://www.marketwatch.com/story/medicare-advantages-biggest-winner-in-2026-humanas-stock-930c862f?mod=mw_rss_topstories"
+  },
+  {
+   "source": "MarketWatch",
+   "category": "Bolsa",
+   "published": "23 Dec",
+   "title": "Moderna is leading the S&P 500 this year. Here&#x2019;s what next for its personalized cancer vaccine.",
+   "summary": "U.S. regulators are expected to decide whether to approve the experimental cancer vaccine by June of next year.",
+   "url": "https://www.marketwatch.com/story/moderna-is-this-years-top-stock-heres-what-next-for-its-personalized-cancer-vaccine-08fabd3c?mod=mw_rss_topstories"
+  },
+  {
+   "source": "BBC",
+   "category": "Tecnologia",
+   "published": "23 Dec",
+   "title": "Why new US chip controls will be all but impossible to enforce",
+   "summary": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
+   "url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "source": "BBC",
+   "category": "Tecnologia",
+   "published": "23 Dec",
+   "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+   "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
+   "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "source": "BBC",
+   "category": "Mercados",
+   "published": "22 Dec",
+   "title": "Festive 1p supermarket veg sale causes farmer fury",
+   "summary": "Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs.",
+   "url": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "source": "BBC",
+   "category": "Inflação",
+   "published": "23 Dec",
+   "title": "Why TV prices are beating inflation",
+   "summary": "When most things are getting more expensive, televisions have become better value. Why is that?",
+   "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "source": "BBC",
+   "category": "Tecnologia",
+   "published": "22 Dec",
+   "title": "China and EU criticise US move to restrict AI chip exports",
+   "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
+   "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "source": "BBC",
+   "category": "Mercados",
+   "published": "22 Dec",
+   "title": "US passes bill to ban prediction market bets on death and war",
+   "summary": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
+   "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "source": "BBC",
+   "category": "Poupança",
+   "published": "22 Dec",
+   "title": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
+   "summary": "With the gift from CEO Elon Musk and his rocket company, some $13 billion has now been deposited into special accounts for children under the age of 18.",
+   "url": "https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "source": "New York Times",
+   "category": "Banca central",
+   "published": "23 Dec",
+   "title": "Prices Remained Elevated in November Despite Falling Energy Costs",
+   "summary": "The Personal Consumption Expenditures index, the Federal Reserve’s preferred inflation gauge, showed a 3.8 percent increase in consumer prices from a year earlier.",
+   "url": "https://www.nytimes.com/2026/12/23/business/economy/inflation-pce-interest-rates.html"
+  },
+  {
+   "source": "New York Times",
+   "category": "Tecnologia",
+   "published": "23 Dec",
+   "title": "AI Is Coming for the Corporate Org Chart, and Middle Managers",
+   "summary": "Chief executives are looking anew at the structure of their corporations. Middle managers, beware.",
+   "url": "https://www.nytimes.com/2026/12/23/business/ai-middle-managers.html"
+  },
+  {
+   "source": "New York Times",
+   "category": "Bolsa",
+   "published": "23 Dec",
+   "title": "Chip Export Bills Could Reorder Trade and Risk Retaliation",
+   "summary": "Congressional approval of A.I. chip controls sent global semiconductor stocks sliding and drew criticism from China and some allies.",
+   "url": "https://www.nytimes.com/2026/12/22/business/economy/chip-export-trade-markets-retaliation.html"
+  },
+  {
+   "source": "New York Times",
+   "category": "Bolsa",
+   "published": "22 Dec",
+   "title": "Brian Roberts Is Selling His Stake in Owner of CNBC and MS NOW",
+   "summary": "The Comcast chairman is selling his shares in the cable-TV company Versant to a company controlled by Len Blavatnik, a billionaire investor who is a rising force in sports media.",
+   "url": "https://www.nytimes.com/2026/12/22/business/media/brian-roberts-versant-stake-len-blavatnik.html"
+  },
+  {
+   "source": "New York Times",
+   "category": "Inflação",
+   "published": "22 Dec",
+   "title": "From Falling Wages to Mega-I.P.O.s, 9 Charts That Explain 2026",
+   "summary": "Inflation, A.I. anxiety and record corporate profits are among the biggest forces that shaped business and the economy this year.",
+   "url": "https://www.nytimes.com/2026/12/22/business/dealbook/ipo-a-9-charts-2026.html"
+  },
+  {
+   "source": "New York Times",
+   "category": "Tecnologia",
+   "published": "22 Dec",
+   "title": "U.S. Restrictions on A.I. Chips Draws Backlash From China, Europe and Japan",
+   "summary": "Legislation awaiting President Trump’s approval would make it harder for countries to buy advanced American technology.",
+   "url": "https://www.nytimes.com/2026/12/22/business/ai-chips-export-us-china-eu-japan.html"
+  },
+  {
+   "source": "New York Times",
+   "category": "Bolsa",
+   "published": "22 Dec",
+   "title": "Elon Musk and SpaceX Donate $20 Billion to Trump Accounts for Children",
+   "summary": "Elon Musk, the world’s richest man, is making his largest charitable donation by contributing shares in his company to Trump accounts for children.",
+   "url": "https://www.nytimes.com/2026/12/21/business/elon-musk-spacex-trump-accounts.html"
+  },
+  {
+   "source": "Fortune",
+   "category": "Bolsa",
+   "published": "23 Dec",
+   "title": "Hepsiburada, the Turkish Amazon, fell as much as 59% on news it’s leaving Nasdaq. Why doesn’t its 93.5% owner have to buy out everyone else?",
+   "summary": "An ADR is a promise as much as a security.",
+   "url": "https://fortune.com/2026/12/23/hepsiburada-nasdaq-delisting-kaspi-minority-shareholders/"
+  },
+  {
+   "source": "Fortune",
+   "category": "Tecnologia",
+   "published": "23 Dec",
+   "title": "What nuclear arms control teaches us about setting verifiable limits on AI development",
+   "summary": "Reciprocal obligations need reciprocal evidence.",
+   "url": "https://fortune.com/2026/12/23/nuclear-arms-control-verification-ai-development-limits/"
+  },
+  {
+   "source": "Fortune",
+   "category": "Tecnologia",
+   "published": "23 Dec",
+   "title": "Reese Witherspoon is worth $440 million, but the path that got her there may be gone: ‘I don’t think my career would be possible’ in the age of AI",
+   "summary": "AI has fundamentally changed the entertainment industry.",
+   "url": "https://fortune.com/article/reese-witherspoon-net-worth-440-million-career-not-possible-age-of-ai/"
+  },
+  {
+   "source": "Fortune",
+   "category": "Economia",
+   "published": "23 Dec",
+   "title": "Don’t give my village in India ‘Universal Epic Income.’ Give it a share of the AI economy",
+   "summary": "A cheque is given. Only a share is owned.",
+   "url": "https://fortune.com/2026/12/23/elon-musk-universal-epic-income-ai-shares-india-village/"
+  },
+  {
+   "source": "Fortune",
+   "category": "Mercados",
+   "published": "23 Dec",
+   "title": "Current price of oil as of Dec. 23, 2026",
+   "summary": "When oil prices change, it affects your energy costs—and even the price of everyday items. Here’s why.",
+   "url": "https://fortune.com/article/price-of-oil-12-23-2026/"
+  },
+  {
+   "source": "Fortune",
+   "category": "Tecnologia",
+   "published": "23 Dec",
+   "title": "Antler’s CEO says AI founders mix costly and cheap models like a ‘Birkin bag’ with ‘Zara and H&M’",
+   "summary": "A new Google Cloud deal gives Antler’s 2,100 startups cloud credits, frontier models, and direct access to DeepMind researchers.",
+   "url": "https://fortune.com/2026/12/23/antler-ceo-google-cloud-ai-startups-frontier-open-source-models/"
+  },
+  {
+   "source": "Fortune",
+   "category": "Tecnologia",
+   "published": "23 Dec",
+   "title": "My personal AI assistant booked a Thanksgiving morning tee time, and I will never book one myself again",
+   "summary": "Businesses should pay attention to agentic commerce.",
+   "url": "https://fortune.com/2026/12/23/ai-agent-booked-tee-time-agentic-commerce-payments-nmi/"
+  },
+  {
+   "source": "Fortune",
+   "category": "Bolsa",
+   "published": "23 Dec",
+   "title": "Stocks: S&P 500 clings to Santa Rally despite tech stocks like Nvidia ruining the party",
+   "summary": "The equal-weight version of the S&P 500 has done almost twice as well as the market-cap-weighted version this year.",
+   "url": "https://fortune.com/2026/12/23/stocks-sp-500-santa-rally-nvidia/"
+  },
+  {
+   "source": "Investing.com",
+   "category": "Mercados",
+   "published": "23 Dec",
+   "title": "Tuesday insider buys and sells: CMCT, Kodiak Sciences, Samsara",
+   "summary": "",
+   "url": "https://www.investing.com/news/stock-market-news/tuesday-insider-buys-and-sells-cmct-kodiak-sciences-samsara-93CH-5102452"
+  },
+  {
+   "source": "Investing.com",
+   "category": "Bolsa",
+   "published": "23 Dec",
+   "title": "Imperial Brands stock surges as Altria, Japan Tobacco raise bid to $40 billion",
+   "summary": "",
+   "url": "https://www.investing.com/news/stock-market-news/imperial-brands-stock-surges-as-altria-japan-tobacco-raise-bid-to-40-billion-5102446"
+  },
+  {
+   "source": "Investing.com",
+   "category": "Mercados",
+   "published": "23 Dec",
+   "title": "Meta smart glasses could face Dutch ban over privacy backlash",
+   "summary": "",
+   "url": "https://www.investing.com/news/stock-market-news/meta-smart-glasses-could-face-dutch-ban-over-privacy-backlash-5102426"
+  },
+  {
+   "source": "Investing.com",
+   "category": "Mercados",
+   "published": "23 Dec",
+   "title": "Compass Pathways jumps as FDA accepts COMP360 NDA for depression",
+   "summary": "",
+   "url": "https://www.investing.com/news/stock-market-news/compass-pathways-jumps-as-fda-accepts-comp360-nda-for-depression-93CH-5102430"
+  },
+  {
+   "source": "Investing.com",
+   "category": "Mercados",
+   "published": "23 Dec",
+   "title": "Altria, Japan Tobacco launch final bid for Imperial Brands as takeover deadline looms",
+   "summary": "",
+   "url": "https://www.investing.com/news/stock-market-news/altria-japan-tobacco-launch-final-bid-for-imperial-brands-as-takeover-deadline-looms-5102380"
+  },
+  {
+   "source": "Investing.com",
+   "category": "Inflação",
+   "published": "23 Dec",
+   "title": "S&P futures gain with key inflation report, new U.S. chip-export rules in focus",
+   "summary": "",
+   "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-declines-on-ai-chip-export-curbs-5101634"
+  },
+  {
+   "source": "Investing.com",
+   "category": "Bolsa",
+   "published": "23 Dec",
+   "title": "Citi bets on AI-driven growth in naming top internet stock picks for 2027",
+   "summary": "",
+   "url": "https://www.investing.com/news/stock-market-news/citi-bets-on-aidriven-growth-in-naming-top-internet-stock-picks-for-2027-5102361"
+  },
+  {
+   "source": "Investing.com",
+   "category": "Bolsa",
+   "published": "23 Dec",
+   "title": "Top USA Chemicals Stocks Ranked by Jefferies",
+   "summary": "",
+   "url": "https://www.investing.com/news/stock-market-news/top-usa-chemicals-stocks-ranked-by-jefferies-5102355"
+  },
+  {
+   "source": "Investing.com",
+   "category": "Bolsa",
+   "published": "23 Dec",
+   "title": "Rare earth stocks rally on China curb fears. Which setups stand out?",
+   "summary": "",
+   "url": "https://www.investing.com/news/stock-market-news/rare-earth-stocks-rally-on-china-curb-fears-which-setups-stand-out-93CH-5102351"
+  },
+  {
+   "source": "Investing.com",
+   "category": "Bolsa",
+   "published": "23 Dec",
+   "title": "New Era Energy shares jump on $5.2B Texas data center deal",
+   "summary": "",
+   "url": "https://www.investing.com/news/stock-market-news/new-era-energy-shares-jump-on-52b-texas-data-center-deal-5102348"
+  },
+  {
+   "source": "Seeking Alpha",
+   "category": "Fundos",
+   "published": "23 Dec",
+   "title": "iShares Large Cap Accelerated Outcome ETF declares annual distribution of $0.2604",
+   "summary": "",
+   "url": "https://seekingalpha.com/news/4686169-ishares-large-cap-accelerated-outcome-etf-declares-annual-distribution-of-02604?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "source": "Seeking Alpha",
+   "category": "Fundos",
+   "published": "23 Dec",
+   "title": "ishares Large Cap 10% Target Buffer Mar ETF declares annual distribution of $0.4369",
+   "summary": "",
+   "url": "https://seekingalpha.com/news/4686168-ishares-large-cap-10-target-buffer-mar-etf-declares-annual-distribution-of-04369?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "source": "Seeking Alpha",
+   "category": "Fundos",
+   "published": "23 Dec",
+   "title": "ishares Large Cap 10% Target Buffer Jun ETF declares annual distribution of $0.154468",
+   "summary": "",
+   "url": "https://seekingalpha.com/news/4686167-ishares-large-cap-10-target-buffer-jun-etf-declares-annual-distribution-of-0154468?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "source": "Seeking Alpha",
+   "category": "Fundos",
+   "published": "23 Dec",
+   "title": "Goldman Sachs Equal Weight U.S. Large Cap Equity ETF declares $0.425 dividend",
+   "summary": "",
+   "url": "https://seekingalpha.com/news/4686166-goldman-sachs-equal-weight-u-s-large-cap-equity-etf-declares-0_425-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "source": "Seeking Alpha",
+   "category": "Fundos",
+   "published": "23 Dec",
+   "title": "Goldman Sachs MarketBeta Emerging Markets Eqty ETF declares $1.461 dividend",
+   "summary": "",
+   "url": "https://seekingalpha.com/news/4686165-goldman-sachs-marketbeta-emerging-markets-eqty-etf-declares-1_461-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "source": "ECB",
+   "category": "Banca central",
+   "published": "21 Dec",
+   "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
+   "summary": "",
+   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html"
+  },
+  {
+   "source": "ECB",
+   "category": "Banca central",
+   "published": "21 Dec",
+   "title": "Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework",
+   "summary": "",
+   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html"
+  },
+  {
+   "source": "ECB",
+   "category": "Banca central",
+   "published": "21 Dec",
+   "title": "Philip R. Lane: The December 2026 monetary policy decision",
+   "summary": "",
+   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf"
+  },
+  {
+   "source": "ECB",
+   "category": "Banca central",
+   "published": "18 Dec",
+   "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
+   "summary": "",
+   "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html"
+  },
+  {
+   "source": "ECB",
+   "category": "Banca central",
+   "published": "18 Dec",
+   "title": "ECB wage tracker at 2.7% in 2027",
+   "summary": "",
+   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html"
+  },
+  {
+   "source": "ECB",
+   "category": "Banca central",
+   "published": "17 Dec",
+   "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
+   "summary": "",
+   "url": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html"
+  },
+  {
+   "source": "ECB",
+   "category": "Banca central",
+   "published": "17 Dec",
+   "title": "Monetary policy decisions",
+   "summary": "",
+   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+  },
+  {
+   "source": "Fed",
+   "category": "Banca central",
+   "published": "21 Dec",
+   "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement ta",
+   "summary": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revisin",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm"
+  },
+  {
+   "source": "Fed",
+   "category": "Banca central",
+   "published": "17 Dec",
+   "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+   "summary": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm"
+  },
+  {
+   "source": "Fed",
+   "category": "Banca central",
+   "published": "17 Dec",
+   "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+   "summary": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm"
+  },
+  {
+   "source": "Fed",
+   "category": "Banca central",
+   "published": "17 Dec",
+   "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+   "summary": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm"
+  }
+ ],
+ "sources": [
+  "Bloomberg",
+  "Financial Times",
+  "Wall Street Journal",
+  "CNBC",
+  "MarketWatch",
+  "BBC",
+  "New York Times",
+  "Fortune",
+  "Investing.com",
+  "Seeking Alpha",
+  "ECB",
+  "Fed"
+ ],
+ "editions": [
+  "afternoon"
+ ],
+ "collectedAt": "2026-12-23T14:25:27.786Z"
+}

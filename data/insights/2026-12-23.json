@@ -1,0 +1,134 @@
+{
+ "auto": true,
+ "date": "2026-12-23",
+ "basedOn": "2026-12-23T14:25:27.786Z",
+ "generatedAt": "2026-12-23T14:25:48.854Z",
+ "resumo": "Financial markets navigate shifting trade tensions and inflation pressures, while **artificial intelligence developments** continue to influence technology and crypto sectors.",
+ "classes": [
+  {
+   "nome": "Equities",
+   "tendencia": "mixed",
+   "forca": 2,
+   "leitura": "Chip stocks fell due to US export curbs, while healthcare and select tech firms saw strong performances.",
+   "a_favor": [
+    "Growth driven by AI and tech demand",
+    "Strong performance in health care segments"
+   ],
+   "riscos": [
+    "New US export curbs on chips",
+    "AI-powered cyberattack threats"
+   ],
+   "perfil": "Suits investors comfortable with high volatility and long-term capital growth."
+  },
+  {
+   "nome": "Cryptocurrencies",
+   "tendencia": "rising",
+   "forca": 1,
+   "leitura": "Bitcoin rallied after research eased investor fears regarding potential quantum computing threats to the network.",
+   "a_favor": [
+    "Easing quantum computing security jitters"
+   ],
+   "riscos": [
+    "Ongoing regulatory and technological scrutiny"
+   ],
+   "perfil": "Suits risk-tolerant speculators seeking alternative digital assets."
+  },
+  {
+   "nome": "Energy Commodities",
+   "tendencia": "falling",
+   "forca": 1,
+   "leitura": "Oil prices dropped after statements indicated no immediate planned strikes on Iran, with expected supply increases.",
+   "a_favor": [
+    "Expected greater supplies of crude in 2027"
+   ],
+   "riscos": [
+    "Geopolitical tensions and refining capacity shortages"
+   ],
+   "perfil": "Suits active traders tracking short-term geopolitical commodity shifts."
+  }
+ ],
+ "temas": [
+  "Inflation and Price Pressures",
+  "AI and Technology Governance",
+  "Trade Restrictions and Chip Exports",
+  "Retirement and Financial Planning"
+ ],
+ "ai": true,
+ "pack": {
+  "carousel": {
+   "title": "Why bank stocks are having a rough year",
+   "slides": [
+    {
+     "kind": "hook",
+     "h": "Are European **bank stocks** in trouble?",
+     "big": "",
+     "t": ""
+    },
+    {
+     "kind": "stat",
+     "h": "The worst year since **2022**",
+     "big": "2.75%",
+     "t": "European bank stocks are facing their toughest stretch in years."
+    },
+    {
+     "kind": "point",
+     "h": "Interest rates shape your **savings**",
+     "big": "",
+     "t": "Central bank rates sit at two point seven five percent right now."
+    },
+    {
+     "kind": "myth",
+     "h": "\"Big banks always win\"",
+     "big": "",
+     "t": "Even major lenders face steep market pressure and shifting economic trends."
+    },
+    {
+     "kind": "point",
+     "h": "What this means for **you**",
+     "big": "",
+     "t": "Keep an eye on how changing bank profits affect everyday borrowing costs."
+    },
+    {
+     "kind": "cta",
+     "h": "Save this post and **follow** us",
+     "big": "",
+     "t": "Never miss a fresh financial update with PaperMint daily."
+    }
+   ]
+  },
+  "linkedin": "As 2026 draws to a close, the financial markets are telling a fascinating story of shifting momentum. While US stocks and Asian markets have seen wild swings, European bank stocks are wrapping up their worst year since 2022.\n\nAt the same time, the European Central Bank's deposit rate holds at 2.75%, continuing to influence everything from mortgages to term deposits across the eurozone. For everyday savers, these macro shifts are a stark reminder that financial landscapes change fast.\n\nLooking ahead to 2027, Wall Street banks are already warning about new challenges, from AI-powered cyberthreats to changing energy markets. Staying informed is your best defence against market noise.\n\nWhat is your main financial goal for the new year? Let us know in the comments.\n\n#FinanceNews #Investing101 #PaperMint",
+  "reel": {
+   "hook": "European bank stocks are facing their worst year since 2022.",
+   "script": [
+    "European bank stocks are having a tough time.",
+    "The ECB deposit rate sits at two point seven five percent.",
+    "Markets are shifting as we look toward twenty twenty seven.",
+    "Stay grounded and keep an eye on your savings."
+   ],
+   "caption": "Why European bank stocks are struggling and what shifting interest rates mean for everyday savers as we look toward twenty twenty seven."
+  },
+  "faq": [
+   {
+    "q": "Why are European bank stocks struggling?",
+    "a": "European bank stocks are heading toward their worst year since 2022 amid shifting market conditions and changing interest rate expectations. Investors are closely watching how lenders adapt to these pressures."
+   },
+   {
+    "q": "What is the current ECB deposit rate?",
+    "a": "The European Central Bank deposit rate stands at 2.75%. This rate influences borrowing costs and savings returns across the eurozone."
+   },
+   {
+    "q": "Are oil prices expected to drop?",
+    "a": "Wall Street banks forecast that oil prices will fall in 2027 as Middle East exports return. However, supply shocks from ongoing conflicts continue to cast a shadow."
+   },
+   {
+    "q": "What are Wall Street's biggest fears for 2027?",
+    "a": "A primary concern heading into next year is the rising threat of AI-powered cyberattacks. Markets are also monitoring capital expenditure slowdowns."
+   },
+   {
+    "q": "How do interest rates affect my savings?",
+    "a": "Central bank rates directly influence the interest you earn on term deposits and pay on mortgages. Keeping track of these figures helps you plan your personal finances better."
+   }
+  ],
+  "generatedAt": "2026-12-23T14:26:18.442Z"
+ }
+}

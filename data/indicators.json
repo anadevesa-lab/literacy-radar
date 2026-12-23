@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T21:04:41.943Z",
+ "updatedAt": "2026-12-23T14:25:48.853Z",
  "items": [
   {
    "k": "inf_pt",
@@ -40,11 +40,11 @@
   {
    "k": "ecb_dep",
    "label": "ECB deposit rate",
-   "value": 2.5,
+   "value": 2.75,
    "unit": "%",
    "dec": 2,
-   "period": "since 16 Sep 2026",
-   "prev": 2.25,
+   "period": "since 23 Dec 2026",
+   "prev": 2.5,
    "prevPeriod": "before",
    "source": "ECB",
    "url": "https://data.ecb.europa.eu/data/datasets/FM/FM.D.U2.EUR.4F.KR.DFR.LEV"
