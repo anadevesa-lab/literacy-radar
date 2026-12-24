@@ -1,17 +1,17 @@
 {
  "auto": true,
  "date": "2026-12-24",
- "basedOn": "2026-12-24T14:26:15.901Z",
- "generatedAt": "2026-12-24T14:26:33.517Z",
- "resumo": "Today's talk is mostly about **stocks and tech**. Rising: stocks.",
+ "basedOn": "2026-12-24T20:53:40.597Z",
+ "generatedAt": "2026-12-24T20:53:59.967Z",
+ "resumo": "Today's talk is mostly about **stocks and tech**. Rising: stocks, central-bank rates, bonds.",
  "classes": [
   {
    "nome": "Ações",
    "tendencia": "a subir",
    "forca": 3,
-   "leitura": "26 stories today. Top one: Wall Street buybacks hit record $1.2tn despite AI spending boom (Financial Times).",
+   "leitura": "24 stories today. Top one: The Santa Claus rally starts today. Can it snap a historic S&P 500 holiday losing streak? (MarketWatch).",
    "a_favor": [
-    "Wall Street buybacks hit record $1.2tn despite AI spending…"
+    "The Santa Claus rally starts today. Can it snap a historic…"
    ],
    "riscos": [],
    "perfil": "Long horizon and tolerance for temporary losses."
@@ -20,34 +20,27 @@
    "nome": "Tecnologia",
    "tendencia": "estável",
    "forca": 3,
-   "leitura": "20 stories today. Top one: Nobody Wants to Do an MBA Anymore (Bloomberg).",
+   "leitura": "21 stories today. Top one: Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why (CNBC).",
    "a_favor": [],
    "riscos": [],
    "perfil": "Long horizon and tolerance for high volatility."
   },
   {
    "nome": "Juros (bancos centrais)",
-   "tendencia": "estável",
+   "tendencia": "a subir",
    "forca": 3,
-   "leitura": "11 stories today. Top one: Price Increases Kept Pressure on U.S. Consumers in November (New York Times).",
-   "a_favor": [],
+   "leitura": "12 stories today. Top one: Gold Climbs as Oil Prices Retreat Despite Bets on Fed Rate Hikes (Bloomberg).",
+   "a_favor": [
+    "Gold Climbs as Oil Prices Retreat Despite Bets on Fed Rate…"
+   ],
    "riscos": [],
    "perfil": "Affects everyone's deposits, loans and bonds."
-  },
-  {
-   "nome": "Fundos",
-   "tendencia": "estável",
-   "forca": 2,
-   "leitura": "5 stories today. Top one: Ares Fund to Acquire Green Energy Investor XPLR for $1 Billion (Bloomberg).",
-   "a_favor": [],
-   "riscos": [],
-   "perfil": "People who want to diversify with professional management."
   },
   {
    "nome": "Economia",
    "tendencia": "estável",
    "forca": 2,
-   "leitura": "5 stories today. Top one: Great Investing Expectations Are Boosting America&#x2019;s Economy (Wall Street Journal).",
+   "leitura": "5 stories today. Top one: Republicans are losing faith in the economy under Trump, surveys show (CNBC).",
    "a_favor": [],
    "riscos": [],
    "perfil": "Background for saving and investing decisions."
@@ -56,17 +49,28 @@
    "nome": "Matérias-primas",
    "tendencia": "estável",
    "forca": 2,
-   "leitura": "4 stories today. Top one: Latest Oil Market News and Analysis for Dec. 24 (Bloomberg).",
+   "leitura": "4 stories today. Top one: The controversial Rosebank oil field in Britain highlights a global energy tension (CNBC).",
    "a_favor": [],
    "riscos": [],
    "perfil": "A small slice of a portfolio, for diversification only."
   },
   {
-   "nome": "Obrigações",
+   "nome": "Fundos",
    "tendencia": "estável",
-   "forca": 1,
-   "leitura": "2 stories today. Top one: Deep-Junk Bond Spreads at Recession Levels Seen as a False Alarm (Bloomberg).",
+   "forca": 2,
+   "leitura": "3 stories today. Top one: Defiance US 100 Tech Ex Software ETF declares $0.0494 dividend (Seeking Alpha).",
    "a_favor": [],
+   "riscos": [],
+   "perfil": "People who want to diversify with professional management."
+  },
+  {
+   "nome": "Obrigações",
+   "tendencia": "a subir",
+   "forca": 1,
+   "leitura": "2 stories today. Top one: Trade Truce Helps Extend Stock Rally (Wall Street Journal).",
+   "a_favor": [
+    "Trade Truce Helps Extend Stock Rally"
+   ],
    "riscos": [],
    "perfil": "Medium horizon and tolerance for price swings."
   }
@@ -77,120 +81,120 @@
   "What the ECB does and why it touches your money"
  ],
  "brief": {
-  "one_liner": "Global stocks ride an extended trade truce while big tobacco considers a massive £30bn exit from the London market.",
+  "one_liner": "A Christmas trade truce brings festive market cheer, while stubborn US inflation reminds everyone that rate cuts will not arrive wrapped with a bow.",
   "number": {
-   "value": "2.75%",
-   "caption": "ECB deposit rate holding steady as inflation cools."
+   "value": "3.8%",
+   "caption": "US annual PCE inflation in November, keeping pressure on borrowing costs."
   },
   "stories": [
    {
-    "i": 6,
-    "title": "US and China extend trade truce to keep markets calm",
-    "whats_going_on": "The US and China have officially agreed to extend their trade truce by another six months. The move has helped lift US equity futures, putting the S&P 500 on track for its second consecutive weekly gain.",
-    "what_it_means": "Prolonging the tariff pause avoids fresh trade shocks that could disrupt global supply chains and push up consumer prices. Markets generally welcome trade stability, even if underlying technological tensions over microchips continue to simmer.",
-    "why_care": "Calmer international trade conditions help support broader stock market performance, which indirectly affects pension funds and long-term investments."
-   },
-   {
-    "i": 60,
-    "title": "Imperial Brands eyes massive £30bn exit from London",
-    "whats_going_on": "Tobacco giant Imperial Brands has indicated it is prepared to accept a takeover proposal from Altria and Japan Tobacco. The potential deal values the FTSE 100 firm at roughly £30 billion.",
-    "what_it_means": "This move highlights the ongoing trend of major household-name companies disappearing from the London stock exchange via foreign buyouts. It leaves UK public markets with fewer large, established dividend-paying heavyweights.",
-    "why_care": "If you hold British shares or index trackers through your savings, corporate takeovers can trigger sudden portfolio shifts and change your dividend income."
+    "i": 31,
+    "title": "A six-month breather for global trade",
+    "whats_going_on": "Washington and Beijing have agreed to extend their trade truce by six months through to July. The agreement pauses fresh retaliation just as the US considers tighter curbs on computer chip sales to China.",
+    "what_it_means": "Tariffs act like an unwelcome tax on imported goods, driving up production costs across global supply chains. Pausing new trade skirmishes provides businesses with breathing room and prevents sudden import price shocks heading into the new year.",
+    "why_care": "Calmer trade relations help steady global stock markets and keep everyday consumer goods from seeing sharp, tariff-fuelled price hikes."
    },
    {
     "i": 33,
-    "title": "The era of cheap gadgets is officially ending",
-    "whats_going_on": "Physical limits on silicon manufacturing and a growing reliance on specialised components are driving up the cost of laptops, phones, and consoles. Artificial intelligence infrastructure demands are also competing heavily for factory space.",
-    "what_it_means": "Tech hardware is becoming structurally more expensive as the electronics industry pivots away from standard, mass-produced parts. Consumers can no longer expect continuous price drops for everyday electronic gadgets.",
-    "why_care": "Upgrading your personal tech or household electronics will likely take a larger bite out of your savings budget going forward."
+    "title": "American inflation proves a tough nut to crack",
+    "whats_going_on": "The US Personal Consumption Expenditures price index rose by 3.8% in November compared with a year earlier. This core measure shows price pressures firmly persisting for consumers as the year draws to a close.",
+    "what_it_means": "Because this index is the Federal Reserve's favoured inflation gauge, persistent readings suggest central bankers will not rush to cut borrowing costs. With euro area inflation also sitting at 3.7%, policymakers globally remain cautious about easing monetary policy too quickly.",
+    "why_care": "Sticky inflation means borrowing rates stay higher for longer, which keeps mortgage repayments elevated while offering higher interest for cash savers."
    },
    {
-    "i": 55,
-    "title": "Unused subscription perks are quietly draining household budgets",
-    "whats_going_on": "Financial analysts point out that everyday consumers leave hundreds of pounds worth of perks and unused features sitting idle in recurring digital subscriptions. Automated renewals continue to chip away at monthly accounts without people noticing.",
-    "what_it_means": "Companies rely heavily on 'set-and-forget' consumer habits to generate steady, passive revenue streams from forgotten memberships. Regular financial housekeeping can quickly reclaim stray cash.",
-    "why_care": "Auditing your regular outgoings is one of the quickest ways to free up extra money for your monthly savings or emergency fund."
+    "i": 24,
+    "title": "London’s stock exchange watches another heavyweight puff away",
+    "whats_going_on": "Tobacco giant Imperial Brands is set to leave the UK stock market following a £30bn takeover. The company, which owns Davidoff cigarettes and Blu vapes, will become the latest corporate titan to depart the FTSE 100.",
+    "what_it_means": "The steady exodus of established dividend-paying firms reduces the breadth and liquidity of the London market. It also reflects how international buyers continue to snap up UK companies that appear attractively priced compared with international rivals.",
+    "why_care": "If your pension or ISA holds UK equity funds, buyouts like this can generate one-off cash gains but leave fewer traditional income-generating companies on home turf."
+   },
+   {
+    "i": 8,
+    "title": "Crypto winter bites into executive pay cheques",
+    "whats_going_on": "Bitmine has faced scrutiny over a $188 million executive pay package amid severe downturns across the digital asset sector. Bitmine's shares have plunged approximately 51% this year, while the cryptocurrency ether has dropped 48%.",
+    "what_it_means": "Large pay awards during deep drawdowns tend to frustrate shareholders and raise questions about corporate governance. The sharp drops also show how closely firms tied to digital currencies track volatile underlying token valuations.",
+    "why_care": "Steep declines of around 50% are a sobering reminder of how volatile speculative assets remain, illustrating why such holdings require strict risk limits in any broader portfolio."
    }
   ],
-  "basedOn": "2026-12-24T14:26:15.901Z",
-  "generatedAt": "2026-12-24T14:27:33.519Z"
+  "basedOn": "2026-12-24T20:53:40.597Z",
+  "generatedAt": "2026-12-24T20:54:59.969Z"
  },
  "pack": {
   "carousel": {
-   "title": "Stop letting silent fees drain your savings",
+   "title": "What sticky inflation means for your wallet",
    "slides": [
     {
      "kind": "hook",
-     "h": "Are you wasting **money** every month?",
+     "h": "Why **high rates** are staying put",
      "big": "",
      "t": ""
     },
     {
      "kind": "stat",
-     "h": "Unused perks cost you **pounds**",
-     "big": "£30bn",
-     "t": "Big corporate takeovers happen, but tiny subscription leaks hurt your personal budget daily."
+     "h": "US **price rises** remain stubbornly high",
+     "big": "3.8%",
+     "t": "American inflation rose 3.8% in November compared to last year."
     },
     {
      "kind": "point",
-     "h": "Check your **bank** statements now",
+     "h": "Central banks hold **borrowing costs** up",
      "big": "",
-     "t": "Automated renewals quietly chip away at your hard earned cash without you noticing."
+     "t": "Persistent price pressures mean interest rates stay elevated for much longer."
     },
     {
      "kind": "myth",
-     "h": "\"Small monthly **fees** do not matter\"",
+     "h": "\"Rates will **drop fast** soon\"",
      "big": "",
-     "t": "Idle digital subscriptions add up to hundreds of pounds missing from your annual savings."
+     "t": "Sticky inflation keeps central bankers cautious about cutting interest rates quickly."
     },
     {
      "kind": "point",
-     "h": "Audit your regular **outgoings**",
+     "h": "Good for **savers**, bad for debt",
      "big": "",
-     "t": "Cancel what you do not use to free up extra money for your emergency fund."
+     "t": "Cash deposits earn more interest, but mortgage and loan payments stay steep."
     },
     {
      "kind": "cta",
-     "h": "Save this **post** today",
+     "h": "**Save this** for your money",
      "big": "",
-     "t": "Follow PaperMint for fresh financial news and clear everyday tips."
+     "t": "Follow PaperMint for fresh, everyday financial news."
     }
    ]
   },
-  "linkedin": "We have all been there. You sign up for a digital service, use it once, and forget it exists while the monthly payments roll on.\n\nFinancial analysts point out that everyday consumers leave hundreds of pounds worth of perks sitting idle in recurring subscriptions. These automated renewals quietly drain household budgets without people even noticing.\n\nAt the same time, major market moves are happening globally, from US and China trade truce extensions lifting equity futures, to corporate giants like Imperial Brands eyeing massive potential takeovers. While those macro stories shape pensions and index funds, your household cash flow is the one thing you can control right this minute.\n\nAuditing your regular outgoings is one of the quickest ways to free up extra money. Take ten minutes today to check your bank statements, cancel what you do not use, and redirect those pounds straight into your savings.\n\n#PersonalFinance #SavingsTips #FinancialLiteracy",
+  "linkedin": "As 2026 winds down, global markets are delivering a mixed bag for everyday savers and investors.\n\nFirst, some breathing room: Washington and Beijing have agreed to a six-month trade truce, postponing fresh tariffs until July. Calmer trade relations help steady global stock markets and prevent abrupt price hikes on everyday goods.\n\nHowever, inflation remains a tough nut to crack. The US Personal Consumption Expenditures index climbed 3.8% year-on-year in November. Sticky inflation signals that borrowing costs could stay higher for longer. For households, that means elevated mortgage repayments, balanced by higher yields on cash savings.\n\nMeanwhile, the FTSE 100 bids farewell to Imperial Brands in a £30bn buyout, trimming domestic dividend payers. And over in digital assets, 50% drops in major crypto assets provide a sharp reminder of market volatility.\n\nKeeping a balanced portfolio and staying alert to changing borrowing rates remains your best compass. Remember that past performance is not a guide to the future.\n\n#PersonalFinance #InterestRates #GlobalEconomy",
   "reel": {
-   "hook": "Stop letting unused subscriptions quietly drain your bank account every month.",
+   "hook": "Why your mortgage and savings might not change anytime soon.",
    "script": [
-    "We all have digital subscriptions we completely forget about.",
-    "Automated renewals keep chipping away at your hard earned cash.",
-    "Analyst reports show everyday consumers waste hundreds of pounds on idle perks.",
-    "Take ten minutes today to audit your regular outgoings.",
-    "Cancel the fluff and redirect that cash straight into your savings."
+    "US inflation rose 3.8% in November, proving tougher to shift than expected.",
+    "When inflation stays stubborn, central banks keep interest rates higher for longer.",
+    "That means mortgage borrowing costs stay elevated for homeowners.",
+    "On the flip side, cash savers continue enjoying higher returns on deposits.",
+    "Keep an eye on interest rates to make your cash work smarter."
    ],
-   "caption": "Unused subscriptions are draining your household budget. Here is how a quick ten minute audit can instantly free up extra cash."
+   "caption": "Sticky inflation keeps borrowing rates high, affecting both mortgages and cash savings. Here is what it means for your money."
   },
   "faq": [
    {
-    "q": "Why do subscription perks drain household budgets?",
-    "a": "Automated renewals continue to take money each month for digital services and features that people no longer use or even remember signing up for."
+    "q": "How does the US-China trade truce affect my everyday shopping?",
+    "a": "The six-month truce pauses retaliatory tariffs between the two economic giants until July. This helps prevent sudden price spikes on everyday imported consumer goods. It also brings temporary stability to global supply chains and stock markets."
    },
    {
-    "q": "How can I find unused subscriptions?",
-    "a": "Review your recent bank and credit card statements line by line to spot recurring payments that do not bring you active value."
+    "q": "Why does US inflation matter if I live elsewhere?",
+    "a": "Global financial markets are deeply interconnected with the United States. When US inflation stays sticky at 3.8%, it influences global interest rate expectations. This can affect borrowing costs and currency values around the world."
    },
    {
-    "q": "What happens during a corporate takeover like the Imperial Brands news?",
-    "a": "A company is bought out or merges with another firm, which can trigger sudden portfolio shifts if you hold those specific British shares or index trackers."
+    "q": "What happens when a company like Imperial Brands leaves the FTSE 100?",
+    "a": "A £30bn takeover means the company is bought out, often providing investors with a one-off cash payout. However, it also leaves domestic index funds with fewer traditional, dividend-paying companies. Investors may need to look elsewhere for steady income."
    },
    {
-    "q": "Why are gadgets and electronics getting more expensive?",
-    "a": "Physical limits on manufacturing and high demand for artificial intelligence infrastructure are driving up production costs for phones and laptops."
+    "q": "Why are crypto assets experiencing steep declines right now?",
+    "a": "Digital assets like ether and crypto-related stocks have plunged around 50% amid wider industry pressure. These assets are highly volatile and sensitive to shifts in market sentiment. Note that past performance is not a guide to future returns."
    },
    {
-    "q": "How does the US and China trade truce affect me?",
-    "a": "Calmer international trade conditions help support broader stock market performance, which indirectly influences long-term investments and pension funds."
+    "q": "What is the difference between mortgage rates and deposit rates in Portugal?",
+    "a": "In Portugal, new term deposits offer around 2.01%, while new mortgage rates sit at 3.12%. Banks generally charge more to lend money than they pay out to savers. This difference allows financial institutions to cover operating costs and risk."
    }
   ],
-  "generatedAt": "2026-12-24T14:27:54.372Z"
+  "generatedAt": "2026-12-24T20:55:32.517Z"
  }
 }
