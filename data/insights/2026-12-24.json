@@ -1,0 +1,196 @@
+{
+ "auto": true,
+ "date": "2026-12-24",
+ "basedOn": "2026-12-24T14:26:15.901Z",
+ "generatedAt": "2026-12-24T14:26:33.517Z",
+ "resumo": "Today's talk is mostly about **stocks and tech**. Rising: stocks.",
+ "classes": [
+  {
+   "nome": "Ações",
+   "tendencia": "a subir",
+   "forca": 3,
+   "leitura": "26 stories today. Top one: Wall Street buybacks hit record $1.2tn despite AI spending boom (Financial Times).",
+   "a_favor": [
+    "Wall Street buybacks hit record $1.2tn despite AI spending…"
+   ],
+   "riscos": [],
+   "perfil": "Long horizon and tolerance for temporary losses."
+  },
+  {
+   "nome": "Tecnologia",
+   "tendencia": "estável",
+   "forca": 3,
+   "leitura": "20 stories today. Top one: Nobody Wants to Do an MBA Anymore (Bloomberg).",
+   "a_favor": [],
+   "riscos": [],
+   "perfil": "Long horizon and tolerance for high volatility."
+  },
+  {
+   "nome": "Juros (bancos centrais)",
+   "tendencia": "estável",
+   "forca": 3,
+   "leitura": "11 stories today. Top one: Price Increases Kept Pressure on U.S. Consumers in November (New York Times).",
+   "a_favor": [],
+   "riscos": [],
+   "perfil": "Affects everyone's deposits, loans and bonds."
+  },
+  {
+   "nome": "Fundos",
+   "tendencia": "estável",
+   "forca": 2,
+   "leitura": "5 stories today. Top one: Ares Fund to Acquire Green Energy Investor XPLR for $1 Billion (Bloomberg).",
+   "a_favor": [],
+   "riscos": [],
+   "perfil": "People who want to diversify with professional management."
+  },
+  {
+   "nome": "Economia",
+   "tendencia": "estável",
+   "forca": 2,
+   "leitura": "5 stories today. Top one: Great Investing Expectations Are Boosting America&#x2019;s Economy (Wall Street Journal).",
+   "a_favor": [],
+   "riscos": [],
+   "perfil": "Background for saving and investing decisions."
+  },
+  {
+   "nome": "Matérias-primas",
+   "tendencia": "estável",
+   "forca": 2,
+   "leitura": "4 stories today. Top one: Latest Oil Market News and Analysis for Dec. 24 (Bloomberg).",
+   "a_favor": [],
+   "riscos": [],
+   "perfil": "A small slice of a portfolio, for diversification only."
+  },
+  {
+   "nome": "Obrigações",
+   "tendencia": "estável",
+   "forca": 1,
+   "leitura": "2 stories today. Top one: Deep-Junk Bond Spreads at Recession Levels Seen as a False Alarm (Bloomberg).",
+   "a_favor": [],
+   "riscos": [],
+   "perfil": "Medium horizon and tolerance for price swings."
+  }
+ ],
+ "temas": [
+  "Volatility is not the same as losing money",
+  "Concentration: the risk of betting on one sector",
+  "What the ECB does and why it touches your money"
+ ],
+ "brief": {
+  "one_liner": "Global stocks ride an extended trade truce while big tobacco considers a massive £30bn exit from the London market.",
+  "number": {
+   "value": "2.75%",
+   "caption": "ECB deposit rate holding steady as inflation cools."
+  },
+  "stories": [
+   {
+    "i": 6,
+    "title": "US and China extend trade truce to keep markets calm",
+    "whats_going_on": "The US and China have officially agreed to extend their trade truce by another six months. The move has helped lift US equity futures, putting the S&P 500 on track for its second consecutive weekly gain.",
+    "what_it_means": "Prolonging the tariff pause avoids fresh trade shocks that could disrupt global supply chains and push up consumer prices. Markets generally welcome trade stability, even if underlying technological tensions over microchips continue to simmer.",
+    "why_care": "Calmer international trade conditions help support broader stock market performance, which indirectly affects pension funds and long-term investments."
+   },
+   {
+    "i": 60,
+    "title": "Imperial Brands eyes massive £30bn exit from London",
+    "whats_going_on": "Tobacco giant Imperial Brands has indicated it is prepared to accept a takeover proposal from Altria and Japan Tobacco. The potential deal values the FTSE 100 firm at roughly £30 billion.",
+    "what_it_means": "This move highlights the ongoing trend of major household-name companies disappearing from the London stock exchange via foreign buyouts. It leaves UK public markets with fewer large, established dividend-paying heavyweights.",
+    "why_care": "If you hold British shares or index trackers through your savings, corporate takeovers can trigger sudden portfolio shifts and change your dividend income."
+   },
+   {
+    "i": 33,
+    "title": "The era of cheap gadgets is officially ending",
+    "whats_going_on": "Physical limits on silicon manufacturing and a growing reliance on specialised components are driving up the cost of laptops, phones, and consoles. Artificial intelligence infrastructure demands are also competing heavily for factory space.",
+    "what_it_means": "Tech hardware is becoming structurally more expensive as the electronics industry pivots away from standard, mass-produced parts. Consumers can no longer expect continuous price drops for everyday electronic gadgets.",
+    "why_care": "Upgrading your personal tech or household electronics will likely take a larger bite out of your savings budget going forward."
+   },
+   {
+    "i": 55,
+    "title": "Unused subscription perks are quietly draining household budgets",
+    "whats_going_on": "Financial analysts point out that everyday consumers leave hundreds of pounds worth of perks and unused features sitting idle in recurring digital subscriptions. Automated renewals continue to chip away at monthly accounts without people noticing.",
+    "what_it_means": "Companies rely heavily on 'set-and-forget' consumer habits to generate steady, passive revenue streams from forgotten memberships. Regular financial housekeeping can quickly reclaim stray cash.",
+    "why_care": "Auditing your regular outgoings is one of the quickest ways to free up extra money for your monthly savings or emergency fund."
+   }
+  ],
+  "basedOn": "2026-12-24T14:26:15.901Z",
+  "generatedAt": "2026-12-24T14:27:33.519Z"
+ },
+ "pack": {
+  "carousel": {
+   "title": "Stop letting silent fees drain your savings",
+   "slides": [
+    {
+     "kind": "hook",
+     "h": "Are you wasting **money** every month?",
+     "big": "",
+     "t": ""
+    },
+    {
+     "kind": "stat",
+     "h": "Unused perks cost you **pounds**",
+     "big": "£30bn",
+     "t": "Big corporate takeovers happen, but tiny subscription leaks hurt your personal budget daily."
+    },
+    {
+     "kind": "point",
+     "h": "Check your **bank** statements now",
+     "big": "",
+     "t": "Automated renewals quietly chip away at your hard earned cash without you noticing."
+    },
+    {
+     "kind": "myth",
+     "h": "\"Small monthly **fees** do not matter\"",
+     "big": "",
+     "t": "Idle digital subscriptions add up to hundreds of pounds missing from your annual savings."
+    },
+    {
+     "kind": "point",
+     "h": "Audit your regular **outgoings**",
+     "big": "",
+     "t": "Cancel what you do not use to free up extra money for your emergency fund."
+    },
+    {
+     "kind": "cta",
+     "h": "Save this **post** today",
+     "big": "",
+     "t": "Follow PaperMint for fresh financial news and clear everyday tips."
+    }
+   ]
+  },
+  "linkedin": "We have all been there. You sign up for a digital service, use it once, and forget it exists while the monthly payments roll on.\n\nFinancial analysts point out that everyday consumers leave hundreds of pounds worth of perks sitting idle in recurring subscriptions. These automated renewals quietly drain household budgets without people even noticing.\n\nAt the same time, major market moves are happening globally, from US and China trade truce extensions lifting equity futures, to corporate giants like Imperial Brands eyeing massive potential takeovers. While those macro stories shape pensions and index funds, your household cash flow is the one thing you can control right this minute.\n\nAuditing your regular outgoings is one of the quickest ways to free up extra money. Take ten minutes today to check your bank statements, cancel what you do not use, and redirect those pounds straight into your savings.\n\n#PersonalFinance #SavingsTips #FinancialLiteracy",
+  "reel": {
+   "hook": "Stop letting unused subscriptions quietly drain your bank account every month.",
+   "script": [
+    "We all have digital subscriptions we completely forget about.",
+    "Automated renewals keep chipping away at your hard earned cash.",
+    "Analyst reports show everyday consumers waste hundreds of pounds on idle perks.",
+    "Take ten minutes today to audit your regular outgoings.",
+    "Cancel the fluff and redirect that cash straight into your savings."
+   ],
+   "caption": "Unused subscriptions are draining your household budget. Here is how a quick ten minute audit can instantly free up extra cash."
+  },
+  "faq": [
+   {
+    "q": "Why do subscription perks drain household budgets?",
+    "a": "Automated renewals continue to take money each month for digital services and features that people no longer use or even remember signing up for."
+   },
+   {
+    "q": "How can I find unused subscriptions?",
+    "a": "Review your recent bank and credit card statements line by line to spot recurring payments that do not bring you active value."
+   },
+   {
+    "q": "What happens during a corporate takeover like the Imperial Brands news?",
+    "a": "A company is bought out or merges with another firm, which can trigger sudden portfolio shifts if you hold those specific British shares or index trackers."
+   },
+   {
+    "q": "Why are gadgets and electronics getting more expensive?",
+    "a": "Physical limits on manufacturing and high demand for artificial intelligence infrastructure are driving up production costs for phones and laptops."
+   },
+   {
+    "q": "How does the US and China trade truce affect me?",
+    "a": "Calmer international trade conditions help support broader stock market performance, which indirectly influences long-term investments and pension funds."
+   }
+  ],
+  "generatedAt": "2026-12-24T14:27:54.372Z"
+ }
+}

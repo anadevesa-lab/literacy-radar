@@ -1,62 +1,62 @@
 {
- "titulo": "Fed Hikes Rates as Tech Sector Reils From Scandals",
- "resumo": "December brought a turbulent end to 2026 as **the Federal Reserve hiked interest rates** and signalled further increases ahead, defying pressure from Washington. Equity markets suffered under a wave of tech sector anxiety, driven by corporate governance probes, delayed financial filings, and questions over AI infrastructure spending. Meanwhile, energy markets experienced a sharp downturn with **Brent crude plunging 15.9%** this month. Amid the volatility, investors mourned the passing of investing legend Warren Buffett at age 96.",
+ "titulo": "Rate Hikes And AI Jitters Test Markets",
+ "resumo": "December brought a tense environment for investors as central banks and tech headwinds dominated headlines. **Markets digested tighter monetary policy** alongside mounting scrutiny of the artificial intelligence sector. Meanwhile, energy prices softened significantly while equity indices showed resilience despite heightened volatility. **Informed savers navigated shifting yields** across fixed income and deposit products.",
  "sumup": {
-  "frase": "Central banks raise borrowing costs as **markets grapple** with tech sector turmoil and economic pressures.",
-  "palavra": "Cautious",
-  "porque": "Central bank tightening combined with tech sector governance scandals has left investors wary of further downside risks."
+  "frase": "Persistent inflation fears and regulatory scrutiny created a **nervous** atmosphere across global financial markets.",
+  "palavra": "Nervous",
+  "porque": "Central bank rate hikes combined with technology sector governance scandals drove market volatility."
  },
  "drivers": [
   {
-   "factor": "Federal Reserve raises rates",
+   "factor": "Federal Reserve raises interest rates",
    "efeito": "negative",
-   "texto": "The Federal Reserve hiked interest rates and indicated additional increases could follow in 2027. The move sparked choppiness across fixed income markets and added downward pressure to equities."
+   "texto": "The central bank increased rates and signalled further tightening into 2027. Treasury yields climbed higher as a result, with the 10-year yield reaching 5.02."
   },
   {
-   "factor": "Tech sector and Nvidia scrutiny",
-   "efeito": "negative",
-   "texto": "Jensen Huang faced intense congressional hearings and revelations regarding export controls and internal controls. The S&P 500 fell 5% this month, while the Nasdaq Composite dropped 4.2%."
-  },
-  {
-   "factor": "Brent crude drops sharply",
-   "efeito": "mixed",
-   "texto": "Oil prices slumped as peace hopes and oversupply concerns weighed on energy markets. Brent crude fell by 15.9% over the course of the month to 83.33 USD a barrel."
-  },
-  {
-   "factor": "US Treasury yields fall",
+   "factor": "Brent crude falls sharply",
    "efeito": "positive",
-   "texto": "Despite central bank tightening, US yields drifted lower over the month. The 2-year yield fell 7bp to 4.67 and the 10-year yield declined 9bp to 4.84."
+   "texto": "Oil prices dropped 6.1% this month to 93.05 dollars a barrel. This decline offered some relief to broader inflation pressures."
+  },
+  {
+   "factor": "Nvidia governance and tech sell-off",
+   "efeito": "negative",
+   "texto": "Congressional testimony and delayed financial filings from major tech players rattled investor confidence. The VIX volatility index dropped 20.6% over the month but stayed at 17.35 amid ongoing sector jitters."
+  },
+  {
+   "factor": "S&P 500 and Nasdaq gains",
+   "efeito": "positive",
+   "texto": "Despite late-month turbulence, the S&P 500 managed a 0.5% monthly gain to 7378.44. The Nasdaq Composite rose 2.2% to 25028.96."
   }
  ],
  "themes": [
   {
-   "titulo": "AI Infrastructure and Financing Pressures",
-   "texto": "The high-flying artificial intelligence trade encountered headwinds as data center projects faced financing holdups and delays. Neocloud companies and tech suppliers saw valuations questioned as investors scrutinized returns on massive capital expenditures. Despite strong earnings from select enterprise software firms, broader market sentiment turned defensive."
+   "titulo": "AI Sector Facing Regulatory Reckoning",
+   "texto": "Artificial intelligence leaders faced intense scrutiny over export controls, corporate governance, and data center financing bottlenecks. Major cloud providers and semiconductor firms saw valuations fluctuate as lawmakers investigated compliance failures. This friction introduced new valuation risks for technology-heavy equity portfolios."
   },
   {
-   "titulo": "Central Banks Diverge From Political Pressure",
-   "texto": "Despite explicit calls from political figures for easier monetary policy, the Federal Reserve pushed forward with tightening to combat persistent price pressures. Euro area yields remained relatively contained, with the ECB deposit rate held at 2.5%, even as inflation figures across the currency bloc printed at 3.7% in November."
+   "titulo": "Central Banks Stand Firm Against Inflation",
+   "texto": "Global policymakers maintained a hawkish stance as consumer price inflation remained elevated at 3.7% in the euro area and Portugal recorded 3.4%. Bond markets adjusted to the reality of higher-for-longer borrowing costs, with the ECB deposit rate held at 2.75%."
   },
   {
-   "titulo": "Corporate Governance Under the Microscope",
-   "texto": "High-profile executive scandals and delayed filings tested investor faith in corporate oversight. Governance failures at major technology bellwethers triggered massive market capitalization losses and forced sweeping operational overhauls. Auditors and regulators seized tighter control over reporting standards."
+   "titulo": "Energy Markets Diverge From Geopolitics",
+   "Texto": "Despite ongoing Middle East supply concerns, Brent crude retreated to 93.05 dollars a barrel due to shifting demand expectations. Energy companies pulled back on capital spending, while alternative energy legislation gained momentum in Washington."
   }
  ],
  "questoes": [
   {
-   "q": "Will the Federal Reserve continue hiking rates aggressively through 2027?",
-   "porque": "Persistent inflation and resilient growth indicators are forcing central bankers to maintain a tight stance despite market pushback.",
-   "sinais": "Upcoming consumer price index reports and Federal Open Market Committee commentary."
+   "q": "Will higher interest rates push the US economy into a slowdown in 2027?",
+   "porque": "The Federal Reserve's aggressive stance contrasts with rising borrowing costs across corporate debt.",
+   "sinais": "Upcoming employment data and quarterly corporate earnings reports will clarify economic momentum."
   },
   {
-   "q": "Can the artificial intelligence sector justify its massive infrastructure spending?",
-   "porque": "Delayed data center projects and rising debt costs highlight growing disconnects between capital outlays and immediate commercial returns.",
-   "sinais": "Upcoming quarterly earnings reports and cloud revenue metrics from major enterprise providers."
+   "q": "Can artificial intelligence infrastructure spending sustain its rapid pace?",
+   "porque": "Recent funding delays and data center pauses highlight potential bottlenecks in the AI boom.",
+   "sinais": "Watch for capital expenditure updates from major cloud providers and semiconductor manufacturers."
   },
   {
-   "q": "How will regulatory crackdowns alter global technology supply chains?",
-   "porque": "Stricter export controls and investigations into chip smuggling are forcing companies to completely overhaul overseas sales models.",
-   "sinais": "Legislative updates from Capitol Hill and changes in corporate compliance disclosures."
+   "q": "How will European central bankers manage divergent inflation figures across member states?",
+   "porque": "Euro area inflation sits at 3.7% while Portugal registers 3.4%, complicating unified monetary policy.",
+   "sinais": "Future ECB rate decisions and updated Harmonised Index of Consumer Prices readings will provide direction."
   }
  ],
  "mercados": [
@@ -65,10 +65,10 @@
    "name": "S&P 500",
    "source": "S&P Dow Jones Indices",
    "kind": "price",
-   "value": 6974.08,
-   "asOf": "2026-12-16",
-   "chg": -5,
-   "ytd": 1.9,
+   "value": 7378.44,
+   "asOf": "2026-12-23",
+   "chg": 0.5,
+   "ytd": 7.8,
    "unit": "%"
   },
   {
@@ -76,10 +76,10 @@
    "name": "Nasdaq Composite",
    "source": "Nasdaq",
    "kind": "price",
-   "value": 23448.5,
-   "asOf": "2026-12-16",
-   "chg": -4.2,
-   "ytd": 0.9,
+   "value": 25028.96,
+   "asOf": "2026-12-23",
+   "chg": 2.2,
+   "ytd": 7.7,
    "unit": "%"
   },
   {
@@ -87,10 +87,10 @@
    "name": "VIX (US equity volatility)",
    "source": "Cboe",
    "kind": "level",
-   "value": 23.77,
-   "asOf": "2026-12-16",
-   "chg": 8.8,
-   "ytd": 59,
+   "value": 17.35,
+   "asOf": "2026-12-22",
+   "chg": -20.6,
+   "ytd": 16.1,
    "unit": "%"
   },
   {
@@ -98,10 +98,10 @@
    "name": "US Treasury 2-year yield",
    "source": "US Treasury / Federal Reserve",
    "kind": "yield",
-   "value": 4.67,
-   "asOf": "2026-12-15",
-   "chg": -7,
-   "ytd": 120,
+   "value": 4.85,
+   "asOf": "2026-12-22",
+   "chg": 11,
+   "ytd": 138,
    "unit": "bp"
   },
   {
@@ -109,10 +109,10 @@
    "name": "US Treasury 10-year yield",
    "source": "US Treasury / Federal Reserve",
    "kind": "yield",
-   "value": 4.84,
-   "asOf": "2026-12-15",
-   "chg": -9,
-   "ytd": 66,
+   "value": 5.02,
+   "asOf": "2026-12-22",
+   "chg": 9,
+   "ytd": 84,
    "unit": "bp"
   },
   {
@@ -120,10 +120,10 @@
    "name": "Euro area 2-year yield (AAA)",
    "source": "European Central Bank",
    "kind": "yield",
-   "value": 2.8671,
-   "asOf": "2026-12-16",
-   "chg": -16,
-   "ytd": 76,
+   "value": 3.0267,
+   "asOf": "2026-12-23",
+   "chg": 0,
+   "ytd": 92,
    "unit": "bp"
   },
   {
@@ -131,10 +131,10 @@
    "name": "Euro area 10-year yield (AAA)",
    "source": "European Central Bank",
    "kind": "yield",
-   "value": 3.1524,
-   "asOf": "2026-12-16",
-   "chg": -16,
-   "ytd": 20,
+   "value": 3.2953,
+   "asOf": "2026-12-23",
+   "chg": -1,
+   "ytd": 35,
    "unit": "bp"
   },
   {
@@ -142,10 +142,10 @@
    "name": "EUR/USD",
    "source": "European Central Bank",
    "kind": "fx",
-   "value": 1.0711,
-   "asOf": "2026-12-17",
-   "chg": -1.7,
-   "ytd": -8.8,
+   "value": 1.0678,
+   "asOf": "2026-12-23",
+   "chg": -2,
+   "ytd": -9.1,
    "unit": "%"
   },
   {
@@ -153,10 +153,10 @@
    "name": "Brent crude (USD a barrel)",
    "source": "US Energy Information Administration",
    "kind": "price",
-   "value": 83.33,
-   "asOf": "2026-12-15",
-   "chg": -15.9,
-   "ytd": 35.8,
+   "value": 93.05,
+   "asOf": "2026-12-22",
+   "chg": -6.1,
+   "ytd": 51.7,
    "unit": "%"
   },
   {
@@ -164,90 +164,90 @@
    "name": "US high-yield credit spread",
    "source": "ICE BofA",
    "kind": "yield",
-   "value": 3.89,
-   "asOf": "2026-12-16",
-   "chg": 29,
-   "ytd": 108,
+   "value": 3.58,
+   "asOf": "2026-12-22",
+   "chg": -2,
+   "ytd": 77,
    "unit": "bp"
   }
  ],
  "momentos": [
   {
    "data": "2 Dec",
-   "facto": "Markets and the global investment community mourned the death of legendary investor Warren Buffett at age 96."
+   "facto": "Markets mourned the passing of legendary investor Warren Buffett at age 96."
   },
   {
    "data": "3 Dec",
-   "facto": "Nvidia CEO Jensen Huang faced intense questioning during high-profile congressional hearings in Washington regarding export controls and chip smuggling."
+   "facto": "Nvidia CEO Jensen Huang faced intense questioning during congressional hearings in Washington."
   },
   {
    "data": "4 Dec",
-   "facto": "Nvidia delayed its quarterly 10-Q report, citing material weaknesses in internal controls following executive controversy."
+   "facto": "Bitcoin plunged below 50,000 dollars amid growing security concerns surrounding cryptography."
   },
   {
    "data": "9 Dec",
-   "facto": "The Federal Reserve raised interest rates and signaled further increases for 2027, sending shockwaves through fixed income and equity markets."
+   "facto": "The Federal Reserve announced an interest rate hike and signalled further increases ahead."
   },
   {
    "data": "10 Dec",
-   "facto": "US consumer price inflation data showed price increases remaining widespread at 3.7% for November, cementing rate-hike expectations."
+   "facto": "US inflation figures held steady at 3.7% for November, keeping pricing pressure in focus."
   },
   {
    "data": "15 Dec",
-   "facto": "Oracle reported strong cloud revenue gains that temporarily lifted spirits before broader energy and tech shares weighed down indexes."
+   "facto": "Oracle reported strong cloud revenue growth while broader tech shares experienced ongoing pressure."
   }
  ],
  "numeros": [
   {
-   "valor": "6974.08",
-   "contexto": "The S&P 500 index level on December 16, capping a 5% monthly decline."
-  },
-  {
-   "valor": "23.77",
-   "contexto": "The Cboe Volatility Index (VIX) level on December 16, reflecting an 8.8% increase over the month."
-  },
-  {
-   "valor": "83.33 USD",
-   "contexto": "The price per barrel of Brent crude on December 15, down 15.9% for the month."
-  },
-  {
    "valor": "3.7%",
-   "contexto": "The official euro area inflation rate for November 2026."
+   "contexto": "Euro area inflation rate for November 2026, maintaining pressure on the European Central Bank."
   },
   {
-   "valor": "2.5%",
-   "contexto": "The ECB deposit interest rate maintained since September 2026."
+   "valor": "5.02",
+   "contexto": "US Treasury 10-year yield on December 22, reflecting rising long-term borrowing costs."
+  },
+  {
+   "valor": "93.05",
+   "contexto": "Brent crude price per barrel on December 22, down 6.1% over the course of the month."
+  },
+  {
+   "valor": "2.75%",
+   "contexto": "ECB deposit rate effective since December 23, anchoring European monetary policy."
+  },
+  {
+   "valor": "3.4%",
+   "contexto": "Inflation rate in Portugal for November 2026 according to Eurostat HICP data."
   }
  ],
  "classes": [
   {
    "nome": "US Equities",
-   "balanco": "falling",
-   "leitura": "Both the S&P 500 and Nasdaq Composite pulled back sharply this month as tech sector pressures and interest rate hikes weighed on valuations."
+   "balanco": "mixed",
+   "leitura": "The S&P 500 finished up 0.5% at 7378.44 and Nasdaq gained 2.2% to 25028.96, though tech volatility weighed heavily mid-month."
   },
   {
-   "nome": "US Treasuries",
-   "balanco": "steady",
-   "leitura": "Government bond yields drifted modestly lower over the month despite the Federal Reserve's surprise rate hike."
+   "nome": "Government Bonds",
+   "balanco": "falling",
+   "leitura": "US Treasury yields rose, with the 2-year yield up 11bp to 4.85 and the 10-year yield up 9bp to 5.02 following Fed rate hikes."
   },
   {
    "nome": "Commodities",
    "balanco": "falling",
-   "leitura": "Energy markets suffered significant losses, led by a sharp drop in Brent crude oil prices amid easing geopolitical supply premiums."
+   "leitura": "Brent crude dropped 6.1% over the month to 93.05 dollars a barrel on easing supply fears and shifting demand."
   },
   {
    "nome": "Foreign Exchange",
    "balanco": "falling",
-   "leitura": "The EUR/USD exchange rate weakened by 1.7% over the course of the month to settle at 1.0711."
+   "leitura": "The EUR/USD exchange rate fell 2% on the month to 1.0678 as the US dollar strengthened following rate decisions."
   }
  ],
  "vigiar": [
-  "Further commentary from Federal Reserve officials regarding the path of interest rate hikes in 2027.",
-  "Corporate earnings reports and capital expenditure updates from major artificial intelligence and cloud infrastructure providers.",
-  "Developments surrounding regulatory investigations and compliance overhauls in the technology sector.",
-  "Global energy supply trends and inventory data impacting crude oil price stability."
+  "Monitor upcoming US consumer price index releases for signs of stubborn inflation persistence.",
+  "Watch for further regulatory developments regarding artificial intelligence export controls and data center financing.",
+  "Observe central bank commentary from both the Federal Reserve and the ECB regarding the pace of rate adjustments in 2027.",
+  "Track energy market dynamics and Brent crude price movements for impacts on broader commodity indices."
  ],
- "days": 11,
+ "days": 16,
  "final": false,
- "generatedAt": "2026-12-17T20:03:16.658Z"
+ "generatedAt": "2026-12-24T14:28:54.901Z"
 }
