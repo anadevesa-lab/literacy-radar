@@ -1,91 +1,91 @@
 {
  "auto": true,
  "date": "2026-12-25",
- "basedOn": "2026-12-25T14:20:23.896Z",
- "generatedAt": "2026-12-25T14:20:44.717Z",
- "resumo": "Today's talk is mostly about **stocks and tech**. Rising: stocks, commodities, inflation, bonds, the economy. Falling: tech.",
+ "basedOn": "2026-12-25T20:54:56.165Z",
+ "generatedAt": "2026-12-25T20:55:18.166Z",
+ "resumo": "Holiday trading saw a **six-month US-China trade truce** lift major equity indices and precious metals, whilst digital tokens slumped and industrial copper struck one-year lows.",
  "classes": [
   {
-   "nome": "Ações",
-   "tendencia": "a subir",
-   "forca": 3,
-   "leitura": "20 stories today. Top one: China Stocks Erase Rally Sparked by Authorities’ Rare Midday Vow (Bloomberg).",
-   "a_favor": [
-    "China Stocks Erase Rally Sparked by Authorities’ Rare Midda…"
-   ],
-   "riscos": [
-    "Japan stocks lower at close of trade; Nikkei 225 down 0.59%"
-   ],
-   "perfil": "Long horizon and tolerance for temporary losses."
-  },
-  {
-   "nome": "Tecnologia",
-   "tendencia": "a descer",
-   "forca": 3,
-   "leitura": "16 stories today. Top one: If an AI-built portfolio falls 40%, who is responsible? Coinbase, Robinhood, and Ulys differ (Fortune).",
-   "a_favor": [],
-   "riscos": [
-    "If an AI-built portfolio falls 40%, who is responsible? Coi…"
-   ],
-   "perfil": "Long horizon and tolerance for high volatility."
-  },
-  {
-   "nome": "Juros (bancos centrais)",
-   "tendencia": "estável",
-   "forca": 3,
-   "leitura": "6 stories today. Top one: Price Increases Kept Pressure on U.S. Consumers in November (New York Times).",
-   "a_favor": [],
-   "riscos": [],
-   "perfil": "Affects everyone's deposits, loans and bonds."
-  },
-  {
-   "nome": "Matérias-primas",
-   "tendencia": "a subir",
-   "forca": 2,
-   "leitura": "4 stories today. Top one: Gold Settles Higher as Oil Prices, Dollar Slip (Wall Street Journal).",
-   "a_favor": [
-    "Gold Settles Higher as Oil Prices, Dollar Slip"
-   ],
-   "riscos": [],
-   "perfil": "A small slice of a portfolio, for diversification only."
-  },
-  {
-   "nome": "Inflação",
-   "tendencia": "a subir",
-   "forca": 2,
-   "leitura": "3 stories today. Top one: ‘Thriftmas’ is making used gifts cool as prices climb — 62% of U.S. adults planned to buy secondhand this hol… (Fortune).",
-   "a_favor": [
-    "‘Thriftmas’ is making used gifts cool as prices climb — 62%…"
-   ],
-   "riscos": [],
-   "perfil": "Affects everyone's purchasing power."
-  },
-  {
-   "nome": "Obrigações",
-   "tendencia": "a subir",
-   "forca": 2,
-   "leitura": "3 stories today. Top one: China’s Central Bank Flags Bond-Market Risks After Yields Slide (Bloomberg).",
-   "a_favor": [
-    "China’s Central Bank Flags Bond-Market Risks After Yields S…"
-   ],
-   "riscos": [],
-   "perfil": "Medium horizon and tolerance for price swings."
-  },
-  {
-   "nome": "Economia",
-   "tendencia": "a subir",
+   "nome": "Global Equities",
+   "tendencia": "mixed",
    "forca": 1,
-   "leitura": "2 stories today. Top one: Japan's unemployment rate rises to 2.5% in November (Seeking Alpha).",
+   "leitura": "Western shares advanced on trade agreements and buybacks, whereas Chinese equities surrendered recent policy-induced gains.",
    "a_favor": [
-    "Japan's unemployment rate rises to 2.5% in November"
+    "Six-month US-China trade truce extension",
+    "Record $1.2tn Wall Street share buybacks"
    ],
-   "riscos": [],
-   "perfil": "Background for saving and investing decisions."
+   "riscos": [
+    "China policy execution investor disappointment",
+    "Upcoming US chip trade restrictions"
+   ],
+   "perfil": "Suits capital-growth investors who can tolerate periodic equity volatility."
+  },
+  {
+   "nome": "Precious Metals",
+   "tendencia": "rising",
+   "forca": 1,
+   "leitura": "Gold advanced 0.8% and silver climbed 2.3% as the US dollar softened over consecutive sessions.",
+   "a_favor": [
+    "Gold up 0.8% and silver 2.3%",
+    "Weaker US dollar lifting dollar-denominated bullion"
+   ],
+   "riscos": [
+    "High global bond yields dampening non-yielding assets",
+    "Sudden shifts in macroeconomic risk appetite"
+   ],
+   "perfil": "Suits conservative investors seeking portfolio diversification against market uncertainty."
+  },
+  {
+   "nome": "Industrial Metals",
+   "tendencia": "falling",
+   "forca": 1,
+   "leitura": "Copper prices slumped to one-year lows in mid-December despite long-term supply deficit projections.",
+   "a_favor": [
+    "Projected $332bn mine supply deficit by 2050",
+    "Structural demand from energy transition infrastructure"
+   ],
+   "riscos": [
+    "Copper hit one-year price low",
+    "Near-term industrial demand softness"
+   ],
+   "perfil": "Suits growth-oriented investors with tolerance for cyclical commodity downturns."
+  },
+  {
+   "nome": "Cryptocurrencies",
+   "tendencia": "falling",
+   "forca": 1,
+   "leitura": "Digital assets experienced sharp sell-offs, with major tokens dropping roughly 48% this year.",
+   "a_favor": [
+    "Growing institutional and regulatory dialogue",
+    "High upside during market liquidity expansions"
+   ],
+   "riscos": [
+    "Ether fallen 48% this year",
+    "Prominent projects wiped out $8.5bn value"
+   ],
+   "perfil": "Suits speculative investors willing to accept severe capital depreciation."
+  },
+  {
+   "nome": "Fine Wine",
+   "tendencia": "rising",
+   "forca": 1,
+   "leitura": "Vintage champagne and burgundy prices rebounded into positive territory after three consecutive years of declines.",
+   "a_favor": [
+    "Renewed confidence restoring price gains",
+    "Independent alternative asset diversification"
+   ],
+   "riscos": [
+    "Significant illiquidity during exit transactions",
+    "Storage and ongoing specialist maintenance costs"
+   ],
+   "perfil": "Suits patient, high-net-worth investors pursuing uncorrelated physical assets."
   }
  ],
  "temas": [
-  "Volatility is not the same as losing money",
-  "Concentration: the risk of betting on one sector",
-  "What the ECB does and why it touches your money"
- ]
+  "How trade agreements impact multi-asset volatility",
+  "Understanding corporate share buybacks versus capital expenditure",
+  "Managing downside risk across speculative digital assets",
+  "Physical collectibles as alternative portfolio hedges"
+ ],
+ "ai": true
 }
