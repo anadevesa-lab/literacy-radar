@@ -1,0 +1,76 @@
+{
+ "auto": true,
+ "date": "2026-12-28",
+ "basedOn": "2026-12-28T17:17:38.499Z",
+ "generatedAt": "2026-12-28T17:17:59.929Z",
+ "resumo": "Geopolitical tensions and chip export controls caused global markets to shift, **boosting the dollar** while pressuring stocks and commodities.",
+ "classes": [
+  {
+   "nome": "Equities",
+   "tendencia": "falling",
+   "forca": 2,
+   "leitura": "Stocks slipped due to US military strikes on Cuba and new chip export restrictions.",
+   "a_favor": [
+    "Megacap tech interest remains",
+    "Resilient sectors like hotels"
+   ],
+   "riscos": [
+    "Escalating geopolitical hostility",
+    "Chip trade restrictions and retaliation"
+   ],
+   "perfil": "Suits investors seeking long-term growth who can tolerate high volatility."
+  },
+  {
+   "nome": "Currencies",
+   "tendencia": "rising",
+   "forca": 2,
+   "leitura": "The US dollar rallied sharply following geopolitical events and military strikes.",
+   "a_favor": [
+    "Safe-haven rush into the dollar",
+    "Strong demand during global uncertainty"
+   ],
+   "riscos": [
+    "Weakens foreign currencies like the yen",
+    "Volatile reaction to sudden political news"
+   ],
+   "perfil": "Suits traders managing short-term FX exposure or seeking liquid safe havens."
+  },
+  {
+   "nome": "Commodities",
+   "tendencia": "falling",
+   "forca": 1,
+   "leitura": "Gold, oil, and crop futures tumbled as a stronger dollar tempered geopolitical risks.",
+   "a_favor": [
+    "Ongoing supply disruptions",
+    "Geopolitical flashpoints"
+   ],
+   "riscos": [
+    "Stronger dollar pressures prices",
+    "Trade retaliations risk demand"
+   ],
+   "perfil": "Suits tactical investors looking for inflation hedges or commodity exposure."
+  },
+  {
+   "nome": "Government Bonds",
+   "tendencia": "rising",
+   "forca": 1,
+   "leitura": "US Treasury yields moved higher as investors sought safer assets amid shortened holiday trading.",
+   "a_favor": [
+    "Safe-haven demand",
+    "Attractive municipal and government yields"
+   ],
+   "riscos": [
+    "Interest rate policy uncertainties",
+    "Shorter trading weeks impact liquidity"
+   ],
+   "perfil": "Suits conservative investors prioritizing steady income and capital preservation."
+  }
+ ],
+ "temas": [
+  "Geopolitical risk impact on markets",
+  "Semiconductor trade controls and supply chains",
+  "Safe-haven currency dynamics",
+  "Retirement planning and long-term costs"
+ ],
+ "ai": true
+}
