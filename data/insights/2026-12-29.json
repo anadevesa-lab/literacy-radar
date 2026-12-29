@@ -1,0 +1,128 @@
+{
+ "auto": true,
+ "date": "2026-12-29",
+ "basedOn": "2026-12-29T15:28:29.528Z",
+ "generatedAt": "2026-12-29T15:28:35.286Z",
+ "resumo": "Today's talk is mostly about **stocks and tech**. Rising: tech, funds. Falling: stocks, central-bank rates, bonds.",
+ "classes": [
+  {
+   "nome": "Ações",
+   "tendencia": "a descer",
+   "forca": 3,
+   "leitura": "21 stories today. Top one: US Stocks Open Lower Amid AI Chip Tension, US Strikes on Cuba (Bloomberg).",
+   "a_favor": [
+    "Rally or Roller Coaster? What Could Make or Break Markets i…"
+   ],
+   "riscos": [
+    "US Stocks Open Lower Amid AI Chip Tension, US Strikes on Cu…"
+   ],
+   "perfil": "Long horizon and tolerance for temporary losses."
+  },
+  {
+   "nome": "Tecnologia",
+   "tendencia": "a subir",
+   "forca": 3,
+   "leitura": "14 stories today. Top one: Record TSMC spending estimate signals the $1.4 trillion AI capex bonanza will continue in 2027 (Fortune).",
+   "a_favor": [
+    "Record TSMC spending estimate signals the $1.4 trillion AI…"
+   ],
+   "riscos": [],
+   "perfil": "Long horizon and tolerance for high volatility."
+  },
+  {
+   "nome": "Fundos",
+   "tendencia": "a subir",
+   "forca": 3,
+   "leitura": "10 stories today. Top one: US takes record share of private capital fundraising despite Trump turbulence (Financial Times).",
+   "a_favor": [
+    "US takes record share of private capital fundraising despit…"
+   ],
+   "riscos": [],
+   "perfil": "People who want to diversify with professional management."
+  },
+  {
+   "nome": "Juros (bancos centrais)",
+   "tendencia": "a descer",
+   "forca": 2,
+   "leitura": "5 stories today. Top one: Stocks Churn, Bonds Fall in Run-Up to Fed Minutes: Markets Wrap (Bloomberg).",
+   "a_favor": [],
+   "riscos": [
+    "Stocks Churn, Bonds Fall in Run-Up to Fed Minutes: Markets…"
+   ],
+   "perfil": "Affects everyone's deposits, loans and bonds."
+  },
+  {
+   "nome": "Depósitos e poupança",
+   "tendencia": "estável",
+   "forca": 2,
+   "leitura": "4 stories today. Top one: Private equity is coming for your pension pot (Financial Times).",
+   "a_favor": [],
+   "riscos": [],
+   "perfil": "Emergency fund and short-term goals."
+  },
+  {
+   "nome": "Matérias-primas",
+   "tendencia": "estável",
+   "forca": 2,
+   "leitura": "3 stories today. Top one: Iraq Tests Hormuz Bypass With Second Oil Cargo Through Syria (Bloomberg).",
+   "a_favor": [],
+   "riscos": [],
+   "perfil": "A small slice of a portfolio, for diversification only."
+  },
+  {
+   "nome": "Obrigações",
+   "tendencia": "a descer",
+   "forca": 2,
+   "leitura": "3 stories today. Top one: Stock Market Today: Treasury Yields Rise, Stocks Slip (Wall Street Journal).",
+   "a_favor": [],
+   "riscos": [
+    "Stock Market Today: Treasury Yields Rise, Stocks Slip"
+   ],
+   "perfil": "Medium horizon and tolerance for price swings."
+  }
+ ],
+ "temas": [
+  "Volatility is not the same as losing money",
+  "Concentration: the risk of betting on one sector",
+  "What an investment fund is"
+ ],
+ "brief": {
+  "one_liner": "Global bonds slip and oil shipping costs soar as geopolitical tensions flare up, reminding everyday savers to keep a steady, well-diversified course.",
+  "number": {
+   "value": "2.75%",
+   "caption": "Current ECB deposit rate influencing broader European borrowing costs."
+  },
+  "stories": [
+   {
+    "i": 5,
+    "title": "Bonds take a hit as geopolitical sparks fly",
+    "whats_going_on": "US Treasuries dropped, leading a broader decline in global bonds as investors grew anxious over the risk that military strikes on Cuba could lead to a protracted conflict. Markets fear fresh friction could fan inflation and keep government borrowing costs elevated.",
+    "what_it_means": "When geopolitical tensions flare, bond prices often fall as investors demand higher yields to compensate for rising uncertainty. This dynamic influences global debt markets, pushing up the cost of borrowing for governments and corporations alike.",
+    "why_care": "For everyday investors holding bond funds or looking at fixed-income products, rising yields mean lower near-term bond prices, though new fixed-income issues may eventually offer better payout rates."
+   },
+   {
+    "i": 15,
+    "title": "Tanker profits soar as shipping routes face stormy weather",
+    "whats_going_on": "Freight rates hit record levels as attacks on vessels and regional conflicts disrupt key maritime trade corridors. Energy and shipping operators are seeing historic levels of wealth generation as supply chains adapt to these ongoing bottlenecks.",
+    "what_it_means": "Logistical friction in critical trade arteries forces cargo ships and oil tankers to take longer, more expensive detours. These added transport costs ripple through global trade, keeping upward pressure on imported goods.",
+    "why_care": "Persistent shipping bottlenecks can sneak into everyday shopping baskets by keeping the cost of imported goods higher, acting as an invisible tax on household budgets."
+   },
+   {
+    "i": 47,
+    "title": "Housing market stays stubborn as prices defy gravity",
+    "whats_going_on": "Home sales are dropping and mortgage demand is weakening, yet property prices keep climbing despite higher borrowing costs. Observers note that supply shortages continue to prop up valuations even as affordability stretches thin.",
+    "what_it_means": "Usually, rising interest rates and sluggish demand would pull property prices down, but a persistent lack of homes for sale is keeping values sticky. Buyers are caught between expensive loans and stubborn sellers who refuse to drop their asking prices.",
+    "why_care": "If you are trying to step onto the property ladder, it means saving for a larger deposit is more crucial than ever to offset stiff purchase prices and ongoing mortgage rates."
+   },
+   {
+    "i": 50,
+    "title": "Looking back at a wild year of financial whiplash",
+    "whats_going_on": "A retrospective look at the markets shows that 2026 was defined by record-breaking stock rallies, a tumultuous artificial intelligence trade, oil shocks, and shifting monetary policy. These competing forces thoroughly tested investor risk appetite throughout the year.",
+    "what_it_means": "Financial markets rarely move in a straight line, and the past year served up a masterclass in how quickly sentiment can shift between euphoria and anxiety. Navigating these swings required patience and a clear focus on long-term goals rather than daily headlines.",
+    "why_care": "For regular savers, market turbulence is a reminder that keeping an emergency cash buffer and a diversified portfolio helps cushion against sudden economic weather changes."
+   }
+  ],
+  "basedOn": "2026-12-29T15:28:29.528Z",
+  "generatedAt": "2026-12-29T15:28:44.324Z"
+ }
+}
