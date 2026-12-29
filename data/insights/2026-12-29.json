@@ -1,128 +1,118 @@
 {
  "auto": true,
  "date": "2026-12-29",
- "basedOn": "2026-12-29T15:28:29.528Z",
- "generatedAt": "2026-12-29T15:28:35.286Z",
- "resumo": "Today's talk is mostly about **stocks and tech**. Rising: tech, funds. Falling: stocks, central-bank rates, bonds.",
+ "basedOn": "2026-12-29T21:55:59.565Z",
+ "generatedAt": "2026-12-29T21:56:02.572Z",
+ "resumo": "Markets navigated a volatile year marked by a **record stock rally**, artificial intelligence trade shifts, and geopolitical tensions.",
  "classes": [
   {
-   "nome": "Ações",
-   "tendencia": "a descer",
+   "nome": "Equities",
+   "tendencia": "mixed",
    "forca": 3,
-   "leitura": "21 stories today. Top one: US Stocks Open Lower Amid AI Chip Tension, US Strikes on Cuba (Bloomberg).",
+   "leitura": "A record-breaking stock rally and tech gains contrasted with airline share dips following geopolitical conflict.",
    "a_favor": [
-    "Rally or Roller Coaster? What Could Make or Break Markets i…"
+    "Artificial intelligence capital expenditure bonanza",
+    "Record-breaking stock market rally in 2026"
    ],
    "riscos": [
-    "US Stocks Open Lower Amid AI Chip Tension, US Strikes on Cu…"
+    "Geopolitical shocks and military strikes",
+    "Export controls and supply chain disruptions"
    ],
-   "perfil": "Long horizon and tolerance for temporary losses."
+   "perfil": "Growth-oriented investors with higher risk tolerance"
   },
   {
-   "nome": "Tecnologia",
-   "tendencia": "a subir",
+   "nome": "Commodities",
+   "tendencia": "mixed",
    "forca": 3,
-   "leitura": "14 stories today. Top one: Record TSMC spending estimate signals the $1.4 trillion AI capex bonanza will continue in 2027 (Fortune).",
+   "leitura": "Oil dipped below $90 a barrel amid Strait of Hormuz attacks, while gold declined as Treasury yields rose.",
    "a_favor": [
-    "Record TSMC spending estimate signals the $1.4 trillion AI…"
+    "Ongoing shipping and energy disruptions",
+    "Robust energy flows through key straits"
    ],
-   "riscos": [],
-   "perfil": "Long horizon and tolerance for high volatility."
+   "riscos": [
+    "Uncertain geopolitical talks and oil shocks",
+    "Rising Treasury yields pressuring precious metals"
+   ],
+   "perfil": "Tactical investors watching inflation and geopolitics"
   },
   {
-   "nome": "Fundos",
-   "tendencia": "a subir",
-   "forca": 3,
-   "leitura": "10 stories today. Top one: US takes record share of private capital fundraising despite Trump turbulence (Financial Times).",
+   "nome": "Real Estate",
+   "tendencia": "steady",
+   "forca": 2,
+   "leitura": "Data centers and entertainment assets remain active areas of focus while broader housing markets struggle.",
    "a_favor": [
-    "US takes record share of private capital fundraising despit…"
+    "Demand for specialized data center investments",
+    "Strong long-term appeal in targeted sectors"
    ],
-   "riscos": [],
-   "perfil": "People who want to diversify with professional management."
-  },
-  {
-   "nome": "Juros (bancos centrais)",
-   "tendencia": "a descer",
-   "forca": 2,
-   "leitura": "5 stories today. Top one: Stocks Churn, Bonds Fall in Run-Up to Fed Minutes: Markets Wrap (Bloomberg).",
-   "a_favor": [],
    "riscos": [
-    "Stocks Churn, Bonds Fall in Run-Up to Fed Minutes: Markets…"
+    "Slowing home sales and rising mortgage demand",
+    "Higher borrowing costs impacting the market"
    ],
-   "perfil": "Affects everyone's deposits, loans and bonds."
+   "perfil": "Long-term investors seeking tangible asset exposure"
   },
   {
-   "nome": "Depósitos e poupança",
-   "tendencia": "estável",
+   "nome": "Crypto and Alternatives",
+   "tendencia": "mixed",
    "forca": 2,
-   "leitura": "4 stories today. Top one: Private equity is coming for your pension pot (Financial Times).",
-   "a_favor": [],
-   "riscos": [],
-   "perfil": "Emergency fund and short-term goals."
-  },
-  {
-   "nome": "Matérias-primas",
-   "tendencia": "estável",
-   "forca": 2,
-   "leitura": "3 stories today. Top one: Iraq Tests Hormuz Bypass With Second Oil Cargo Through Syria (Bloomberg).",
-   "a_favor": [],
-   "riscos": [],
-   "perfil": "A small slice of a portfolio, for diversification only."
-  },
-  {
-   "nome": "Obrigações",
-   "tendencia": "a descer",
-   "forca": 2,
-   "leitura": "3 stories today. Top one: Stock Market Today: Treasury Yields Rise, Stocks Slip (Wall Street Journal).",
-   "a_favor": [],
+   "leitura": "Digital assets and prediction markets saw regulatory and war tests, with exchange flows recovering in Dubai.",
+   "a_favor": [
+    "Rapid growth and mainstream prediction market usage",
+    "Fast recovery of digital exchange flows"
+   ],
    "riscos": [
-    "Stock Market Today: Treasury Yields Rise, Stocks Slip"
+    "Regulatory hurdles and court-halted products",
+    "Geopolitical tensions testing market resilience"
    ],
-   "perfil": "Medium horizon and tolerance for price swings."
+   "perfil": "Speculative and risk-tolerant digital asset investors"
   }
  ],
  "temas": [
-  "Volatility is not the same as losing money",
-  "Concentration: the risk of betting on one sector",
-  "What an investment fund is"
+  "Understanding 2026 market turbulence and AI capex",
+  "Navigating inflation, monetary policy, and interest rates",
+  "Managing retirement savings and long-term financial goals"
  ],
+ "ai": true,
  "brief": {
-  "one_liner": "Global bonds slip and oil shipping costs soar as geopolitical tensions flare up, reminding everyday savers to keep a steady, well-diversified course.",
+  "one_liner": "As markets digest geopolitical tremors and towering tech bets, everyday savers keep an eye on steady inflation and shifting rates.",
   "number": {
-   "value": "2.75%",
-   "caption": "Current ECB deposit rate influencing broader European borrowing costs."
+   "value": "3.314%",
+   "caption": "12-month Euribor average in November 2026"
   },
   "stories": [
    {
-    "i": 5,
-    "title": "Bonds take a hit as geopolitical sparks fly",
-    "whats_going_on": "US Treasuries dropped, leading a broader decline in global bonds as investors grew anxious over the risk that military strikes on Cuba could lead to a protracted conflict. Markets fear fresh friction could fan inflation and keep government borrowing costs elevated.",
-    "what_it_means": "When geopolitical tensions flare, bond prices often fall as investors demand higher yields to compensate for rising uncertainty. This dynamic influences global debt markets, pushing up the cost of borrowing for governments and corporations alike.",
-    "why_care": "For everyday investors holding bond funds or looking at fixed-income products, rising yields mean lower near-term bond prices, though new fixed-income issues may eventually offer better payout rates."
+    "i": 13,
+    "title": "A Rollercoaster Year: Looking Back at the 2026 Market Wild Ride",
+    "whats_going_on": "A retrospective look at 2026 highlights a record-breaking stock rally, tumultuous AI trades, oil supply disruptions, and a significant reversal in monetary policy. These forces combined to test investor risk appetite across the globe.",
+    "what_it_means": "Markets spent the year pivoting between excitement over artificial intelligence and anxiety over stubborn inflation and geopolitical shocks. It was a stark reminder that investment portfolios rarely move in a straight line.",
+    "why_care": "For everyday investors, sudden market turbulence underscores the importance of keeping a diversified portfolio rather than chasing short-term hype.",
+    "error_correction_skip": true
    },
    {
-    "i": 15,
-    "title": "Tanker profits soar as shipping routes face stormy weather",
-    "whats_going_on": "Freight rates hit record levels as attacks on vessels and regional conflicts disrupt key maritime trade corridors. Energy and shipping operators are seeing historic levels of wealth generation as supply chains adapt to these ongoing bottlenecks.",
-    "what_it_means": "Logistical friction in critical trade arteries forces cargo ships and oil tankers to take longer, more expensive detours. These added transport costs ripple through global trade, keeping upward pressure on imported goods.",
-    "why_care": "Persistent shipping bottlenecks can sneak into everyday shopping baskets by keeping the cost of imported goods higher, acting as an invisible tax on household budgets."
+    "i": 10,
+    "title": "Housing Market Headwinds: Why Property Prices Refuse to Drop",
+    "whats_going_on": "Despite falling home sales, weakening mortgage demand, and rising borrowing costs, property prices continue to climb. Standard economic theory suggests high rates should cool prices, but inventory shortages are keeping values stubbornly high.",
+    "what_it_means": "The property market is experiencing a standoff between buyers priced out by expensive loans and sellers refusing to lower their asking prices. This disconnect has left many would-homeowners stuck on the sidelines.",
+    "why_care": "If you are trying to buy a home or planning your mortgage, enduring high property values alongside elevated borrowing rates means budgeting requires extra caution.",
+    "error_correction_skip": true
    },
    {
-    "i": 47,
-    "title": "Housing market stays stubborn as prices defy gravity",
-    "whats_going_on": "Home sales are dropping and mortgage demand is weakening, yet property prices keep climbing despite higher borrowing costs. Observers note that supply shortages continue to prop up valuations even as affordability stretches thin.",
-    "what_it_means": "Usually, rising interest rates and sluggish demand would pull property prices down, but a persistent lack of homes for sale is keeping values sticky. Buyers are caught between expensive loans and stubborn sellers who refuse to drop their asking prices.",
-    "why_care": "If you are trying to step onto the property ladder, it means saving for a larger deposit is more crucial than ever to offset stiff purchase prices and ongoing mortgage rates."
+    "i": 33,
+    "title": "The Trillion-Dollar Bet: AI Infrastructure Spending Shows No Signs of Slowing",
+    "whats_going_on": "Semiconductor giant TSMC has posted record spending estimates, signaling that the massive $1.4 trillion AI capital expenditure bonanza will charge ahead into 2027. Analysts at Goldman Sachs note that artificial intelligence remains the dominant driver of business investment growth.",
+    "what_it_means": "Tech firms and chipmakers are pouring unimaginable sums into building out the infrastructure required to power future AI systems. This relentless spending spree continues to act as a primary engine for global stock markets.",
+    "why_care": "If your pension or savings plan holds broad index funds, your financial future is heavily tied to the ongoing success and spending power of the tech sector.",
+    "error_correction_skip": true
    },
    {
-    "i": 50,
-    "title": "Looking back at a wild year of financial whiplash",
-    "whats_going_on": "A retrospective look at the markets shows that 2026 was defined by record-breaking stock rallies, a tumultuous artificial intelligence trade, oil shocks, and shifting monetary policy. These competing forces thoroughly tested investor risk appetite throughout the year.",
-    "what_it_means": "Financial markets rarely move in a straight line, and the past year served up a masterclass in how quickly sentiment can shift between euphoria and anxiety. Navigating these swings required patience and a clear focus on long-term goals rather than daily headlines.",
-    "why_care": "For regular savers, market turbulence is a reminder that keeping an emergency cash buffer and a diversified portfolio helps cushion against sudden economic weather changes."
+    "i": 59,
+    "title": "Oil Dips Below $90 as Strait of Hormuz Standoff Continues",
+    "whats_going_on": "Crude oil dipped below $90 a barrel as vessel attacks continued in the Strait of Hormuz, though actual energy flows through the critical waterway have remained remarkably resilient so far. Meanwhile, geopolitical tensions involving Washington and Iran continue to keep energy markets on edge.",
+    "what_it_means": "Energy prices remain acutely sensitive to any disruption in Middle Eastern shipping lanes, with traders constantly weighing supply threats against actual delivery volumes. Even minor escalations can send ripples through global commodity markets.",
+    "why_care": "Fluctuating oil prices directly influence the cost of filling up your car, heating your home, and the price of everyday goods at the supermarket checkout.",
+    "error_correction_skip": true
    }
   ],
-  "basedOn": "2026-12-29T15:28:29.528Z",
-  "generatedAt": "2026-12-29T15:28:44.324Z"
+  "basedOn": "2026-12-29T21:55:59.565Z",
+  "generatedAt": "2026-12-29T21:56:08.650Z"
  }
 }
