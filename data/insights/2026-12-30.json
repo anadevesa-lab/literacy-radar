@@ -1,0 +1,83 @@
+{
+ "auto": true,
+ "date": "2026-12-30",
+ "basedOn": "2026-12-30T14:44:07.110Z",
+ "generatedAt": "2026-12-30T14:44:14.332Z",
+ "resumo": "Today's talk is mostly about **stocks and tech**. Rising: stocks, tech.",
+ "classes": [
+  {
+   "nome": "Ações",
+   "tendencia": "a subir",
+   "forca": 3,
+   "leitura": "24 stories today. Top one: Wall Street faces two &#x2018;death crosses.&#x2019; Can Santa Claus still deliver a rally? (MarketWatch).",
+   "a_favor": [
+    "Wall Street faces two &#x2018;death crosses.&#x2019; Can Sa…"
+   ],
+   "riscos": [
+    "Gucci owner shares fall after its boss said they 'milk' big…"
+   ],
+   "perfil": "Long horizon and tolerance for temporary losses."
+  },
+  {
+   "nome": "Tecnologia",
+   "tendencia": "a subir",
+   "forca": 3,
+   "leitura": "17 stories today. Top one: Tech investors power record year for sports team takeovers (Financial Times).",
+   "a_favor": [
+    "Tech investors power record year for sports team takeovers"
+   ],
+   "riscos": [],
+   "perfil": "Long horizon and tolerance for high volatility."
+  },
+  {
+   "nome": "Juros (bancos centrais)",
+   "tendencia": "estável",
+   "forca": 3,
+   "leitura": "8 stories today. Top one: Stocks Drift Into Year-End With Fed Minutes Ahead: Markets Wrap (Bloomberg).",
+   "a_favor": [],
+   "riscos": [],
+   "perfil": "Affects everyone's deposits, loans and bonds."
+  },
+  {
+   "nome": "Depósitos e poupança",
+   "tendencia": "estável",
+   "forca": 2,
+   "leitura": "3 stories today. Top one: The Saver’s Match starts in 2027. Here's who can get up to $1,000 for retirement (CNBC).",
+   "a_favor": [],
+   "riscos": [],
+   "perfil": "Emergency fund and short-term goals."
+  },
+  {
+   "nome": "Inflação",
+   "tendencia": "estável",
+   "forca": 1,
+   "leitura": "2 stories today. Top one: US Stocks Steady After Two Days of Losses Spurred ‘Death Cross’ (Bloomberg).",
+   "a_favor": [],
+   "riscos": [],
+   "perfil": "Affects everyone's purchasing power."
+  },
+  {
+   "nome": "Obrigações",
+   "tendencia": "estável",
+   "forca": 1,
+   "leitura": "2 stories today. Top one: BMO’s Bond Market Share Hits 20-Year Low Amid Hyperscaler Boom (Bloomberg).",
+   "a_favor": [],
+   "riscos": [],
+   "perfil": "Medium horizon and tolerance for price swings."
+  },
+  {
+   "nome": "Matérias-primas",
+   "tendencia": "estável",
+   "forca": 1,
+   "leitura": "2 stories today. Top one: Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route (New York Times).",
+   "a_favor": [],
+   "riscos": [],
+   "perfil": "A small slice of a portfolio, for diversification only."
+  }
+ ],
+ "temas": [
+  "Volatility is not the same as losing money",
+  "Concentration: the risk of betting on one sector",
+  "What the ECB does and why it touches your money"
+ ]
+}
