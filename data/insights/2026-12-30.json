@@ -1,83 +1,76 @@
 {
  "auto": true,
  "date": "2026-12-30",
- "basedOn": "2026-12-30T14:44:07.110Z",
- "generatedAt": "2026-12-30T14:44:14.332Z",
- "resumo": "Today's talk is mostly about **stocks and tech**. Rising: stocks, tech.",
+ "basedOn": "2026-12-30T21:41:07.523Z",
+ "generatedAt": "2026-12-30T21:41:14.096Z",
+ "resumo": "Federal Reserve minutes confirmed unanimous backing for higher interest rates, propelling the dollar while **pressuring equities and commodities** into year-end declines.",
  "classes": [
   {
-   "nome": "Ações",
-   "tendencia": "a subir",
-   "forca": 3,
-   "leitura": "24 stories today. Top one: Wall Street faces two &#x2018;death crosses.&#x2019; Can Santa Claus still deliver a rally? (MarketWatch).",
+   "nome": "US Equities",
+   "tendencia": "falling",
+   "forca": 2,
+   "leitura": "Equities fell for a third day as hawkish central bank minutes dampened hopes for a year-end rally.",
    "a_favor": [
-    "Wall Street faces two &#x2018;death crosses.&#x2019; Can Sa…"
+    "Corporate turnaround and infrastructure expansion",
+    "January tax-loss selling discounts"
    ],
    "riscos": [
-    "Gucci owner shares fall after its boss said they 'milk' big…"
+    "Technical death crosses on major indices",
+    "Higher borrowing costs dampening valuations"
    ],
-   "perfil": "Long horizon and tolerance for temporary losses."
+   "perfil": "Suits growth-oriented investors with higher risk tolerance."
   },
   {
-   "nome": "Tecnologia",
-   "tendencia": "a subir",
-   "forca": 3,
-   "leitura": "17 stories today. Top one: Tech investors power record year for sports team takeovers (Financial Times).",
-   "a_favor": [
-    "Tech investors power record year for sports team takeovers"
-   ],
-   "riscos": [],
-   "perfil": "Long horizon and tolerance for high volatility."
-  },
-  {
-   "nome": "Juros (bancos centrais)",
-   "tendencia": "estável",
-   "forca": 3,
-   "leitura": "8 stories today. Top one: Stocks Drift Into Year-End With Fed Minutes Ahead: Markets Wrap (Bloomberg).",
-   "a_favor": [],
-   "riscos": [],
-   "perfil": "Affects everyone's deposits, loans and bonds."
-  },
-  {
-   "nome": "Depósitos e poupança",
-   "tendencia": "estável",
+   "nome": "US Dollar",
+   "tendencia": "rising",
    "forca": 2,
-   "leitura": "3 stories today. Top one: The Saver’s Match starts in 2027. Here's who can get up to $1,000 for retirement (CNBC).",
-   "a_favor": [],
-   "riscos": [],
-   "perfil": "Emergency fund and short-term goals."
+   "leitura": "The dollar capped its strongest year since 2024 amid expectations of further Federal Reserve rate hikes.",
+   "a_favor": [
+    "Hawkish Federal Reserve rate expectations",
+    "Solid underlying economic growth"
+   ],
+   "riscos": [
+    "Potential dovish policy pivot later",
+    "Shifting international trade dynamics"
+   ],
+   "perfil": "Suits conservative profiles seeking currency liquidity."
   },
   {
-   "nome": "Inflação",
-   "tendencia": "estável",
-   "forca": 1,
-   "leitura": "2 stories today. Top one: US Stocks Steady After Two Days of Losses Spurred ‘Death Cross’ (Bloomberg).",
-   "a_favor": [],
-   "riscos": [],
-   "perfil": "Affects everyone's purchasing power."
+   "nome": "Crude Oil",
+   "tendencia": "falling",
+   "forca": 2,
+   "leitura": "Oil prices extended declines as a substantial rise in US stockpiles outweighed geopolitical shipping threats.",
+   "a_favor": [
+    "Shipping route disruptions near Cuba",
+    "Middle East vessel attacks"
+   ],
+   "riscos": [
+    "Substantial rise in US stockpiles",
+    "Softer demand from tighter monetary policy"
+   ],
+   "perfil": "Suits experienced investors seeking tactical commodity exposure."
   },
   {
-   "nome": "Obrigações",
-   "tendencia": "estável",
+   "nome": "Gold",
+   "tendencia": "falling",
    "forca": 1,
-   "leitura": "2 stories today. Top one: BMO’s Bond Market Share Hits 20-Year Low Amid Hyperscaler Boom (Bloomberg).",
-   "a_favor": [],
-   "riscos": [],
-   "perfil": "Medium horizon and tolerance for price swings."
-  },
-  {
-   "nome": "Matérias-primas",
-   "tendencia": "estável",
-   "forca": 1,
-   "leitura": "2 stories today. Top one: Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route (New York Times).",
-   "a_favor": [],
-   "riscos": [],
-   "perfil": "A small slice of a portfolio, for diversification only."
+   "leitura": "Gold slipped after Federal Reserve minutes indicated almost all officials anticipate additional interest-rate increases.",
+   "a_favor": [
+    "Safe-haven demand from geopolitical conflict",
+    "Long-term portfolio diversification qualities"
+   ],
+   "riscos": [
+    "Further central bank rate increases",
+    "Continued strength in the dollar"
+   ],
+   "perfil": "Suits balanced profiles seeking asset diversification."
   }
  ],
  "temas": [
-  "Volatility is not the same as losing money",
-  "Concentration: the risk of betting on one sector",
-  "What the ECB does and why it touches your money"
- ]
+  "Understanding how central bank rates influence asset valuations",
+  "The significance of technical death cross signals in equity indices",
+  "Balancing retirement fund preservation against debt repayment",
+  "How inventory data and transport routes affect commodity markets"
+ ],
+ "ai": true
 }

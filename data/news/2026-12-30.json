@@ -2,422 +2,6 @@
  "date": "2026-12-30",
  "items": [
   {
-   "source": "Bloomberg",
-   "category": "Inflação",
-   "published": "30 Dec",
-   "title": "US Stocks Steady After Two Days of Losses Spurred ‘Death Cross’",
-   "summary": "US stocks opened little changed Wednesday, with volume light in a holiday-shortened week. Oil prices slid with rising supplies, signaling potential inflation relief ahead.",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-30/us-futures-steady-after-two-days-of-losses-spurred-death-cross"
-  },
-  {
-   "source": "Bloomberg",
-   "category": "Banca central",
-   "published": "29 Dec",
-   "title": "Stocks Drift Into Year-End With Fed Minutes Ahead: Markets Wrap",
-   "summary": "Stocks were steady on the penultimate trading day of the year, with investors awaiting the release of minutes of the Federal Reserve’s December policy meeting later Wednesday for clues on the outlook ",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-29/stock-market-today-dow-s-p-live-updates"
-  },
-  {
-   "source": "Bloomberg",
-   "category": "Mercados",
-   "published": "30 Dec",
-   "title": "How Cuba Fallout Can Impact US-Canada Tariff Negotiations",
-   "summary": "The leaders of Canada, Brazil and Mexico issued a joint statement calling for restraint and an end to further US military action against Cuba. The move comes just two weeks after the creation of their",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-30/how-cuba-fallout-can-impact-us-canada-tariff-talks-video"
-  },
-  {
-   "source": "Bloomberg",
-   "category": "Inflação",
-   "published": "30 Dec",
-   "title": "ICE Joins Race With Kalshi to Create Futures Tied to US Jobs, Inflation Data",
-   "summary": "Intercontinental Exchange Inc. is starting up a new futures market tied to the world’s most important economic data releases, joining the race to attract institutional investors who want to bet direct",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-30/ice-joins-race-with-kalshi-to-create-futures-tied-to-us-jobs-inflation-data"
-  },
-  {
-   "source": "Bloomberg",
-   "category": "Mercados",
-   "published": "30 Dec",
-   "title": "Mozambique Vows to Bolster Security After Deadly Terror Attacks",
-   "summary": "Mozambique’s defense ministry pledged to bolster security in the north of the country after jihadist militants carried out a spate of attacks, including one targeting a Catholic community in Niassa pr",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-30/mozambique-vows-to-bolster-security-after-deadly-terror-attacks"
-  },
-  {
-   "source": "Bloomberg",
-   "category": "Mercados",
-   "published": "30 Dec",
-   "title": "Trump Administration Faces Mounting Criticism on Cuba",
-   "summary": "President Donald Trump suggested Tuesday that Iran was a potential source for the purported “powerful” new weaponry he’s cited as justification for strikes on Cuba. The claim came hours after an emerg",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-30/trump-administration-faces-mounting-criticism-on-cuba-video"
-  },
-  {
-   "source": "Bloomberg",
-   "category": "Mercados",
-   "published": "29 Dec",
-   "title": "India Opens Path to Tata Listing Vote by Easing Trust Curbs",
-   "summary": "An Indian regulator has partially lifted restrictions on one of the charities that control Tata Sons Pvt., potentially clearing a path for the holding company of the $185-billion Tata Group to hold a ",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-29/key-tata-trust-gets-regulator-nod-to-appoint-members-by-jan-15"
-  },
-  {
-   "source": "Bloomberg",
-   "category": "Obrigações",
-   "published": "30 Dec",
-   "title": "BMO’s Bond Market Share Hits 20-Year Low Amid Hyperscaler Boom",
-   "summary": "In a year of record Canadian corporate bond sales and a windfall in underwriting fees, one bank is missing out.",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-30/bmo-s-bond-market-share-hits-20-year-low-amid-hyperscaler-boom"
-  },
-  {
-   "source": "Bloomberg",
-   "category": "Mercados",
-   "published": "30 Dec",
-   "title": "LNG Tankers Avoid Florida Straits After US Strikes Cuba",
-   "summary": "Two LNG tankers have altered course away from Florida Straits, a major conduit for American LNG exports, and are heading into the Yucatan Channel following US strikes on Cuba. Ellen Wald, senior fello",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-30/lng-tankers-avoid-florida-straits-after-us-strikes-cuba-video"
-  },
-  {
-   "source": "Bloomberg",
-   "category": "Mercados",
-   "published": "30 Dec",
-   "title": "Aluminum Slumps With Market Moving From Shortage to Surplus",
-   "summary": "Aluminum fell to an 18-month low, with investors and analysts betting that rising supply will help bring an end to a historic squeeze that’s rocked the London Metal Exchange over recent weeks.",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-30/aluminum-slumps-to-18-month-low-on-glut-forecast-and-ai-jitters"
-  },
-  {
-   "source": "Financial Times",
-   "category": "Mercados",
-   "published": "30 Dec",
-   "title": "How to thrive in volatile markets",
-   "summary": "Stoicism, diversification and taking a long view can all help",
-   "url": "https://www.ft.com/content/6a94a2ee-cba9-410a-ad85-e7d09ef7e2d9?syn-25a6b1a6=1"
-  },
-  {
-   "source": "Financial Times",
-   "category": "Tecnologia",
-   "published": "30 Dec",
-   "title": "Tech investors power record year for sports team takeovers",
-   "summary": "Lakers and Seahawks deals lead $62bn M&A boom as the super-rich seek assets immune to AI disruption",
-   "url": "https://www.ft.com/content/236a090e-fb4d-497c-8bac-1222342a4b0e?syn-25a6b1a6=1"
-  },
-  {
-   "source": "Financial Times",
-   "category": "Mercados",
-   "published": "30 Dec",
-   "title": "Bitcoin heads for worst year since FTX collapse over encryption fears",
-   "summary": "Investors worry that advances in AI and quantum computing could leave wallets open to attack",
-   "url": "https://www.ft.com/content/d0437e9e-4a48-422f-8aa9-c0b269c902b7?syn-25a6b1a6=1"
-  },
-  {
-   "source": "Financial Times",
-   "category": "Mercados",
-   "published": "30 Dec",
-   "title": "Wild swings in metals markets leave traders bracing for turbulence ahead",
-   "summary": "‘Insanely volatile’ trading triggered by geopolitics, speculators and global race for resources",
-   "url": "https://www.ft.com/content/b793f35d-f81d-440b-bd7c-e6813d89abee?syn-25a6b1a6=1"
-  },
-  {
-   "source": "Financial Times",
-   "category": "Bolsa",
-   "published": "30 Dec",
-   "title": "AI boom puts five tech giants on track to outspend rest of S&P 500 combined",
-   "summary": "Amazon, Alphabet, Meta, Microsoft and Oracle’s collective capital expenditure is expected to be $1.2tn in 2027",
-   "url": "https://www.ft.com/content/ff4d3c82-e08a-4ffb-958d-26a6047f9a55?syn-25a6b1a6=1"
-  },
-  {
-   "source": "Financial Times",
-   "category": "Fundos",
-   "published": "30 Dec",
-   "title": "Biggest hedge funds thrive in banner fundraising year for sector",
-   "summary": "Industry benefited from investor fatigue with the private equity sector after years of low distributions",
-   "url": "https://www.ft.com/content/78924e1b-5bf2-4922-8d6f-031efb6d3e99?syn-25a6b1a6=1"
-  },
-  {
-   "source": "Financial Times",
-   "category": "Mercados",
-   "published": "30 Dec",
-   "title": "Year in a word: Chokepoint",
-   "summary": "A narrow waterway in the Gulf proved to be a source of leverage",
-   "url": "https://www.ft.com/content/84dd0eeb-50b0-4b0b-adf9-3bbbe10e7c5a?syn-25a6b1a6=1"
-  },
-  {
-   "source": "Financial Times",
-   "category": "Bolsa",
-   "published": "30 Dec",
-   "title": "Japanese stock market suffers worst year for listings in over a decade",
-   "summary": "No companies went public on Tokyo Stock Exchange’s top tier, with the lowest overall total since 2013",
-   "url": "https://www.ft.com/content/0cda034c-f23b-4298-8b4f-45b21b93f6de?syn-25a6b1a6=1"
-  },
-  {
-   "source": "Financial Times",
-   "category": "Bolsa",
-   "published": "29 Dec",
-   "title": "Selling fast access to Trump’s Truth Social posts probably unconstitutional, judge says",
-   "summary": "Court says letting Wall Street firms pay $100,000 a month to view market-moving posts early is most likely against the law",
-   "url": "https://www.ft.com/content/6b075cd8-0712-4931-a827-9a994b77deb9?syn-25a6b1a6=1"
-  },
-  {
-   "source": "Financial Times",
-   "category": "Bolsa",
-   "published": "29 Dec",
-   "title": "Wall Street banks shrug off IPO trading weakness with fee bonanza",
-   "summary": "Investment banks’ revenues from listings soar 55% from the previous year to $3.7bn",
-   "url": "https://www.ft.com/content/ae8d8fb4-2900-4a9e-9b3c-f12cb0bc8a08?syn-25a6b1a6=1"
-  },
-  {
-   "source": "Wall Street Journal",
-   "category": "Banca central",
-   "published": "30 Dec",
-   "title": "Stock Market Today: Nasdaq Flat Ahead of Fed Minutes",
-   "summary": "Investors await clues on interest-rate trajectory next year",
-   "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-30-2026?mod=rss_markets_main"
-  },
-  {
-   "source": "Wall Street Journal",
-   "category": "Mercados",
-   "published": "30 Dec",
-   "title": "How Bitcoin Lost Its Mojo",
-   "summary": "The biggest and oldest cryptocurrency is about to turn 18. It&#x2019;s already in midlife crisis.",
-   "url": "https://www.wsj.com/finance/currencies/how-bitcoin-lost-its-mojo-3d0c6bd5?mod=rss_markets_main"
-  },
-  {
-   "source": "Wall Street Journal",
-   "category": "Bolsa",
-   "published": "30 Dec",
-   "title": "Inside the &#x2018;Truth Machine&#x2019;&#x2014; What Kalshi Doesn&#x2019;t Tell You",
-   "summary": "As the startup soared, it quietly handed market-makers tools to avoid sharp bettors&#x2014;and stretched the definition of its Wall Street clientele.",
-   "url": "https://www.wsj.com/finance/inside-the-truth-machine-what-kalshi-doesnt-tell-you-65d5ec67?mod=rss_markets_main"
-  },
-  {
-   "source": "Wall Street Journal",
-   "category": "Mercados",
-   "published": "29 Dec",
-   "title": "Cheap Swiss Watches Are Having a Moment. Don&#x2019;t Bet It Will Last.",
-   "summary": "A recent bump in Swatch Group&#x2019;s sales seems due to a one-off collaboration with Audemars Piguet rather than a deeper recovery.",
-   "url": "https://www.wsj.com/business/retail/cheap-swiss-watches-are-having-a-moment-dont-bet-it-will-last-6ef7330f?mod=rss_markets_main"
-  },
-  {
-   "source": "Wall Street Journal",
-   "category": "Obrigações",
-   "published": "29 Dec",
-   "title": "The Wall Street Capital Bonanza Is About to Get More Intense",
-   "summary": "The markets absorbed trillions in stocks, corporate bonds and Treasurys thanks to the AI boom. Another deluge of new issuance will test their limits.",
-   "url": "https://www.wsj.com/finance/investing/the-wall-street-capital-bonanza-is-about-to-get-more-intense-b6ff3cb6?mod=rss_markets_main"
-  },
-  {
-   "source": "Wall Street Journal",
-   "category": "Tecnologia",
-   "published": "29 Dec",
-   "title": "The Misguided Government Rule Creating AI Blind Spots",
-   "summary": "Circular deals and chip-smuggling probes have made customer names vital, yet company disclosures now force investors to guess.",
-   "url": "https://www.wsj.com/finance/the-misguided-government-rule-creating-ai-blind-spots-20e94bd2?mod=rss_markets_main"
-  },
-  {
-   "source": "Wall Street Journal",
-   "category": "Bolsa",
-   "published": "29 Dec",
-   "title": "A New Breed of Firms Is Encroaching on Private Equity&#x2019;s Turf",
-   "summary": "Unexpected players have led a string of buyouts and are pledging &#x201c;permanent capital&#x201d; to speed up AI adoption at old-school companies.",
-   "url": "https://www.wsj.com/finance/investing/a-new-breed-of-firms-is-encroaching-on-private-equitys-turf-03bdcbac?mod=rss_markets_main"
-  },
-  {
-   "source": "Wall Street Journal",
-   "category": "Mercados",
-   "published": "30 Dec",
-   "title": "Sumitomo Mitsui to Take Control of India&#x2019;s Yes Bank",
-   "summary": "Sumitomo Mitsui Banking Corp. plans to take control of Yes Bank through a merger of its Indian branches with the Indian lender and a capital injection of up to $5.7 billion.",
-   "url": "https://www.wsj.com/finance/banking/sumitomo-mitsui-to-take-control-of-indias-yes-bank-4f838dae?mod=rss_markets_main"
-  },
-  {
-   "source": "Wall Street Journal",
-   "category": "Banca central",
-   "published": "30 Dec",
-   "title": "Stock Futures Steady as Investors Look to Fed Minutes",
-   "summary": "U.S. stock futures were little moved and longer-dated Treasury yields rose ahead of the publication of minutes from the Fed&#x2019;s December policy meeting later Wednesday.",
-   "url": "https://www.wsj.com/finance/stocks/stock-futures-steady-as-investors-look-to-fed-minutes-1e53561c?mod=rss_markets_main"
-  },
-  {
-   "source": "Wall Street Journal",
-   "category": "Bolsa",
-   "published": "30 Dec",
-   "title": "The Wall Street Again Faces Trillions of Dollars in New Issues",
-   "summary": "Some of the best analysis and insight on investing, the wealth-management business and more.",
-   "url": "https://www.wsj.com/finance/investing/the-wall-street-again-faces-trillions-of-dollars-in-new-issues-61a7bce6?mod=rss_markets_main"
-  },
-  {
-   "source": "Wall Street Journal",
-   "category": "Mercados",
-   "published": "30 Dec",
-   "title": "Inside Meta&#x2019;s Billion-Dollar Push to Gobble Up the World&#x2019;s Books",
-   "summary": "Recent court filings reveal the company&#x2019;s extensive pirating activity and pivot to scanning physical books as it sought to keep up with AI competitors.",
-   "url": "https://www.wsj.com/tech/ai/meta-book-scanning-piracy-ai-models-5c354cc4?mod=rss_Technology"
-  },
-  {
-   "source": "Wall Street Journal",
-   "category": "Tecnologia",
-   "published": "29 Dec",
-   "title": "Democrats Rework Their Congressional Agenda After Attack on Cuba",
-   "summary": "Plus, Google says its Gemini AI model was hacked last week, and Ukraine is turning to robots to keep its soldiers alive.",
-   "url": "https://www.wsj.com/tech/ai/democrats-rework-their-congressional-agenda-after-attack-on-cuba-fb0e69ef?mod=rss_Technology"
-  },
-  {
-   "source": "Wall Street Journal",
-   "category": "Tecnologia",
-   "published": "29 Dec",
-   "title": "Democrats Turn Up Heat on AI&#x2019;s Top Executives",
-   "summary": "Lawmakers want to hear from Musk, Zuckerberg, Altman, others about the risks posed by artificial intelligence.",
-   "url": "https://www.wsj.com/tech/ai/democrats-turn-up-heat-on-ais-top-executives-48853c90?mod=rss_Technology"
-  },
-  {
-   "source": "Wall Street Journal",
-   "category": "Tecnologia",
-   "published": "30 Dec",
-   "title": "America&#x2019;s Car Dealers Have Finally Run Into a Negotiator They Can&#x2019;t Wear Down",
-   "summary": "Auto dealers find themselves pitted against AI bots that can&#x2019;t be worn down by the usual tactics.",
-   "url": "https://www.wsj.com/business/retail/americas-car-dealers-have-finally-run-into-a-negotiator-they-cant-wear-down-172b8bab?mod=rss_Technology"
-  },
-  {
-   "source": "Wall Street Journal",
-   "category": "Mercados",
-   "published": "29 Dec",
-   "title": "Tech, Media & Telecom Roundup: Market Talk",
-   "summary": "Find insight on AI safety risks, Google, Samsung Electronics and more in the latest Market Talks covering technology, media and telecom.",
-   "url": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-9d1a3a32?mod=rss_Technology"
-  },
-  {
-   "source": "Wall Street Journal",
-   "category": "Bolsa",
-   "published": "29 Dec",
-   "title": "How Trump Landed on a Warning Shot for Cuba",
-   "summary": "Plus, Wall Street&#x2019;s capital bonanza is about to get more intense, and Ohio State places a risky bet on an &#x201c;AI-first&#x201d; education.",
-   "url": "https://www.wsj.com/world/how-trump-landed-on-a-warning-shot-for-cuba-4e3d938f?mod=rss_Technology"
-  },
-  {
-   "source": "Wall Street Journal",
-   "category": "Tecnologia",
-   "published": "29 Dec",
-   "title": "Opinion | What Will 2027 Bring? Students Make Their Predictions",
-   "summary": "The AI singularity, peace in the Middle East and other moving targets.",
-   "url": "https://www.wsj.com/opinion/what-will-2027-bring-students-make-their-predictions-0d952b81?mod=rss_Technology"
-  },
-  {
-   "source": "Wall Street Journal",
-   "category": "Tecnologia",
-   "published": "29 Dec",
-   "title": "The Misguided Government Rule Creating AI Blind Spots",
-   "summary": "Circular deals and chip-smuggling probes have made customer names vital, yet company disclosures now force investors to guess.",
-   "url": "https://www.wsj.com/finance/the-misguided-government-rule-creating-ai-blind-spots-20e94bd2?mod=rss_Technology"
-  },
-  {
-   "source": "The Economist",
-   "category": "Mercados",
-   "published": "30 Dec",
-   "title": "In praise of pessimistic newspapers",
-   "summary": "Why do the media report more bad news than good?",
-   "url": "https://www.economist.com/finance-and-economics/2026/12/30/in-praise-of-pessimistic-newspapers"
-  },
-  {
-   "source": "The Economist",
-   "category": "Bolsa",
-   "published": "30 Dec",
-   "title": "Which stock markets did best in 2026?",
-   "summary": "Eastern European bourses were at the head of the field",
-   "url": "https://www.economist.com/finance-and-economics/2026/12/30/which-stock-markets-did-best-in-2026"
-  },
-  {
-   "source": "The Economist",
-   "category": "Mercados",
-   "published": "30 Dec",
-   "title": "China’s modest tax reform reveals a worrying lack of fiscal courage",
-   "summary": "Local governments need a new source of revenue",
-   "url": "https://www.economist.com/finance-and-economics/2026/12/30/chinas-modest-tax-reform-reveals-a-worrying-lack-of-fiscal-courage"
-  },
-  {
-   "source": "The Economist",
-   "category": "Tecnologia",
-   "published": "30 Dec",
-   "title": "On the hunt for AI in productivity statistics",
-   "summary": "Evidence is elusive, even in places that ought to be leading indicators",
-   "url": "https://www.economist.com/finance-and-economics/2026/12/30/on-the-hunt-for-ai-in-productivity-statistics"
-  },
-  {
-   "source": "The Economist",
-   "category": "Bolsa",
-   "published": "29 Dec",
-   "title": "Will the stock market crash at last in 2027?",
-   "summary": "Not necessarily. But growth in profits looks unsustainably hot",
-   "url": "https://www.economist.com/finance-and-economics/2026/12/29/will-the-stock-market-crash-at-last-in-2027"
-  },
-  {
-   "source": "CNBC",
-   "category": "Mercados",
-   "published": "30 Dec",
-   "title": "Trump's Cuba strikes raise stakes for Rubio in 2028",
-   "summary": "JD Vance's 2028 presidential election polling lead has narrowed amid the Iran war, GOP midterm losses and divisions within Donald Trump's MAGA movement.",
-   "url": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html"
-  },
-  {
-   "source": "CNBC",
-   "category": "Bolsa",
-   "published": "30 Dec",
-   "title": "Bombshell court ruling takes down one of crypto’s hottest trades",
-   "summary": "A New York federal judge stayed approvals for single-stock perpetual futures at Kalshi, Coinbase Derivatives and Bitnomial while a legal challenge proceeds.",
-   "url": "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html"
-  },
-  {
-   "source": "CNBC",
-   "category": "Mercados",
-   "published": "30 Dec",
-   "title": "The boldest bitcoin predictions for 2027 are in — from $25,000 to $150,000",
-   "summary": "Many commentators saw bitcoin hitting new highs in 2026, but that did not materialize due to security concerns and macro factors weighing on the market.",
-   "url": "https://www.cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html"
-  },
-  {
-   "source": "CNBC",
-   "category": "Tecnologia",
-   "published": "30 Dec",
-   "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
-   "summary": "Oracle could buy the chips and lease them to OpenAI, The Information reported. The custom processors could reduce OpenAI’s reliance on Nvidia for inference.",
-   "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html"
-  },
-  {
-   "source": "CNBC",
-   "category": "Mercados",
-   "published": "30 Dec",
-   "title": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
-   "summary": "Anthropic's undisclosed Claude Desktop test collected device data, prompting some users to question what else the app could access.",
-   "url": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html"
-  },
-  {
-   "source": "CNBC",
-   "category": "Mercados",
-   "published": "29 Dec",
-   "title": "What Trump’s Cuba strike could mean for China’s Taiwan plans",
-   "summary": "Trump reportedly warned lawmakers over the holidays that a Chinese attack on Taiwan is \"inevitable\" now that an export controls bill has passed.",
-   "url": "https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html"
-  },
-  {
-   "source": "CNBC",
-   "category": "Poupança",
-   "published": "29 Dec",
-   "title": "The Saver’s Match starts in 2027. Here's who can get up to $1,000 for retirement",
-   "summary": "Eligible workers can claim a federal match of up to $1,000 when they file their 2027 tax returns in 2028. Here's what to know about the new Saver's Match.",
-   "url": "https://www.cnbc.com/2026/12/29/savers-match-2027-eligibility.html"
-  },
-  {
-   "source": "CNBC",
-   "category": "Mercados",
-   "published": "30 Dec",
-   "title": "From diamonds to wine, luxury investments are in a downturn — but 'emotional dividends' are paying out",
-   "summary": "A study finds most collectible price indexes lagged comparable portfolios. The researchers say the pleasure of ownership can help explain the gap.",
-   "url": "https://www.cnbc.com/2026/12/30/luxury-collectibles-investment-emotional-yield.html"
-  },
-  {
-   "source": "CNBC",
-   "category": "Tecnologia",
-   "published": "29 Dec",
-   "title": "Google says attacker stole code of Gemini AI models in cyber breach",
-   "summary": "Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.",
-   "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
-  },
-  {
    "source": "CNBC",
    "category": "Mercados",
    "published": "29 Dec",
@@ -752,6 +336,470 @@
    "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
    "summary": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm"
+  },
+  {
+   "source": "Bloomberg",
+   "category": "Banca central",
+   "published": "29 Dec",
+   "title": "Dollar Caps Best Year Since 2024 as Investors See More Gains",
+   "summary": "The dollar is wrapping up its best year since 2024 and investors are positioned for more strength ahead on expectations of a hawkish Federal Reserve and solid economic growth.",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-29/dollar-caps-best-year-since-2024-as-investors-bet-on-more-gains"
+  },
+  {
+   "source": "Bloomberg",
+   "category": "Inflação",
+   "published": "30 Dec",
+   "title": "US Stocks Fall For Third Day as Tech Drops on Mounting AI Worry",
+   "summary": "US stocks fell for a third day on Wednesday, pulled lower by declining tech heavy-weights like Nvidia Corp. and Meta Platforms Inc. Volume was light in a holiday-shortened week. Oil prices slid with r",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-30/us-stocks-fall-for-third-day-as-tech-drops-video"
+  },
+  {
+   "source": "Bloomberg",
+   "category": "Banca central",
+   "published": "30 Dec",
+   "title": "Fed Minutes Show All Officials Supported December Rate Hike",
+   "summary": "All Federal Reserve officials supported raising interest rates at their December policy meeting, and almost all agreed that additional increases would be necessary in their base-case outlooks. “Almost",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-30/fed-minutes-show-all-officials-supported-dec-rate-hike-video"
+  },
+  {
+   "source": "Bloomberg",
+   "category": "Bolsa",
+   "published": "29 Dec",
+   "title": "Latest Oil Market News and Analysis for Dec. 30",
+   "summary": "Oil extended declines as traders looked past a spate of ship attacks in the Middle East and a report showed a substantial rise in US stockpiles.",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-29/latest-oil-market-news-and-analysis-for-dec-30"
+  },
+  {
+   "source": "Bloomberg",
+   "category": "Mercados",
+   "published": "30 Dec",
+   "title": "Protein Craze Pumps Up Demand for a Once-Humble Dairy Product",
+   "summary": "A fitness and dietary fad for protein has turned a once-boring dairy ingredient into one of the most sought after agricultural commodities.",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-30/protein-craze-pumps-up-demand-for-a-once-humble-dairy-product"
+  },
+  {
+   "source": "Bloomberg",
+   "category": "Banca central",
+   "published": "30 Dec",
+   "title": "Three Fed Rate Hikes More Likely Than Two in 2027, Rosengren Says",
+   "summary": "Eric Rosengren, former president of the Federal Reserve Bank of Boston, says three Fed rate increases in 2027 is probably more likely due to persistent inflation during an interview on Bloomberg Telev",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-30/three-fed-hikes-more-likely-than-two-in-2027-rosengren-video"
+  },
+  {
+   "source": "Bloomberg",
+   "category": "Banca central",
+   "published": "29 Dec",
+   "title": "Gold Dips as Fed Minutes Signal More Interest-Rate Hikes in 2027",
+   "summary": "Gold posted modest losses after minutes from the Federal Reserve’s December meeting showed nearly all officials anticipated further interest-rate hikes.",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-29/gold-holds-decline-as-treasury-yields-climb-on-inflation-risk"
+  },
+  {
+   "source": "Bloomberg",
+   "category": "Banca central",
+   "published": "30 Dec",
+   "title": "All Fed Officials Supported December Rate Hike, FOMC Minutes Show",
+   "summary": "All Federal Reserve officials supported raising interest rates at their most recent policy meeting, and almost all agreed that additional increases would be necessary in their base-case outlooks, acco",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-30/all-fed-officials-supported-rate-hike-fomc-minutes-show-video"
+  },
+  {
+   "source": "Financial Times",
+   "category": "Banca central",
+   "published": "30 Dec",
+   "title": "US stocks slip after Fed minutes hint at further rate rises",
+   "summary": "Tech shares come under selling pressure as worries over high borrowing costs prevail in thin year-end trading",
+   "url": "https://www.ft.com/content/f68a9c97-3391-4b6b-9108-01383187b6bf?syn-25a6b1a6=1"
+  },
+  {
+   "source": "Financial Times",
+   "category": "Obrigações",
+   "published": "30 Dec",
+   "title": "Oil shocks, AI jitters and a crypto crash — 2026 in charts",
+   "summary": "War in Iran upended bonds, gold and currencies, while investors grew nervous of the AI boom",
+   "url": "https://www.ft.com/content/55277b24-a341-446d-aaf7-90c57b4c020e?syn-25a6b1a6=1"
+  },
+  {
+   "source": "Financial Times",
+   "category": "Fundos",
+   "published": "30 Dec",
+   "title": "George Soros gives Open Society Foundations control of family office",
+   "summary": "Billionaire investor says he plans to rename Soros Fund Management in first big change at his organisation in more than a decade",
+   "url": "https://www.ft.com/content/d48689bc-896b-49d0-af7d-1a6423838a2e?syn-25a6b1a6=1"
+  },
+  {
+   "source": "Wall Street Journal",
+   "category": "Habitação",
+   "published": "30 Dec",
+   "title": "How the Democrats Plan to Level Their Sights on Wall Street",
+   "summary": "Democrats are preparing actions on credit cards, private equity and housing as they take control of Congress.",
+   "url": "https://www.wsj.com/finance/regulation/how-the-democrats-plan-to-level-their-sights-on-wall-street-7f47fce9?mod=rss_markets_main"
+  },
+  {
+   "source": "Wall Street Journal",
+   "category": "Mercados",
+   "published": "29 Dec",
+   "title": "Businesses Face Rising Prices for Cyber Insurance in 2027",
+   "summary": "Mounting claims from a barrage of hacks and a tightening reinsurance market are squeezing insurers.",
+   "url": "https://www.wsj.com/pro/cybersecurity/businesses-face-rising-prices-for-cyber-insurance-in-2027-ab730918?mod=rss_markets_main"
+  },
+  {
+   "source": "Wall Street Journal",
+   "category": "Banca central",
+   "published": "30 Dec",
+   "title": "U.S. Stocks Extend Losses as Hopes of Year-End Rally Fade",
+   "summary": "U.S. stocks fell sharply after the Federal Reserve&#x2019;s latest meeting minutes confirmed expectations of more interest rate hikes in the new year.",
+   "url": "https://www.wsj.com/finance/investing/u-s-stocks-extend-losses-as-hopes-of-year-end-rally-fade-b7d1531b?mod=rss_markets_main"
+  },
+  {
+   "source": "Wall Street Journal",
+   "category": "Tecnologia",
+   "published": "30 Dec",
+   "title": "Meta&#x2019;s AI Chief Under Fire for Remarks Disparaging Humans",
+   "summary": "Alexandr Wang said language he used &#x201c;was totally dumb and wrong.&#x201d; Meta has predicted AI will empower individuals and businesses.",
+   "url": "https://www.wsj.com/tech/ai/metas-ai-chief-under-fire-for-remarks-disparaging-humans-fed8d3df?mod=rss_Technology"
+  },
+  {
+   "source": "Wall Street Journal",
+   "category": "Tecnologia",
+   "published": "30 Dec",
+   "title": "How Ukraine Became a Testing Ground for AI Therapists",
+   "summary": "Watch how Ukrainians are using artificial-intelligence chatbots to cope with the mental toll of the war.",
+   "url": "https://www.wsj.com/tech/ai/how-ukraine-became-a-testing-ground-for-ai-therapists-560e1764?mod=rss_Technology"
+  },
+  {
+   "source": "Wall Street Journal",
+   "category": "Economia",
+   "published": "30 Dec",
+   "title": "The Cheap Smartphone Is Dead",
+   "summary": "The high price of memory chips, triggered by the artificial-intelligence boom, has killed the budget smartphone.",
+   "url": "https://www.wsj.com/tech/the-cheap-smartphone-is-dead-9ea46289?mod=rss_Technology"
+  },
+  {
+   "source": "Wall Street Journal",
+   "category": "Tecnologia",
+   "published": "30 Dec",
+   "title": "Opinion | Help! I Lost My Voice to AI",
+   "summary": "A teacher argues that writers can use artificial intelligence to hone rather than obscure their style.",
+   "url": "https://www.wsj.com/opinion/help-i-lost-my-voice-to-ai-7613763e?mod=rss_Technology"
+  },
+  {
+   "source": "The Economist",
+   "category": "Tecnologia",
+   "published": "30 Dec",
+   "title": "AI doesn’t seem to have lifted productivity",
+   "summary": "We search high and low. But even in the most promising places, the technology’s impact appears limited",
+   "url": "https://www.economist.com/finance-and-economics/2026/12/30/ai-doesnt-seem-to-have-lifted-productivity"
+  },
+  {
+   "source": "CNBC",
+   "category": "Banca central",
+   "published": "30 Dec",
+   "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+   "summary": "The Federal Reserve on Wednesday released minutes from its Dec. 8-9 meeting.",
+   "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html"
+  },
+  {
+   "source": "CNBC",
+   "category": "Mercados",
+   "published": "30 Dec",
+   "title": "Restaurant bankruptcies hit record high in 2026",
+   "summary": "Restaurant bankruptcies hit a high in 2026, with at least 790 filings, according to BankruptcyData.",
+   "url": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html"
+  },
+  {
+   "source": "CNBC",
+   "category": "Mercados",
+   "published": "30 Dec",
+   "title": "Google says the Gemini hack was material. It hasn’t said why",
+   "summary": "In disclosing a hack related to its Gemini models, Alphabet chose to go the SEC route.",
+   "url": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html"
+  },
+  {
+   "source": "CNBC",
+   "category": "Mercados",
+   "published": "30 Dec",
+   "title": "Prediction market traders are split on rate outlook for 2027",
+   "summary": "Traders see similar odds that the bank raises rates by exactly 25, 50 or 75 basis points next year.",
+   "url": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html"
+  },
+  {
+   "source": "CNBC",
+   "category": "Mercados",
+   "published": "30 Dec",
+   "title": "How Trump is wielding Venezuela's oil to push for regime change in Cuba",
+   "summary": "Havana's crude imports this year have cratered with the exception of some Russian supplies entering the island nation in March, according to the Kpler data.",
+   "url": "https://www.cnbc.com/2026/12/30/trump-cuba-attack-venezuela-oil.html"
+  },
+  {
+   "source": "CNBC",
+   "category": "Mercados",
+   "published": "30 Dec",
+   "title": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
+   "summary": "Four months after Meta's landmark agreement with state attorneys general, Snap settled its case with a coalition of 38 AGs.",
+   "url": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html"
+  },
+  {
+   "source": "CNBC",
+   "category": "Mercados",
+   "published": "30 Dec",
+   "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
+   "summary": "\"We want to see a free Cuba, and I think it's going to happen. Hopefully, quickly. If it's not quickly, doesn't matter. It's going to happen,\" Trump said.",
+   "url": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html"
+  },
+  {
+   "source": "MarketWatch",
+   "category": "Bolsa",
+   "published": "30 Dec",
+   "title": "Stocks got cheaper in 2026 without falling. But don&#x2019;t get too excited yet.",
+   "summary": "Surprisingly, the stock market became more overvalued this year despite posting a decent gain",
+   "url": "https://www.marketwatch.com/story/stocks-got-cheaper-in-2026-without-falling-but-dont-get-too-excited-yet-40709084?mod=mw_rss_topstories"
+  },
+  {
+   "source": "MarketWatch",
+   "category": "Poupança",
+   "published": "30 Dec",
+   "title": "&#x2018;I have no financial safety net&#x2019;: I&#x2019;m 66, rely on Social Security and have just $500 in savings. What hope do I have?",
+   "summary": "&#x201c;Sometimes I wonder whether wealthier Americans should trade places with people like me.&#x201d;",
+   "url": "https://www.marketwatch.com/story/i-have-no-financial-safety-net-im-66-rely-on-social-security-and-have-500-in-savings-what-politician-speaks-for-me-be2126cb?mod=mw_rss_topstories"
+  },
+  {
+   "source": "MarketWatch",
+   "category": "Tecnologia",
+   "published": "30 Dec",
+   "title": "Palantir deepens U.S. defense ties, with Pentagon AI revenue set to double in 2027, analyst says",
+   "summary": "Annualized revenue run-rate for Palantir&#x2019;s Mavin AI battlefield-management system has crossed $1 billion, and will likely reach $2 billion next year, says William Blair&#x2019;s Louie DiPalma.",
+   "url": "https://www.marketwatch.com/story/palantir-deepens-u-s-defense-ties-with-pentagon-ai-revenue-set-to-double-in-2027-analyst-says-dafd1550?mod=mw_rss_topstories"
+  },
+  {
+   "source": "MarketWatch",
+   "category": "Bolsa",
+   "published": "30 Dec",
+   "title": "&#x2018;I work full time&#x2019;: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+   "summary": "&#x201c;I have $164,000 in equity in my home and own a piece of land valued at $60,000.&#x201d;",
+   "url": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories"
+  },
+  {
+   "source": "MarketWatch",
+   "category": "Poupança",
+   "published": "30 Dec",
+   "title": "&#x2018;I found him researching a trip to Japan&#x2019;: My husband, 62, wants to retire. Is it selfish to ask him to wait?",
+   "summary": "&#x201c;I don&#x2019;t like the idea of him being retired while I&#x2019;m still working.&#x201d;",
+   "url": "https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories"
+  },
+  {
+   "source": "MarketWatch",
+   "category": "Banca central",
+   "published": "30 Dec",
+   "title": "Fed officials backed more aggressive rate hikes in 2027 after inflation fight &#x2018;stalled&#x2019;",
+   "summary": "The Federal Reserve was so worried about unyielding U.S. inflation in early December that top officials signaled they were willing to raise interest rates more aggressively to send a clear message to ",
+   "url": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories"
+  },
+  {
+   "source": "MarketWatch",
+   "category": "Obrigações",
+   "published": "30 Dec",
+   "title": "The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here&#x2019;s how stocks have typically performed.",
+   "summary": "10-year and 30-year Treasurys have seen an usually long stretch of rising yields this month.",
+   "url": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-on-track-to-finish-the-year-above-5-for-the-first-time-since-2001-heres-how-stocks-have-typically-performed-827c3ae4?mod=mw_rss_topstories"
+  },
+  {
+   "source": "MarketWatch",
+   "category": "Poupança",
+   "published": "30 Dec",
+   "title": "&#x2018;This keeps me awake at night&#x2019;: Could rogue AI agents empty my bank account and life savings?",
+   "summary": "The National Security Agency warned that AI&#x2019;s ability to improve itself could overwhelm current security defenses.",
+   "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories"
+  },
+  {
+   "source": "MarketWatch",
+   "category": "Habitação",
+   "published": "30 Dec",
+   "title": "Should a 35-year-old buy a mobile home? Can you sue your landlord for not fixing the elevator? These were our most-read Dollar Signs columns of 2026.",
+   "summary": "Handling high housing costs and annoying co-workers were prominent themes in this year&#x2019;s questions",
+   "url": "https://www.marketwatch.com/story/should-a-35-year-old-buy-a-mobile-home-can-you-sue-your-landlord-for-not-fixing-the-elevator-these-were-our-most-read-dollar-signs-columns-of-2026-277f39c3?mod=mw_rss_topstories"
+  },
+  {
+   "source": "MarketWatch",
+   "category": "Bolsa",
+   "published": "30 Dec",
+   "title": "The VIX is at its lowest level since October &#x2014; and that could spell trouble for stocks in the new year",
+   "summary": "Wall Street&#x2019;s &#x2018;fear index&#x2019; is flashing complacency just as a flood of economic data approaches",
+   "url": "https://www.marketwatch.com/story/the-vix-is-at-its-lowest-level-since-october-and-that-could-spell-trouble-for-stocks-in-the-new-year-40d5743f?mod=mw_rss_topstories"
+  },
+  {
+   "source": "BBC",
+   "category": "Tecnologia",
+   "published": "30 Dec",
+   "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+   "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
+   "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "source": "New York Times",
+   "category": "Banca central",
+   "published": "30 Dec",
+   "title": "Fed Officials Said Progress on Taming Inflation Had ‘Stalled’",
+   "summary": "Minutes from the Federal Reserve’s December meeting showed that some policymakers supported a half-point rate increase to help bring inflation closer to the central bank’s 2 percent target.",
+   "url": "https://www.nytimes.com/2026/12/30/business/economy/inflation-fed-rates.html"
+  },
+  {
+   "source": "Fortune",
+   "category": "Bolsa",
+   "published": "30 Dec",
+   "title": "The S&P 500 just flashed a ‘death cross’ for the first time since Trump’s tariff Liberation Day",
+   "summary": "This time, the death cross is arriving without a big plunge first, and after selloffs this size the S&P 500’s median gain over the next year is just 4.8%",
+   "url": "https://fortune.com/article/sp-500-death-cross-liberation-day-buying-opportunity-lpl/"
+  },
+  {
+   "source": "Fortune",
+   "category": "Banca central",
+   "published": "30 Dec",
+   "title": "How the Fed’s Interest Rate Decisions Shaped Gold in 2026, and What Retirement Investors Should Know for 2027",
+   "summary": "While the Fed’s decisions on the federal funds rate can impact gold prices, it’s not the only factor. Here’s what to consider if you want to add the precious metal to your retirement portfolio.",
+   "url": "https://fortune.com/article/gold-prices-and-the-fed-what-investors-should-know/"
+  },
+  {
+   "source": "Fortune",
+   "category": "Economia",
+   "published": "30 Dec",
+   "title": "The AI fear has moved from AI taking your job to an AI agent screwing up your assignment",
+   "summary": "It’s the “moral crumple zone”: In one experiment, an AI agent sent out a bad report on its own, and the employee still got 39% of the blame.",
+   "url": "https://fortune.com/article/ai-fear-mistakes-at-work-blame-moral-crumple-zone-atlassian/"
+  },
+  {
+   "source": "Fortune",
+   "category": "Tecnologia",
+   "published": "30 Dec",
+   "title": "Trump won’t sign the AI chip bill. Beijing’s actual record shows why we need it",
+   "summary": "China’s broken promises make the case for chip controls",
+   "url": "https://fortune.com/article/trump-ai-chip-bill-beijing-broken-promises-export-controls/"
+  },
+  {
+   "source": "Fortune",
+   "category": "Mercados",
+   "published": "30 Dec",
+   "title": "Cameo’s CEO was working sales at LinkedIn when one NFL player’s personalized video sparked his multimillion-dollar celebrity shoutout empire",
+   "summary": "A New Year’s Day conversation in a hot tub in Nicaragua convinced Cameo CEO Steven Galanis to quit his LinkedIn sales job and start his own company.",
+   "url": "https://fortune.com/2026/12/30/cameo-ceo-steven-galanis-working-sales-linkedin-one-nfl-players-personalized-video-sparked-multimillion-dollar-celebrity-shoutout-empire/"
+  },
+  {
+   "source": "Fortune",
+   "category": "Tecnologia",
+   "published": "30 Dec",
+   "title": "‘Code’ for powerful Google Gemini AI models stolen in Christmas cyberattack",
+   "summary": "The unprecedented breach potentially gives the attackers the ability to use Google's powerful Gemini 4 Carbon for offensive cyberattacks or weapons research.",
+   "url": "https://fortune.com/2026/12/30/code-for-powerful-google-gemini-ai-models-stolen-in-christmas-cyberattack/"
+  },
+  {
+   "source": "Investing.com",
+   "category": "Bolsa",
+   "published": "30 Dec",
+   "title": "U.S. stocks lower at close of trade; Dow Jones Industrial Average down 0.98%",
+   "summary": "",
+   "url": "https://www.investing.com/news/stock-market-news/us-stocks-lower-at-close-of-trade-dow-jones-industrial-average-down-098-5107985"
+  },
+  {
+   "source": "Investing.com",
+   "category": "Inflação",
+   "published": "30 Dec",
+   "title": "Mexico stocks lower at close of trade; S&P/BMV IPC down 0.13%",
+   "summary": "",
+   "url": "https://www.investing.com/news/stock-market-news/mexico-stocks-lower-at-close-of-trade-spbmv-ipc-down-013-5107979"
+  },
+  {
+   "source": "Investing.com",
+   "category": "Bolsa",
+   "published": "30 Dec",
+   "title": "Canada stocks lower at close of trade; S&P/TSX Composite down 0.60%",
+   "summary": "",
+   "url": "https://www.investing.com/news/stock-market-news/canada-stocks-lower-at-close-of-trade-sptsx-composite-down-060-5107968"
+  },
+  {
+   "source": "Investing.com",
+   "category": "Bolsa",
+   "published": "30 Dec",
+   "title": "Brazil stocks lower at close of trade; Bovespa down 0.07%",
+   "summary": "",
+   "url": "https://www.investing.com/news/stock-market-news/brazil-stocks-lower-at-close-of-trade-bovespa-down-007-5107942"
+  },
+  {
+   "source": "Investing.com",
+   "category": "Bolsa",
+   "published": "30 Dec",
+   "title": "Colombia stocks higher at close of trade; COLCAP up 1.52%",
+   "summary": "",
+   "url": "https://www.investing.com/news/stock-market-news/colombia-stocks-higher-at-close-of-trade-colcap-up-152-5107940"
+  },
+  {
+   "source": "Investing.com",
+   "category": "Bolsa",
+   "published": "30 Dec",
+   "title": "Russia stocks higher at close of trade; MOEX Russia Index up 0.27%",
+   "summary": "",
+   "url": "https://www.investing.com/news/stock-market-news/russia-stocks-higher-at-close-of-trade-moex-russia-index-up-027-5107908"
+  },
+  {
+   "source": "Investing.com",
+   "category": "Banca central",
+   "published": "30 Dec",
+   "title": "TSX ends lower on base metal and battery metal stocks, hawkish Fed minutes",
+   "summary": "",
+   "url": "https://www.investing.com/news/stock-market-news/canada-futures-flat-ahead-of-fed-minutes-tests-tsxs-12-annual-rally-5107307"
+  },
+  {
+   "source": "Investing.com",
+   "category": "Banca central",
+   "published": "30 Dec",
+   "title": "Wall Street ends lower on SpaceX and hawkish Fed minutes, Santa rally under threat",
+   "summary": "",
+   "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-muted-after-wall-st-ends-lower-fed-mins-awaited-5106941"
+  },
+  {
+   "source": "Investing.com",
+   "category": "Bolsa",
+   "published": "30 Dec",
+   "title": "Cogent Biosciences shares dip as FDA extends bezuclastinib review date",
+   "summary": "",
+   "url": "https://www.investing.com/news/stock-market-news/cogent-biosciences-shares-dip-as-fda-extends-bezuclastinib-review-date-5107823"
+  },
+  {
+   "source": "Investing.com",
+   "category": "Tecnologia",
+   "published": "30 Dec",
+   "title": "Microsoft AI chief predicts major rogue AI incident, medical breakthroughs in 2027",
+   "summary": "",
+   "url": "https://www.investing.com/news/stock-market-news/microsoft-ai-chief-predicts-major-rogue-ai-incident-medical-breakthroughs-in-2027-5107819"
+  },
+  {
+   "source": "Seeking Alpha",
+   "category": "Bolsa",
+   "published": "30 Dec",
+   "title": "Seres Therapeutics stock rises on strategic review",
+   "summary": "",
+   "url": "https://seekingalpha.com/news/4687713-seres-therapeutics-stock-rises-on-strategic-review?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "source": "Seeking Alpha",
+   "category": "Banca central",
+   "published": "30 Dec",
+   "title": "SA analyst warns that Fed minutes signal a difficult 2027 ahead",
+   "summary": "",
+   "url": "https://seekingalpha.com/news/4687711-sa-analyst-warns-that-fed-minutes-signal-a-difficult-2027-ahead?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "source": "Seeking Alpha",
+   "category": "Bolsa",
+   "published": "30 Dec",
+   "title": "SLB shares on track to snap nine-session winning streak",
+   "summary": "",
+   "url": "https://seekingalpha.com/news/4687698-slb-shares-on-track-to-snap-nine-session-winning-streak?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "source": "Fed",
+   "category": "Banca central",
+   "published": "30 Dec",
+   "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+   "summary": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm"
   }
  ],
  "sources": [
@@ -772,5 +820,5 @@
  "editions": [
   "afternoon"
  ],
- "collectedAt": "2026-12-30T14:44:07.110Z"
+ "collectedAt": "2026-12-30T21:41:07.523Z"
 }
