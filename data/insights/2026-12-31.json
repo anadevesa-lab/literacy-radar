@@ -1,0 +1,117 @@
+{
+ "auto": true,
+ "date": "2026-12-31",
+ "basedOn": "2026-12-31T14:56:18.779Z",
+ "generatedAt": "2026-12-31T14:56:25.922Z",
+ "resumo": "Markets faced pressures at year-end from rising oil prices and inflation triggers. **Global assets** navigated mixed sentiment.",
+ "classes": [
+  {
+   "nome": "Equities",
+   "tendencia": "mixed",
+   "forca": 2,
+   "leitura": "Stocks slipped as surging oil and copper reignited inflation fears and tech doubts.",
+   "a_favor": [
+    "Compelling secular growth valuations",
+    "Optimistic outlook for double-digit gains"
+   ],
+   "riscos": [
+    "Potential interest rate hikes",
+    "Technology sector turbulence and AI rout"
+   ],
+   "perfil": "Suits investors with a higher risk tolerance and long-term horizon."
+  },
+  {
+   "nome": "Bonds",
+   "tendencia": "falling",
+   "forca": 1,
+   "leitura": "Treasury yields rose sharply and benchmark yields hit multi-year highs amid inflationary angst.",
+   "a_favor": [
+    "Higher yields offer better income entry points"
+   ],
+   "riscos": [
+    "Rising oil prices driving yields higher",
+    "Inflationary pressures eroding fixed returns"
+   ],
+   "perfil": "Suits cautious investors seeking regular income over capital growth."
+  },
+  {
+   "nome": "Commodities",
+   "tendencia": "rising",
+   "forca": 3,
+   "leitura": "Oil and copper surged due to new tariffs and geopolitical risks involving Iran.",
+   "a_favor": [
+    "Strong supply concerns pushing prices up",
+    "New US tariffs boosting refined metals"
+   ],
+   "riscos": [
+    "High volatility from sudden geopolitical shifts",
+    "Potential surplus in the oil market"
+   ],
+   "perfil": "Suits active investors looking for inflation hedges and high volatility."
+  },
+  {
+   "nome": "Cryptocurrencies",
+   "tendencia": "falling",
+   "forca": 1,
+   "leitura": "Bitcoin suffered a severe crisis, losing half its value and facing technological scrutiny.",
+   "a_favor": [
+    "High speculative interest during market cycles"
+   ],
+   "riscos": [
+    "Loss of market momentum and heavy losses",
+    "AI-identified vulnerabilities in underlying encryption"
+   ],
+   "perfil": "Suits aggressive speculators with extreme risk tolerance."
+  }
+ ],
+ "temas": [
+  "Inflation and interest rate impacts",
+  "Geopolitical risks in energy markets",
+  "Artificial intelligence sector volatility",
+  "Tariffs and industrial metal pricing"
+ ],
+ "ai": true,
+ "brief": {
+  "one_liner": "Markets wrap up the year with a bump as oil prices jump and central bank rates stay put.",
+  "number": {
+   "value": "2.75%",
+   "caption": "ECB deposit rate holding steady as we head into the new year"
+  },
+  "stories": [
+   {
+    "i": 44,
+    "title": "Oil jumps 6% on fresh Middle East tensions",
+    "whats_going_on": "Brent and WTI crude oil futures jumped roughly 6% on the final trading day of the year. The surge was triggered by reports that US President Donald Trump was considering major new military strikes on Iran.",
+    "what_it_means": "Geopolitical shocks in the Middle East routinely jolt energy markets, quickly pushing up costs for fuel and transport. Traders immediately react to supply risks, creating sudden volatility right as global markets close out the year.",
+    "why_care": "Higher oil prices eventually trickle down to everyday costs like petrol and heating, which can keep overall inflation sticky for households.",
+    "link": ""
+   },
+   {
+    "i": 43,
+    "title": "Copper prices surge as a new 15% US tariff hits",
+    "whats_going_on": "Copper futures rallied sharply after President Trump imposed a 15% US tariff on refined copper imports starting January 1. The duty is scheduled to double to 30% by 2028.",
+    "what_it_means": "Tariffs raise the immediate cost of importing key industrial raw materials into the United States. Manufacturers often pass these higher expenses down the supply chain to end consumers.",
+    "why_care": "Copper is used in everything from electronics to home building, meaning higher metal prices can quietly inflate the cost of everyday manufactured goods.",
+    "link": ""
+   },
+   {
+    "i": 1,
+    "title": "US benchmark bond yield heads for a 27-year high",
+    "whats_going_on": "The US Treasury market’s benchmark yield is on track to finish 2026 above 5%. This marks its highest year-end level since 2001, driven by persistent inflationary pressures and higher interest rates.",
+    "what_it_means": "Bond yields rise when investors demand higher returns to compensate for long-term inflation risks and borrowing costs. This sets a high baseline for global debt costs entering the new year.",
+    "why_care": "Higher global bond yields influence everything from corporate borrowing costs to mortgage rates around the world, keeping debt expensive.",
+    "link": ""
+   },
+   {
+    "i": 52,
+    "title": "Restaurant bankruptcies hit a record high in 2026",
+    "whats_going_on": "US restaurant bankruptcies climbed to a record high over the past year, with at least 790 establishments filing for restructuring. Businesses struggled under the combined weight of high operating costs and shifting consumer spending.",
+    "what_it_means": "Hospitality businesses operate on notoriously thin margins, making them acutely vulnerable to sustained inflation and expensive credit. When consumer wallets tighten, dining out is often the first luxury households cut.",
+    "why_care": "It serves as a stark reminder of how high living costs and expensive borrowing weigh heavily on small businesses and consumer-facing sectors.",
+    "link": ""
+   }
+  ],
+  "basedOn": "2026-12-31T14:56:18.779Z",
+  "generatedAt": "2026-12-31T14:56:41.929Z"
+ }
+}
