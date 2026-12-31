@@ -1,117 +1,208 @@
 {
  "auto": true,
  "date": "2026-12-31",
- "basedOn": "2026-12-31T14:56:18.779Z",
- "generatedAt": "2026-12-31T14:56:25.922Z",
- "resumo": "Markets faced pressures at year-end from rising oil prices and inflation triggers. **Global assets** navigated mixed sentiment.",
+ "basedOn": "2026-12-31T21:34:23.343Z",
+ "generatedAt": "2026-12-31T21:34:27.525Z",
+ "resumo": "Geopolitical friction and fresh tariffs pushed **energy and industrial metals higher**, whilst sovereign bond prices slipped as central banks signalled persistent inflation and further interest rate hikes.",
  "classes": [
   {
-   "nome": "Equities",
+   "nome": "Global Equities",
    "tendencia": "mixed",
    "forca": 2,
-   "leitura": "Stocks slipped as surging oil and copper reignited inflation fears and tech doubts.",
+   "leitura": "Major benchmarks showed divergent annual returns amid artificial intelligence uncertainties and higher interest rate expectations.",
    "a_favor": [
-    "Compelling secular growth valuations",
-    "Optimistic outlook for double-digit gains"
+    "European shares logged fourth annual gain",
+    "Canadian equities rose 11.4% annually"
    ],
    "riscos": [
-    "Potential interest rate hikes",
-    "Technology sector turbulence and AI rout"
+    "Persistent inflation stalling monetary easing",
+    "Geopolitical tensions and trade tariffs"
    ],
-   "perfil": "Suits investors with a higher risk tolerance and long-term horizon."
+   "perfil": "Suited to long-term investors seeking capital growth who can tolerate equity market volatility."
   },
   {
-   "nome": "Bonds",
-   "tendencia": "falling",
-   "forca": 1,
-   "leitura": "Treasury yields rose sharply and benchmark yields hit multi-year highs amid inflationary angst.",
-   "a_favor": [
-    "Higher yields offer better income entry points"
-   ],
-   "riscos": [
-    "Rising oil prices driving yields higher",
-    "Inflationary pressures eroding fixed returns"
-   ],
-   "perfil": "Suits cautious investors seeking regular income over capital growth."
-  },
-  {
-   "nome": "Commodities",
+   "nome": "Crude Oil",
    "tendencia": "rising",
    "forca": 3,
-   "leitura": "Oil and copper surged due to new tariffs and geopolitical risks involving Iran.",
+   "leitura": "Crude oil jumped 6% following reports of potential military strikes on Iran, heading for strong annual gains.",
    "a_favor": [
-    "Strong supply concerns pushing prices up",
-    "New US tariffs boosting refined metals"
+    "Heightened Middle Eastern geopolitical tensions",
+    "Biggest annual gain in five years"
    ],
    "riscos": [
-    "High volatility from sudden geopolitical shifts",
-    "Potential surplus in the oil market"
+    "Supply shocks harming broader growth",
+    "High volatility driven by political headlines"
    ],
-   "perfil": "Suits active investors looking for inflation hedges and high volatility."
+   "perfil": "Suited to tactical investors comfortable with sharp commodity price fluctuations."
   },
   {
-   "nome": "Cryptocurrencies",
-   "tendencia": "falling",
-   "forca": 1,
-   "leitura": "Bitcoin suffered a severe crisis, losing half its value and facing technological scrutiny.",
+   "nome": "Industrial Metals",
+   "tendencia": "rising",
+   "forca": 3,
+   "leitura": "Copper futures rallied sharply after the imposition of a 15% import tariff, which rises to 30% in 2028.",
    "a_favor": [
-    "High speculative interest during market cycles"
+    "Tariff implementation tightening imported supplies",
+    "Industrial demand for raw materials"
    ],
    "riscos": [
-    "Loss of market momentum and heavy losses",
-    "AI-identified vulnerabilities in underlying encryption"
+    "Trade policy friction increasing costs",
+    "Economic slowdown dampening manufacturing activity"
    ],
-   "perfil": "Suits aggressive speculators with extreme risk tolerance."
+   "perfil": "Suited to specialised investors seeking exposure to tangible assets and industrial demand."
+  },
+  {
+   "nome": "Government Bonds",
+   "tendencia": "falling",
+   "forca": 2,
+   "leitura": "Prices weakened as the US ten-year yield climbed past 5.15% alongside hawkish central bank minutes.",
+   "a_favor": [
+    "Yields reaching attractive multi-year levels",
+    "Predictable fixed income payments"
+   ],
+   "riscos": [
+    "Openness to larger rate hikes",
+    "Stalled progress on taming inflation"
+   ],
+   "perfil": "Suited to defensive investors seeking regular income alongside capital preservation."
+  },
+  {
+   "nome": "Cash and Deposits",
+   "tendencia": "steady",
+   "forca": 2,
+   "leitura": "Cash yields remain supported as central banks maintain restrictive policy rates to combat stubborn inflation.",
+   "a_favor": [
+    "ECB deposit rate at 2.75%",
+    "Capital security without price fluctuation"
+   ],
+   "riscos": [
+    "Euro area inflation at 3.7%",
+    "Real purchasing power erosion"
+   ],
+   "perfil": "Suited to risk-averse savers prioritising liquidity and nominal capital protection."
   }
  ],
  "temas": [
-  "Inflation and interest rate impacts",
-  "Geopolitical risks in energy markets",
-  "Artificial intelligence sector volatility",
-  "Tariffs and industrial metal pricing"
+  "Understanding the inverse relationship between bond yields and prices",
+  "How trade tariffs and geopolitics influence commodity prices",
+  "Assessing real returns on cash deposits in inflationary periods",
+  "Diversifying investment portfolios across distinct asset classes"
  ],
  "ai": true,
  "brief": {
-  "one_liner": "Markets wrap up the year with a bump as oil prices jump and central bank rates stay put.",
+  "one_liner": "As 2026 wraps up, oil spikes, central bankers eye further rate rises, and European shares quietly toast another winning year.",
   "number": {
-   "value": "2.75%",
-   "caption": "ECB deposit rate holding steady as we head into the new year"
+   "value": "6%",
+   "caption": "The single-day jump in oil prices amid fresh geopolitical tensions."
   },
   "stories": [
    {
-    "i": 44,
-    "title": "Oil jumps 6% on fresh Middle East tensions",
-    "whats_going_on": "Brent and WTI crude oil futures jumped roughly 6% on the final trading day of the year. The surge was triggered by reports that US President Donald Trump was considering major new military strikes on Iran.",
-    "what_it_means": "Geopolitical shocks in the Middle East routinely jolt energy markets, quickly pushing up costs for fuel and transport. Traders immediately react to supply risks, creating sudden volatility right as global markets close out the year.",
-    "why_care": "Higher oil prices eventually trickle down to everyday costs like petrol and heating, which can keep overall inflation sticky for households.",
-    "link": ""
+    "i": 10,
+    "title": "Fed minutes suggest interest rate cuts are on ice",
+    "whats_going_on": "Minutes from the Federal Reserve's December meeting reveal officials are weighing further interest rate hikes, with some policymakers open to half-point increases. Progress on cooling price rises has reportedly stalled against the US central bank's 2% target. Financial markets had previously hoped borrowing costs would ease across 2027.",
+    "what_it_means": "Central bankers worry that stubborn price pressures could reignite if monetary policy loosens too quickly. When the world's most influential central bank talks tough, it dampens expectations for global monetary easing.",
+    "why_care": "Higher US rates tend to keep global borrowing costs elevated, which can influence mortgage pricing and yields on savings accounts worldwide."
    },
    {
-    "i": 43,
-    "title": "Copper prices surge as a new 15% US tariff hits",
-    "whats_going_on": "Copper futures rallied sharply after President Trump imposed a 15% US tariff on refined copper imports starting January 1. The duty is scheduled to double to 30% by 2028.",
-    "what_it_means": "Tariffs raise the immediate cost of importing key industrial raw materials into the United States. Manufacturers often pass these higher expenses down the supply chain to end consumers.",
-    "why_care": "Copper is used in everything from electronics to home building, meaning higher metal prices can quietly inflate the cost of everyday manufactured goods.",
-    "link": ""
+    "i": 3,
+    "title": "Crude awakening as oil prices jump on Iran reports",
+    "whats_going_on": "Brent and West Texas Intermediate crude surged by 6% following reports that the White House is considering military strikes on Iran. The spike puts crude oil on track for its biggest annual gain in five years. Geopolitical risks in key shipping and production regions quickly fed through into international energy contracts.",
+    "what_it_means": "Energy markets react swiftly to any perceived threat to Middle Eastern supply lines. Sustained increases in crude prices raise transport costs and feed directly into headline inflation figures.",
+    "why_care": "Costlier crude tends to trickle down into petrol pumps and household utility bills, eating into disposable cash and eroding real returns on savings."
    },
    {
-    "i": 1,
-    "title": "US benchmark bond yield heads for a 27-year high",
-    "whats_going_on": "The US Treasury market’s benchmark yield is on track to finish 2026 above 5%. This marks its highest year-end level since 2001, driven by persistent inflationary pressures and higher interest rates.",
-    "what_it_means": "Bond yields rise when investors demand higher returns to compensate for long-term inflation risks and borrowing costs. This sets a high baseline for global debt costs entering the new year.",
-    "why_care": "Higher global bond yields influence everything from corporate borrowing costs to mortgage rates around the world, keeping debt expensive.",
-    "link": ""
+    "i": 2,
+    "title": "Copper charges higher after fresh US import tariffs",
+    "whats_going_on": "Copper futures rallied sharply after Donald Trump announced a 15% tariff on refined copper imports starting 1 January. The duty is scheduled to step up to 30% by 2028. Traders rushed to price in the sudden disruption to industrial supply chains.",
+    "what_it_means": "Copper is an essential metal for everything from electrical wiring to renewable infrastructure and electronics. Imposing import levies raises production expenses for manufacturers, which are typically passed down the value chain.",
+    "why_care": "Rising industrial metal prices can make everyday durable goods pricier, demonstrating how commodity market swings quietly affect consumer living costs."
    },
    {
     "i": 52,
-    "title": "Restaurant bankruptcies hit a record high in 2026",
-    "whats_going_on": "US restaurant bankruptcies climbed to a record high over the past year, with at least 790 establishments filing for restructuring. Businesses struggled under the combined weight of high operating costs and shifting consumer spending.",
-    "what_it_means": "Hospitality businesses operate on notoriously thin margins, making them acutely vulnerable to sustained inflation and expensive credit. When consumer wallets tighten, dining out is often the first luxury households cut.",
-    "why_care": "It serves as a stark reminder of how high living costs and expensive borrowing weigh heavily on small businesses and consumer-facing sectors.",
-    "link": ""
+    "title": "European shares quietly secure four years of gains",
+    "whats_going_on": "European stock markets ended 2026 on a steady note, locking in their fourth consecutive year of annual gains. This comes even as euro area inflation stood at 3.7% in November. Investors drew comfort from resilient corporate earnings and steady dividend payouts across the continent.",
+    "what_it_means": "Equities have managed to navigate shifting interest rates, with the ECB deposit rate sitting at 2.75%. Steady corporate performance helped offset broader geopolitical and macroeconomic anxieties over the past twelve months.",
+    "why_care": "For long-term pension holders and retail savers, multi-year equity resilience illustrates the potential benefits of staying invested through periodic market wobbles."
    }
   ],
-  "basedOn": "2026-12-31T14:56:18.779Z",
-  "generatedAt": "2026-12-31T14:56:41.929Z"
+  "basedOn": "2026-12-31T21:34:23.343Z",
+  "generatedAt": "2026-12-31T21:34:52.298Z"
+ },
+ "pack": {
+  "carousel": {
+   "title": "Why European shares quietly defied inflation",
+   "slides": [
+    {
+     "kind": "hook",
+     "h": "Why your **pension** quietly grew today",
+     "big": "",
+     "t": ""
+    },
+    {
+     "kind": "stat",
+     "h": "Prices rose fast across the **eurozone**",
+     "big": "3.7%",
+     "t": "Euro area inflation stood at 3.7% in November."
+    },
+    {
+     "kind": "point",
+     "h": "Yet **shares** secured four green years",
+     "big": "",
+     "t": "Solid company earnings and dividends kept European stock markets climbing steadily."
+    },
+    {
+     "kind": "myth",
+     "h": "\"Tough times mean market **losses**\"",
+     "big": "",
+     "t": "Shares can quietly rise even when economic headlines feel gloomy."
+    },
+    {
+     "kind": "point",
+     "h": "Patience pays for your **investments**",
+     "big": "",
+     "t": "Time in the market helps, though past performance never guarantees future returns."
+    },
+    {
+     "kind": "cta",
+     "h": "**Bookmark** this for your future self",
+     "big": "",
+     "t": "Follow PaperMint for daily finance news made simple."
+    }
+   ]
+  },
+  "linkedin": "Headlines rarely match the reality in your pension pot.\n\nWhile news feeds spent 2026 tracking inflation battles and geopolitical friction, European stock markets quietly closed out their fourth consecutive year of annual gains.\n\nThis steady climb came despite euro area inflation sitting at 3.7% in November. Corporate earnings remained resilient, and steady dividend payouts offered support across the continent. Meanwhile, higher borrowing costs linger as US rate cuts stall and oil prices jump 6% amid Middle East tensions.\n\nFor everyday savers, this year-end milestone offers a practical lesson. It is easy to sit on the sidelines when headlines turn gloomy, waiting for the perfect moment. But timing markets is notoriously tricky. History shows that broad equity markets can build value even through persistent headwinds.\n\nOf course, past performance is not a guide to future returns, and market wobbles will always test your nerve. But maintaining a diversified, long-term plan often does the heavy lifting while the noise plays out.\n\n#Investing #PersonalFinance #StockMarkets",
+  "reel": {
+   "hook": "European shares just did something surprising in 2026.",
+   "script": [
+    "Despite sticky inflation and rising global tensions, European stock markets just finished their fourth straight year of gains.",
+    "Solid company earnings and dependable dividends kept markets ticking upwards.",
+    "At the same time, inflation in the euro area stood at 3.7% in November.",
+    "This shows why trying to time the market based on gloomy news rarely works.",
+    "Remember that past performance is not a guide to future returns, but patient investing usually wins the day."
+   ],
+   "caption": "European shares secured four years of gains despite stubborn inflation. Patience often beats trying to time the market."
+  },
+  "faq": [
+   {
+    "q": "Why did European shares rise if inflation is still high?",
+    "a": "European companies managed to maintain solid earnings and pay steady dividends throughout the year. Strong business fundamentals helped offset the pressure of 3.7% inflation in the euro area. However, past performance is not a guide to future returns."
+   },
+   {
+    "q": "What does the Federal Reserve's pause on rate cuts mean for me?",
+    "a": "When the US central bank keeps interest rates high, borrowing costs worldwide often stay elevated too. This can keep mortgage rates from falling quickly, but it also means savings accounts may continue offering competitive interest."
+   },
+   {
+    "q": "Why do crude oil price jumps affect everyday household budgets?",
+    "a": "Oil prices jumped 6% following reports of potential military strikes on Iran. Because crude fuels transportation and manufacturing, higher oil costs quickly feed into petrol prices and utility bills. This leaves households with less disposable cash to save."
+   },
+   {
+    "q": "How do copper import tariffs impact the cost of normal goods?",
+    "a": "The US introduced a 15% tariff on refined copper imports, pushing metal futures higher. Copper is essential for electronics, plumbing, and appliances, so higher prices make manufacturing these goods more expensive. Consumers may eventually see these extra costs reflected on shop shelves."
+   },
+   {
+    "q": "Should I wait for markets to calm down before investing?",
+    "a": "Trying to time the market based on daily headlines is very difficult, as market gains often occur unexpectedly during uncertain periods. Holding a diversified portfolio over the long run helps smooth out short-term turbulence. Always remember that investments can fall as well as rise."
+   }
+  ],
+  "generatedAt": "2026-12-31T21:35:18.990Z"
  }
 }

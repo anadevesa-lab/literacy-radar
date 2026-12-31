@@ -2,334 +2,6 @@
  "date": "2026-12-31",
  "items": [
   {
-   "source": "Bloomberg",
-   "category": "Inflação",
-   "published": "31 Dec",
-   "title": "US Benchmark Yield Set to End 2026 at Highest in 27 Years",
-   "summary": "The US Treasury market’s benchmark yield is set to end the year above 5% for the first time since 2001, capping a yearly increase driven by inflationary angst and higher interest rates.",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-31/the-us-benchmark-yield-is-set-to-end-the-year-at-25-year-peak"
-  },
-  {
-   "source": "Bloomberg",
-   "category": "Banca central",
-   "published": "31 Dec",
-   "title": "S&P 500 Heads for 4th Quarter with No Winning Month",
-   "summary": "US stock futures and Treasuries fell as crude oil climbed on the last day of the year, with escalating tensions in the Middle East, doubts over the technology sector and Federal Reserve interest-rate ",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-31/s-p-500-heads-for-4th-quarter-with-no-winning-month-video"
-  },
-  {
-   "source": "Bloomberg",
-   "category": "Tecnologia",
-   "published": "31 Dec",
-   "title": "'Still in Early Innings for AI,' Says Maria Llerena",
-   "summary": "Maria Llerena, Director of Research at Domini Impact Investments, discusses the AI trade in 2026 and where traders should look as they head into 2027. (Source: Bloomberg)",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-31/-still-in-early-innings-for-ai-says-maria-llerena-video"
-  },
-  {
-   "source": "Bloomberg",
-   "category": "Inflação",
-   "published": "31 Dec",
-   "title": "US Stocks Slip as Surging Copper, Oil Reignite Inflation Fears",
-   "summary": "US stocks fell into a fourth day on Thursday as investors assessed a fresh spate of inflation triggers, with copper prices soaring on new US tariffs and oil jumping on a report that President Donald T",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-31/us-futures-slump-as-surging-copper-oil-reignite-inflation-fears"
-  },
-  {
-   "source": "Bloomberg",
-   "category": "Banca central",
-   "published": "30 Dec",
-   "title": "Oil Surge Weighs on Stocks and Bonds Into Year-End: Markets Wrap",
-   "summary": "US stocks and Treasuries fell as crude oil climbed on the last day of the year, with tensions in the Middle East, doubts over the technology sector and potential Federal Reserve interest-rate hikes cl",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-30/stock-market-today-dow-s-p-live-updates"
-  },
-  {
-   "source": "Bloomberg",
-   "category": "Fundos",
-   "published": "31 Dec",
-   "title": "Clash of the ETF Titans: BlackRock and Vanguard",
-   "summary": "On this episode, we revisit&nbsp;our&nbsp;live conversation in June with Vanguard’s Jonathan Cleborne&nbsp;and BlackRock’s Manuela Sperandeo.",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-31/clash-of-the-etf-titans-blackrock-and-vanguard"
-  },
-  {
-   "source": "Bloomberg",
-   "category": "Economia",
-   "published": "31 Dec",
-   "title": "US Initial Jobless Claims Muted at 188,000 in Christmas Week",
-   "summary": "Applications for US unemployment benefits remained near historic lows last week as disruptions to state unemployment insurance systems from cyberattacks continued to cloud the numbers.",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-31/us-initial-jobless-claims-muted-at-188-000-in-christmas-week"
-  },
-  {
-   "source": "Bloomberg",
-   "category": "Fundos",
-   "published": "31 Dec",
-   "title": "Corporate Profitability at a Discount to Start 2027, Jablonski Says",
-   "summary": "Sylvia Jablonski, CIO at Defiance ETFs, says investors are finding compelling secular growth at more reasonable valuations as she still sees a bull case for equities into the new year. She speaks on “",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-31/profitability-at-a-discount-to-start-2027-jablonski-video"
-  },
-  {
-   "source": "Bloomberg",
-   "category": "Mercados",
-   "published": "31 Dec",
-   "title": "Trump Signs 15-Year Ban on Chinese Cars in US Market",
-   "summary": "President Donald Trump signed the Connected Vehicle Security Act on Wednesday prohibiting Chinese automobiles from being imported, sold and manufactured in the US for 15 years, according to people fam",
-   "url": "https://www.bloomberg.com/news/videos/2026-12-31/trump-signs-15-year-ban-on-chinese-cars-in-us-market-video"
-  },
-  {
-   "source": "Bloomberg",
-   "category": "Mercados",
-   "published": "30 Dec",
-   "title": "Oil Market Braces for Surplus as Year Ends With Fresh Iran Risk",
-   "summary": "Oil is closing out 2026 with a jolt, as prices were lifted on the last day of trading by a report that the US may resume attacks on Iran, leaving the market to brace for a new year that promises both ",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-30/oil-market-braces-for-2027-surplus-after-a-year-beset-by-crises"
-  },
-  {
-   "source": "Financial Times",
-   "category": "Mercados",
-   "published": "31 Dec",
-   "title": "Oil rises as Trump considers new strikes on Iran",
-   "summary": "US president is weighing military action but has yet to make a final decision",
-   "url": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1"
-  },
-  {
-   "source": "Financial Times",
-   "category": "Bolsa",
-   "published": "31 Dec",
-   "title": "Missing the cut: how Wall Street’s bid to revive LIV Golf unravelled",
-   "summary": "BC Partners saw opportunity in Saudi Arabia’s $5bn misadventure but could not overcome the sport’s cauldron of rivalries",
-   "url": "https://www.ft.com/content/e127fbc7-1ce8-4d12-86cf-592f4e77b16e?syn-25a6b1a6=1"
-  },
-  {
-   "source": "Financial Times",
-   "category": "Mercados",
-   "published": "31 Dec",
-   "title": "Q&A: What happens next if you’re in line for car finance compensation?",
-   "summary": "The FCA will not defend legal challenges to its motor finance compensation scheme, leaving consumers to seek redress directly from individual lenders.",
-   "url": "https://www.ft.com/content/11cff6c9-36ff-41e1-82c3-6b03ef95089b"
-  },
-  {
-   "source": "Financial Times",
-   "category": "Mercados",
-   "published": "31 Dec",
-   "title": "Copper surges after Trump imposes new tariff",
-   "summary": "15% levy on refined metal to take effect in January",
-   "url": "https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b?syn-25a6b1a6=1"
-  },
-  {
-   "source": "Financial Times",
-   "category": "Bolsa",
-   "published": "31 Dec",
-   "title": "UK stocks’ biggest winners and losers of 2026",
-   "summary": "‘Picks and shovels’ suppliers to AI companies shone, along with the FTSE’s champions in oil and gas",
-   "url": "https://www.ft.com/content/cdfd67d5-3ecd-47f8-9827-5bf367d0e473?syn-25a6b1a6=1"
-  },
-  {
-   "source": "Financial Times",
-   "category": "Tecnologia",
-   "published": "31 Dec",
-   "title": "Humans are still needed as AI credit analysis accelerates",
-   "summary": "Even the best tool cannot replace the need for a reader’s own understanding of local documents",
-   "url": "https://www.ft.com/content/f82cbd14-56ca-46f8-8f42-024631de187a"
-  },
-  {
-   "source": "Financial Times",
-   "category": "Fundos",
-   "published": "31 Dec",
-   "title": "‘Beaten and exhausted’: hedge funds suffer in AI rout",
-   "summary": "Managers are on track for their worst year since 2022 tech stock sell-off",
-   "url": "https://www.ft.com/content/90747535-c5b4-4a80-871f-792f4df55066?syn-25a6b1a6=1"
-  },
-  {
-   "source": "Financial Times",
-   "category": "Mercados",
-   "published": "31 Dec",
-   "title": "Predictions for the world in 2027",
-   "summary": "FT writers’ predictions on topics ranging from the likelihood of a Trump impeachment to whether Manchester City will be relegated",
-   "url": "https://www.ft.com/content/04c9176e-7659-44b5-a141-0862b6129a28"
-  },
-  {
-   "source": "Financial Times",
-   "category": "Mercados",
-   "published": "31 Dec",
-   "title": "Fines from UK financial watchdog fall to lowest level since 2007",
-   "summary": "Drop comes despite regulator’s commitment to deter fraud and other misconduct",
-   "url": "https://www.ft.com/content/a4e98f4c-c260-48ee-afb4-e0282dca9de1?syn-25a6b1a6=1"
-  },
-  {
-   "source": "Financial Times",
-   "category": "Bolsa",
-   "published": "31 Dec",
-   "title": "Activist short sellers enjoy revival as AI trade unravels",
-   "summary": "Biggest fall since 2022 in shares of companies targeted by campaigners",
-   "url": "https://www.ft.com/content/54b703a2-39d9-42c5-94cc-7222caf99e3a?syn-25a6b1a6=1"
-  },
-  {
-   "source": "Wall Street Journal",
-   "category": "Bolsa",
-   "published": "31 Dec",
-   "title": "Stock Market Today: Trump Drives Markets With Oil and Copper Jump",
-   "summary": "Stocks retreat in final session of year",
-   "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-31-2026?mod=rss_markets_main"
-  },
-  {
-   "source": "Wall Street Journal",
-   "category": "Mercados",
-   "published": "31 Dec",
-   "title": "Bitcoin Has Flunked Every Test",
-   "summary": "A tough year for the cryptocurrency highlights that it has yet to deliver on its many promises.",
-   "url": "https://www.wsj.com/finance/currencies/bitcoin-has-flunked-every-test-a316eaee?mod=rss_markets_main"
-  },
-  {
-   "source": "Wall Street Journal",
-   "category": "Bolsa",
-   "published": "31 Dec",
-   "title": "Turbulence in the AI Trade Has Barely Dented Wall Street&#x2019;s Optimistic Outlook",
-   "summary": "Investors and analysts are banking on double-digit stock gains in 2027, even after a bruising quarter for the market and expectations of cooler earnings growth.",
-   "url": "https://www.wsj.com/finance/stocks/turbulence-in-the-ai-trade-has-barely-dented-wall-streets-optimistic-outlook-f6f4d108?mod=rss_markets_main"
-  },
-  {
-   "source": "Wall Street Journal",
-   "category": "Mercados",
-   "published": "31 Dec",
-   "title": "Weil Gotshal Was the Bankruptcy Expert. Its Own Wind-Down Is Getting Messy.",
-   "summary": "Former partners at the once-venerable law firm are lawyering up, concerned that not everyone will get paid what they are owed.",
-   "url": "https://www.wsj.com/finance/weil-gotshal-was-the-bankruptcy-expert-its-own-wind-down-is-getting-messy-c339c2c4?mod=rss_markets_main"
-  },
-  {
-   "source": "Wall Street Journal",
-   "category": "Habitação",
-   "published": "30 Dec",
-   "title": "How the Democrats Plan to Level Their Sights on Wall Street",
-   "summary": "Democrats are preparing actions on credit cards, private equity and housing as they take control of Congress.",
-   "url": "https://www.wsj.com/finance/regulation/how-the-democrats-plan-to-level-their-sights-on-wall-street-7f47fce9?mod=rss_markets_main"
-  },
-  {
-   "source": "Wall Street Journal",
-   "category": "Mercados",
-   "published": "30 Dec",
-   "title": "Bitcoin Is in Crisis Mode After Losing Half Its Value This Year",
-   "summary": "The biggest and oldest cryptocurrency is about to turn 18&#x2014;and looks like it&#x2019;s lost its mojo",
-   "url": "https://www.wsj.com/finance/currencies/how-bitcoin-lost-its-mojo-3d0c6bd5?mod=rss_markets_main"
-  },
-  {
-   "source": "Wall Street Journal",
-   "category": "Mercados",
-   "published": "30 Dec",
-   "title": "Sumitomo Mitsui to Take Control of India&#x2019;s Yes Bank",
-   "summary": "Sumitomo Mitsui Banking Corp. plans to take control of Yes Bank through a merger of its Indian branches with the Indian lender and a capital injection of up to $5.7 billion.",
-   "url": "https://www.wsj.com/finance/banking/sumitomo-mitsui-to-take-control-of-indias-yes-bank-4f838dae?mod=rss_markets_main"
-  },
-  {
-   "source": "Wall Street Journal",
-   "category": "Mercados",
-   "published": "31 Dec",
-   "title": "Oil Bounces Back as Trump Said Considering Iran Strikes",
-   "summary": "Oil futures recovered much of this week&#x2019;s losses on reports that President Trump is weighing the possibility of renewing strikes on Iran.",
-   "url": "https://www.wsj.com/finance/commodities-futures/oil-prices-bounce-back-on-worries-about-fresh-u-s-strikes-8a542ec5?mod=rss_markets_main"
-  },
-  {
-   "source": "Wall Street Journal",
-   "category": "Obrigações",
-   "published": "31 Dec",
-   "title": "U.S. Treasury Yields Rise as Oil Climbs",
-   "summary": "U.S. Treasury yields rose sharply as Brent crude futures jumped on news that President Trump is weighing new strikes against Iran.",
-   "url": "https://www.wsj.com/finance/treasury-yields-jump-as-oil-prices-rise-73b94106?mod=rss_markets_main"
-  },
-  {
-   "source": "Wall Street Journal",
-   "category": "Bolsa",
-   "published": "31 Dec",
-   "title": "Democrats Taking Control of Congress to Put Critical Focus on Wall Street",
-   "summary": "Some of the best analysis and insight on investing, the wealth-management business and more.",
-   "url": "https://www.wsj.com/finance/investing/democrats-taking-control-of-congress-to-put-critical-focus-on-wall-street-5d2343ff?mod=rss_markets_main"
-  },
-  {
-   "source": "Wall Street Journal",
-   "category": "Mercados",
-   "published": "31 Dec",
-   "title": "U.S. Urges Faster Exit From Older Encryption After AI Finds Flaws",
-   "summary": "The NSA and cybersecurity agencies confirmed that AI has identified potential weaknesses in the math underlying a type of encryption used by web browsers and bitcoin.",
-   "url": "https://www.wsj.com/tech/ai/u-s-urges-faster-exit-from-older-encryption-after-ai-finds-flaws-2cd3f98c?mod=rss_Technology"
-  },
-  {
-   "source": "Wall Street Journal",
-   "category": "Tecnologia",
-   "published": "31 Dec",
-   "title": "Tech That Will Change Your Life in 2027",
-   "summary": "From vibe coding and AI agents to humanoid robots and 21st-century military tech, we&#x2019;ll witness rapid evolution in the year to come.",
-   "url": "https://www.wsj.com/tech/tech-predictions-2027-ai-robotaxis-robots-regulation-c6b374a7?mod=rss_Technology"
-  },
-  {
-   "source": "Wall Street Journal",
-   "category": "Mercados",
-   "published": "30 Dec",
-   "title": "Bitcoin Is Almost 18. It&#x2019;s Having a Midlife Crisis.",
-   "summary": "Plus, Meta&#x2019;s AI chief apologizes for disparaging remarks, and another social-media company pays up.",
-   "url": "https://www.wsj.com/tech/bitcoin-is-almost-18-its-having-a-midlife-crisis-669f2558?mod=rss_Technology"
-  },
-  {
-   "source": "Wall Street Journal",
-   "category": "Tecnologia",
-   "published": "30 Dec",
-   "title": "Meta&#x2019;s AI Chief Under Fire for Remarks Disparaging Humans",
-   "summary": "Alexandr Wang said language he used &#x201c;was totally dumb and wrong.&#x201d; Meta has predicted AI will empower individuals and businesses.",
-   "url": "https://www.wsj.com/tech/ai/metas-ai-chief-under-fire-for-remarks-disparaging-humans-fed8d3df?mod=rss_Technology"
-  },
-  {
-   "source": "Wall Street Journal",
-   "category": "Tecnologia",
-   "published": "30 Dec",
-   "title": "How Ukraine Became a Testing Ground for AI Therapists",
-   "summary": "Watch how Ukrainians are using artificial-intelligence chatbots to cope with the mental toll of the war.",
-   "url": "https://www.wsj.com/tech/ai/how-ukraine-became-a-testing-ground-for-ai-therapists-560e1764?mod=rss_Technology"
-  },
-  {
-   "source": "Wall Street Journal",
-   "category": "Tecnologia",
-   "published": "30 Dec",
-   "title": "America&#x2019;s Car Dealers Have Finally Run Into a Negotiator They Can&#x2019;t Wear Down",
-   "summary": "Auto dealers find themselves pitted against AI bots that can&#x2019;t be worn down by the usual tactics.",
-   "url": "https://www.wsj.com/business/retail/americas-car-dealers-have-finally-run-into-a-negotiator-they-cant-wear-down-172b8bab?mod=rss_Technology"
-  },
-  {
-   "source": "Wall Street Journal",
-   "category": "Tecnologia",
-   "published": "30 Dec",
-   "title": "Opinion | Help! I Lost My Voice to AI",
-   "summary": "A teacher argues that writers can use artificial intelligence to hone rather than obscure their style.",
-   "url": "https://www.wsj.com/opinion/help-i-lost-my-voice-to-ai-7613763e?mod=rss_Technology"
-  },
-  {
-   "source": "Wall Street Journal",
-   "category": "Economia",
-   "published": "30 Dec",
-   "title": "The Cheap Smartphone Is Dead",
-   "summary": "The high price of memory chips, triggered by the artificial-intelligence boom, has killed the budget smartphone.",
-   "url": "https://www.wsj.com/tech/the-cheap-smartphone-is-dead-9ea46289?mod=rss_Technology"
-  },
-  {
-   "source": "The Economist",
-   "category": "Mercados",
-   "published": "30 Dec",
-   "title": "In praise of pessimistic newspapers",
-   "summary": "Why do the media report more bad news than good?",
-   "url": "https://www.economist.com/finance-and-economics/2026/12/30/in-praise-of-pessimistic-newspapers"
-  },
-  {
-   "source": "The Economist",
-   "category": "Bolsa",
-   "published": "30 Dec",
-   "title": "Which stock markets did best in 2026?",
-   "summary": "Eastern European bourses were at the head of the field",
-   "url": "https://www.economist.com/finance-and-economics/2026/12/30/which-stock-markets-did-best-in-2026"
-  },
-  {
-   "source": "The Economist",
-   "category": "Mercados",
-   "published": "30 Dec",
-   "title": "China’s modest tax reform reveals a worrying lack of fiscal courage",
-   "summary": "Local governments need a new source of revenue",
-   "url": "https://www.economist.com/finance-and-economics/2026/12/30/chinas-modest-tax-reform-reveals-a-worrying-lack-of-fiscal-courage"
-  },
-  {
    "source": "The Economist",
    "category": "Tecnologia",
    "published": "30 Dec",
@@ -800,6 +472,334 @@
    "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
    "summary": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm"
+  },
+  {
+   "source": "Bloomberg",
+   "category": "Inflação",
+   "published": "31 Dec",
+   "title": "'Concerned' Over Trump's Pressure on AI Trade, says Gary Gensler",
+   "summary": "The S&P 500 is on track for a historically weak year-end. The gauge was down about 1.5% month-to-date as of midday; if it closes out the month with a decline, it will be the first time the S&P 500 dro",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-31/gary-gensler-concerned-about-trump-s-pressure-on-ai-video"
+  },
+  {
+   "source": "Bloomberg",
+   "category": "Bolsa",
+   "published": "31 Dec",
+   "title": "S&P 500 Sinks to Key Options Level as Expiration Approaches",
+   "summary": "The drop in stocks Thursday took the S&P 500 down to a large options position that expires at the end of the session, potentially adding volatility to already-thin year-end trading.",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-31/s-p-500-sinks-toward-key-options-level-as-expiration-approaches"
+  },
+  {
+   "source": "Bloomberg",
+   "category": "Habitação",
+   "published": "31 Dec",
+   "title": "Trump Weighs Additional Iran Strikes",
+   "summary": "President Donald Trump has repeatedly threatened to bomb Pickaxe Mountain, a heavily fortified underground complex in Iran suspected of housing nuclear-related facilities. While it’s not clear what th",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-31/trump-weighs-additional-iran-strikes-video"
+  },
+  {
+   "source": "Bloomberg",
+   "category": "Obrigações",
+   "published": "31 Dec",
+   "title": "Are Hedge Funds a Growing Risk to the Financial System?",
+   "summary": "Hedge funds are playing a bigger role in the US Treasury market, but does better risk management make the financial system safer? Lou Crandall, chief economist at Wrightson ICAP, joins Tracy Alloway a",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-31/are-hedge-funds-a-growing-risk-to-the-financial-system-video"
+  },
+  {
+   "source": "Bloomberg",
+   "category": "Banca central",
+   "published": "31 Dec",
+   "title": "Dollar Extends Rally to Reach Highest Level Since March 2025",
+   "summary": "The dollar extended its rally on the final day of the year to reach its highest level since March 2025, as a jump in oil prices fanned inflation concerns and cemented expectations for further Federal ",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-31/dollar-extends-rally-to-reach-highest-level-since-march-2025"
+  },
+  {
+   "source": "Bloomberg",
+   "category": "Bolsa",
+   "published": "31 Dec",
+   "title": "The CEO Job Is Being Rewritten",
+   "summary": "The job of a corporate leader is no longer just about delivering business results. Ivanhoe Electric Executive Chairman Robert Friedland, HealthEquity CEO Scott Cutler and BHS CEO Bess Freedman discuss",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-31/the-ceo-job-is-being-rewritten-video"
+  },
+  {
+   "source": "Financial Times",
+   "category": "Bolsa",
+   "published": "31 Dec",
+   "title": "US stocks post slim gains in worst year since 2022",
+   "summary": "Rising interest rates and worries over AI spending have brought a storming rally to a screeching halt",
+   "url": "https://www.ft.com/content/7c30454e-41ca-47d1-a855-e5093e6a6459?syn-25a6b1a6=1"
+  },
+  {
+   "source": "Wall Street Journal",
+   "category": "Bolsa",
+   "published": "31 Dec",
+   "title": "Markets Cap a Tumultuous Year With a New Bout of Uncertainty",
+   "summary": "Oil&#x2019;s global benchmark price ends up 48% for the year, as Nasdaq closes more than 11% lower than its October high.",
+   "url": "https://www.wsj.com/finance/commodities-futures/markets-cap-a-tumultuous-year-with-a-new-bout-of-uncertainty-c137be26?mod=rss_markets_main"
+  },
+  {
+   "source": "Wall Street Journal",
+   "category": "Mercados",
+   "published": "31 Dec",
+   "title": "Inside the $19 Billion Overhaul of New York&#x2019;s JFK International",
+   "summary": "Watch WSJ&#x2019;s exclusive look inside how New York is overhauling America&#x2019;s busiest international gateway with private money for new Terminals 1 and 6.",
+   "url": "https://www.wsj.com/business/logistics/inside-the-19-billion-overhaul-of-new-yorks-jfk-international-f009c5c0?mod=rss_markets_main"
+  },
+  {
+   "source": "Wall Street Journal",
+   "category": "Tecnologia",
+   "published": "31 Dec",
+   "title": "FAA Inks Deal for Stake in AI Technology Contractor",
+   "summary": "The agreement allows the U.S. government to own up to 10% of startup Air Space Intelligence, the provider of an air-traffic management tool.",
+   "url": "https://www.wsj.com/business/airlines/faa-inks-deal-for-stake-in-ai-technology-contractor-cae73411?mod=rss_Technology"
+  },
+  {
+   "source": "Wall Street Journal",
+   "category": "Tecnologia",
+   "published": "31 Dec",
+   "title": "Opinion | What to Watch Out for in 2027",
+   "summary": "The AI boom, a French election and other known unknowns.",
+   "url": "https://www.wsj.com/opinion/what-to-watch-out-for-in-2027-80d77719?mod=rss_Technology"
+  },
+  {
+   "source": "CNBC",
+   "category": "Mercados",
+   "published": "31 Dec",
+   "title": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
+   "summary": "The Saudi-led coalition fighting the Houthis has discovered and removed 26 naval mines so far, said a spokesman for the coalition in a statement.",
+   "url": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html"
+  },
+  {
+   "source": "CNBC",
+   "category": "Mercados",
+   "published": "31 Dec",
+   "title": "New Medicaid work requirements are about to go into effect. Many states are not ready",
+   "summary": "New Medicaid work requirements begin Jan. 1, and states are facing administrative challenges that could put eligible Americans' health coverage at risk.",
+   "url": "https://www.cnbc.com/2026/12/31/medicaid-work-requirements-eligibility.html"
+  },
+  {
+   "source": "CNBC",
+   "category": "Mercados",
+   "published": "31 Dec",
+   "title": "Hassett says cyber risks have dropped even as NSA urges faster security upgrades",
+   "summary": "Following a warning from the NSA on the need for companies to upgrade their security systems, NEC Director said risks of come down of late.",
+   "url": "https://www.cnbc.com/2026/12/31/-us-ai-post-quantum-cryptography-upgrade-guidance.html"
+  },
+  {
+   "source": "CNBC",
+   "category": "Habitação",
+   "published": "31 Dec",
+   "title": "2027 housing market forecast: Mortgage rates, home prices and the AI wild card",
+   "summary": "Experts forecast trends in the housing market for 2027, including how the artificial intelligence boom could reshape all aspects of residential real estate.",
+   "url": "https://www.cnbc.com/2026/12/31/2027-housing-market-forecast-mortgage-rates-home-prices-and-ai.html"
+  },
+  {
+   "source": "MarketWatch",
+   "category": "Bolsa",
+   "published": "31 Dec",
+   "title": "Nvidia&#x2019;s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.",
+   "summary": "The chip maker has been weighed down by concerns over competition and a national-security scandal &#x2014; but Nvidia&#x2019;s recent moves could be enough to turn the tide.",
+   "url": "https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories"
+  },
+  {
+   "source": "MarketWatch",
+   "category": "Mercados",
+   "published": "31 Dec",
+   "title": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
+   "summary": "&#x201c;He charges between 0.75% and 1% of the value of a client&#x2019;s portfolio, depending on its size.&#x201d;",
+   "url": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories"
+  },
+  {
+   "source": "MarketWatch",
+   "category": "Habitação",
+   "published": "31 Dec",
+   "title": "Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better.",
+   "summary": "2026 was supposed to be a reset for the housing market. It wasn&#x2019;t.",
+   "url": "https://www.marketwatch.com/story/mortgage-rates-stuck-above-7-cap-a-tough-year-for-home-buyers-2027-might-not-be-much-better-a3e0258a?mod=mw_rss_topstories"
+  },
+  {
+   "source": "MarketWatch",
+   "category": "Obrigações",
+   "published": "31 Dec",
+   "title": "The bond market is flashing a 5% warning for stocks and the economy ahead of 2027",
+   "summary": "&#x201c;At some point, something is going to crack,&#x201d; says one economist &#x2014; and that&#x2019;s when the bond market is going to rally.",
+   "url": "https://www.marketwatch.com/story/the-bond-market-is-flashing-a-5-warning-for-stocks-and-the-economy-ahead-of-2027-5c24b740?mod=mw_rss_topstories"
+  },
+  {
+   "source": "MarketWatch",
+   "category": "Habitação",
+   "published": "31 Dec",
+   "title": "How the stock market has been transformed heading into 2027",
+   "summary": "Also in Weekend Reads: Areas with vibrant job markets and less expensive housing, and the Moneyist&#x2019;s advice on how to worry less when you are retired.",
+   "url": "https://www.marketwatch.com/story/how-the-stock-market-has-been-transformed-heading-into-2027-f71b8478?mod=mw_rss_topstories"
+  },
+  {
+   "source": "MarketWatch",
+   "category": "Poupança",
+   "published": "31 Dec",
+   "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
+   "summary": "&#x201c;It&#x2019;s far easier to live off a pile of money than to wonder if you will even earn that pile.&#x201d;",
+   "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories"
+  },
+  {
+   "source": "MarketWatch",
+   "category": "Mercados",
+   "published": "31 Dec",
+   "title": "Internet access is an &#x2018;essential tool for life&#x2019; &#x2014; but the cost is keeping older people offline and putting them at risk",
+   "summary": "One in three older adults lack internet access as affordability becomes the biggest obstacle to getting connected &#x2014; at a time when more services, from Social Security to banking to medical care",
+   "url": "https://www.marketwatch.com/story/internet-access-is-an-essential-tool-for-life-but-the-cost-is-keeping-older-people-offline-and-putting-them-at-risk-a2c3bf86?mod=mw_rss_topstories"
+  },
+  {
+   "source": "MarketWatch",
+   "category": "Mercados",
+   "published": "31 Dec",
+   "title": "The year&#x2019;s most popular Moneyist letter came from a Walmart worker in his 70s",
+   "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+   "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories"
+  },
+  {
+   "source": "MarketWatch",
+   "category": "Poupança",
+   "published": "31 Dec",
+   "title": "Want to work less but not ready to retire? Here&#x2019;s how to make the shift.",
+   "summary": "Author of &#x201c;The Shift Playbook&#x201d; and others who have made the switch share their advice on this big move.",
+   "url": "https://www.marketwatch.com/story/want-to-work-less-but-not-ready-to-retire-heres-how-to-make-the-shift-0001cdf7?mod=mw_rss_topstories"
+  },
+  {
+   "source": "Fortune",
+   "category": "Habitação",
+   "published": "31 Dec",
+   "title": "The bond market hasn’t ended a year like this since 1999—and you and your 7% mortgage are the loser",
+   "summary": "If you bought at 7% and bet you could refinance, you lost. The highest year-end Treasury yield since 1999 is hurting Washington, too.",
+   "url": "https://fortune.com/article/10-year-treasury-yield-highest-since-1999-mortgage-national-debt-interest/"
+  },
+  {
+   "source": "Fortune",
+   "category": "Mercados",
+   "published": "30 Dec",
+   "title": "Current price of oil as of December 30, 2026",
+   "summary": "When oil prices change, it affects your energy costs—and even the price of everyday items. Here’s why.",
+   "url": "https://fortune.com/article/price-of-oil-12-30-2026/"
+  },
+  {
+   "source": "Investing.com",
+   "category": "Tecnologia",
+   "published": "31 Dec",
+   "title": "Nvidia closes 2026 down 28%, erases $1.3 trillion in value",
+   "summary": "",
+   "url": "https://www.investing.com/news/stock-market-news/nvidia-closes-2026-down-28-erases-13-trillion-in-value-5109100"
+  },
+  {
+   "source": "Investing.com",
+   "category": "Mercados",
+   "published": "31 Dec",
+   "title": "Datadog says partner network issue resolved after leak of employee’s credentials",
+   "summary": "",
+   "url": "https://www.investing.com/news/stock-market-news/hackers-breached-datadog-system-and-accessed-partner-data-the-information-reports-5108996"
+  },
+  {
+   "source": "Investing.com",
+   "category": "Tecnologia",
+   "published": "31 Dec",
+   "title": "FAA finalizes deal for potential stake in AI startup Air Space Intelligence",
+   "summary": "",
+   "url": "https://www.investing.com/news/stock-market-news/faa-finalizes-deal-for-potential-10-stake-in-ai-startup-air-space-intelligence-wsj-reports-5109034"
+  },
+  {
+   "source": "Investing.com",
+   "category": "Mercados",
+   "published": "31 Dec",
+   "title": "FAA signs new tech deal with Air Space Intelligence",
+   "summary": "",
+   "url": "https://www.investing.com/news/stock-market-news/faa-signs-new-tech-deal-with-air-space-intelligence-5109058"
+  },
+  {
+   "source": "Investing.com",
+   "category": "Bolsa",
+   "published": "31 Dec",
+   "title": "Beyond Nvidia and Anthropic: 6 stocks to keep on your radar in 2027",
+   "summary": "",
+   "url": "https://www.investing.com/news/stock-market-news/beyond-nvidia-and-anthropic-6-stocks-to-keep-on-your-radar-in-2027-5109045"
+  },
+  {
+   "source": "Investing.com",
+   "category": "Mercados",
+   "published": "31 Dec",
+   "title": "Kalshi held in contempt for violating Washington state gambling law injunction",
+   "summary": "",
+   "url": "https://www.investing.com/news/stock-market-news/kalshi-held-in-contempt-for-violating-washington-state-gambling-law-injunction-5109042"
+  },
+  {
+   "source": "Investing.com",
+   "category": "Mercados",
+   "published": "31 Dec",
+   "title": "How the Mag 7 became the Lag 7 in 2026",
+   "summary": "",
+   "url": "https://www.investing.com/news/stock-market-news/how-the-mag-7-became-the-lag-7-in-2026-5109039"
+  },
+  {
+   "source": "Investing.com",
+   "category": "Mercados",
+   "published": "31 Dec",
+   "title": "Trump signs US aviation safety bill after fatal air collision",
+   "summary": "",
+   "url": "https://www.investing.com/news/stock-market-news/trump-signs-us-aviation-safety-bill-after-fatal-air-collision-5108681"
+  },
+  {
+   "source": "Investing.com",
+   "category": "Bolsa",
+   "published": "31 Dec",
+   "title": "Why is Datadog stock sliding today?",
+   "summary": "",
+   "url": "https://www.investing.com/news/stock-market-news/why-is-datadog-stock-sliding-today-93CH-5109037"
+  },
+  {
+   "source": "Seeking Alpha",
+   "category": "Obrigações",
+   "published": "31 Dec",
+   "title": "Financial markets 2026 review: stocks' surge damped, bitcoin melted, and Treasury yields climbed",
+   "summary": "",
+   "url": "https://seekingalpha.com/news/4687864-financial-markets-2026-review-stocks-surge-damped-bitcoin-melted-treasury-yields-climbed?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "source": "Seeking Alpha",
+   "category": "Bolsa",
+   "published": "31 Dec",
+   "title": "America's Car-Mart to delist from Nasdaq",
+   "summary": "",
+   "url": "https://seekingalpha.com/news/4687874-americas-car-mart-to-delist-from-nasdaq?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "source": "Seeking Alpha",
+   "category": "Bolsa",
+   "published": "31 Dec",
+   "title": "F3 to issue shares for debt settlement with Denison Mines",
+   "summary": "",
+   "url": "https://seekingalpha.com/news/4687875-f3-to-issue-shares-for-debt-settlement-with-denison-mines?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "source": "Seeking Alpha",
+   "category": "Bolsa",
+   "published": "31 Dec",
+   "title": "S&P 500 logs weekly decline as broad-based sector weakness weighs",
+   "summary": "",
+   "url": "https://seekingalpha.com/news/4687872-s-and-p-500-logs-weekly-decline-as-broad-based-sector-weakness-weighs?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "source": "Seeking Alpha",
+   "category": "Tecnologia",
+   "published": "31 Dec",
+   "title": "SpaceX rises as it gives update on its Grok 5 AI model",
+   "summary": "",
+   "url": "https://seekingalpha.com/news/4687871-spacex-rises-as-it-gives-update-on-its-grok-5-ai-model?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+  },
+  {
+   "source": "Seeking Alpha",
+   "category": "Bolsa",
+   "published": "31 Dec",
+   "title": "U.S. equities finish in the red on the last 2026 trading day",
+   "summary": "",
+   "url": "https://seekingalpha.com/news/4687869-us-equities-finish-in-the-red-on-the-last-2026-trading-day?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
   }
  ],
  "sources": [
@@ -819,5 +819,5 @@
  "editions": [
   "afternoon"
  ],
- "collectedAt": "2026-12-31T14:56:18.779Z"
+ "collectedAt": "2026-12-31T21:34:23.343Z"
 }
