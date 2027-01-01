@@ -1,91 +1,76 @@
 {
  "auto": true,
  "date": "2027-01-01",
- "basedOn": "2027-01-01T15:25:28.803Z",
- "generatedAt": "2027-01-01T15:25:35.547Z",
- "resumo": "Markets closed a tumultuous year as **surging geopolitical tensions and bond yields** rattled equities, whilst commodities jumped sharply and sovereign yields reached multi-decade highs.",
+ "basedOn": "2027-01-01T21:50:46.172Z",
+ "generatedAt": "2027-01-01T21:50:53.412Z",
+ "resumo": "Global markets navigate geopolitical tensions and AI sector volatility, with **rising oil prices** and high borrowing costs shaping the economic outlook for 2027.",
  "classes": [
   {
-   "nome": "Global Equities",
+   "nome": "Equities",
    "tendencia": "mixed",
-   "forca": 1,
-   "leitura": "Broader indices held modest annual gains despite tech pullbacks and escalating Middle East tensions.",
+   "forca": 3,
+   "leitura": "Stocks posted slim gains in a volatile year amid rising interest rates and AI spending concerns.",
    "a_favor": [
-    "S&P 500 up 6.1% annually",
-    "Energy sector supported by oil"
+    "Strong picks and shovels AI suppliers",
+    "Resilient performance in key sectors"
    ],
    "riscos": [
-    "Nasdaq fell over 11% from peak",
-    "Higher interest rate pressures"
+    "Rising geopolitical tensions and tariffs",
+    "Stalling inflation and rate hike fears"
    ],
-   "perfil": "Suitable for long-term investors comfortable with periodic market fluctuations."
+   "perfil": "Suits investors seeking long-term growth willing to tolerate high short-term volatility."
   },
   {
    "nome": "Commodities",
    "tendencia": "rising",
-   "forca": 1,
-   "leitura": "Oil climbed 48% over the year, alongside copper gains sparked by a 15% tariff.",
+   "forca": 3,
+   "leitura": "Oil prices jumped and copper surged as geopolitical threats and new trade tariffs heavily impacted markets.",
    "a_favor": [
-    "Oil annual benchmark rose 48%",
-    "New 15% refined copper tariff"
+    "Potential new strikes on Iran",
+    "New tariffs on refined metal imports"
    ],
    "riscos": [
-    "Geopolitical supply shocks",
-    "Potential transport bottlenecks"
+    "Heightened Middle East conflict uncertainty",
+    "Weather disruptions affecting supply chains"
    ],
-   "perfil": "Suited to investors seeking physical asset exposure and cyclical sensitivity."
+   "perfil": "Suits tactical investors looking for inflation hedges and short-term momentum."
   },
   {
-   "nome": "Government Bonds",
-   "tendencia": "falling",
-   "forca": 1,
-   "leitura": "Sovereign debt faced heavy selling as the US 10-year Treasury yield climbed past 5%.",
+   "nome": "Bonds",
+   "tendencia": "steady",
+   "forca": 2,
+   "leitura": "US Treasury yields ended the year above 5% following market uncertainty and rising interest rate pressures.",
    "a_favor": [
-    "US 10-year yields above 5%",
-    "Portuguese 10-year yield at 3.74%"
+    "Attractive multi-year high yields",
+    "Safe-haven demand during market stress"
    ],
    "riscos": [
-    "Renewed interest-rate hike worries",
-    "Ongoing inflation stickiness"
+    "Persistent inflation stalling rate cuts",
+    "Risk of economic cracks from high rates"
    ],
-   "perfil": "Aimed at income-focused investors looking for sovereign-backed debt security."
+   "perfil": "Suits income-seeking investors prioritizing fixed cash flows over capital growth."
   },
   {
    "nome": "Real Estate",
    "tendencia": "falling",
-   "forca": 1,
-   "leitura": "Sector activity remained suppressed by elevated mortgage rates and structural bankruptcies in major overseas markets.",
+   "forca": 2,
+   "leitura": "Property markets faced persistent headwinds as mortgage rates stayed above 7% through a tough year.",
    "a_favor": [
-    "Portuguese mortgage rates at 3.12%",
-    "Demand for essential residential assets"
+    "High long-term demand for housing",
+    "Private infrastructure investment projects"
    ],
    "riscos": [
-    "US mortgage rates exceeding 7%",
-    "Major developer insolvency proceedings"
+    "Mortgage rates remaining stubbornly high",
+    "Falling property values in strained regions"
    ],
-   "perfil": "Suited to long-term investors willing to navigate illiquid property cycles."
-  },
-  {
-   "nome": "Cash and Deposits",
-   "tendencia": "steady",
-   "forca": 1,
-   "leitura": "Cash savings provided steady returns, though below Euro area headline inflation of 3.7%.",
-   "a_favor": [
-    "ECB deposit rate at 2.75%",
-    "Portuguese term deposits at 2.01%"
-   ],
-   "riscos": [
-    "Euro area inflation at 3.7%",
-    "Portuguese inflation running at 3.4%"
-   ],
-   "perfil": "Best suited to risk-averse savers prioritising capital preservation and liquidity."
+   "perfil": "Suits patient investors with substantial capital and long investment horizons."
   }
  ],
  "temas": [
-  "How bond yields and bond prices interact",
-  "The impact of inflation on cash purchasing power",
-  "Understanding commodity market drivers and tariffs",
-  "Mortgage rate mechanics and the housing sector"
+  "Understanding interest rate impacts",
+  "Navigating geopolitical market risks",
+  "The role of commodities in portfolios",
+  "Managing volatility in technology stocks"
  ],
  "ai": true,
  "brief": {

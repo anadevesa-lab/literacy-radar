@@ -3,38 +3,6 @@
  "items": [
   {
    "source": "Bloomberg",
-   "category": "Obrigações",
-   "published": "1 Jan",
-   "title": "D.E. Shaw’s Multistrategy Hedge Funds Soar Up to 35.5% in 2026",
-   "summary": "Multistrategy hedge fund giant D.E. Shaw & Co. notched one of its best annual gains last year while many of its peers were whipsawed by volatile bond markets and growing doubts over the boom in artifi",
-   "url": "https://www.bloomberg.com/news/articles/2027-01-01/d-e-shaw-s-multistrategy-hedge-funds-soar-up-to-35-5-in-2026"
-  },
-  {
-   "source": "Bloomberg",
-   "category": "Mercados",
-   "published": "1 Jan",
-   "title": "Odd Lots: What's One Topic That Needs A Deep Dive?",
-   "summary": "On this episode of Odd Lots, fans got to submit questions to Tracy Alloway and Joe Weisenthal. First up: What’s one topic Joe and Tracy would love to cover but don’t have the time during the ongoing n",
-   "url": "https://www.bloomberg.com/news/videos/2027-01-01/odd-lots-what-s-one-topic-that-needs-a-deep-dive"
-  },
-  {
-   "source": "Bloomberg",
-   "category": "Mercados",
-   "published": "1 Jan",
-   "title": "Ghana Picks Chinese Firm to Build $3 Billion Expressway",
-   "summary": "Ghana awarded contracts to China Railway No. 5 Engineering Group Co. to build a $3 billion expressway linking its two largest cities, as the West African nation steps up investment in infrastructure t",
-   "url": "https://www.bloomberg.com/news/articles/2027-01-01/ghana-picks-chinese-firm-to-build-3-billion-expressway"
-  },
-  {
-   "source": "Bloomberg",
-   "category": "Mercados",
-   "published": "1 Jan",
-   "title": "Indian Companies Raise $33.9 Billion Under RBI’s Swap Window",
-   "summary": "Indian state-run companies and banks have raised $33.9 billion over seven months through a special central bank facility that reduced hedging costs on their overseas borrowings, helping fuel a record ",
-   "url": "https://www.bloomberg.com/news/articles/2027-01-01/indian-companies-raise-33-9-billion-under-rbi-s-swap-window"
-  },
-  {
-   "source": "Bloomberg",
    "category": "Mercados",
    "published": "1 Jan",
    "title": "India Deploys Rescue Helicopters in Kashmir Avalanche",
@@ -664,6 +632,174 @@
    "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
    "summary": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm"
+  },
+  {
+   "source": "Bloomberg",
+   "category": "Mercados",
+   "published": "1 Jan",
+   "title": "Odd Lots: The Story of the Year That Was Overblown",
+   "summary": "What’s the one story that was predicted to be the biggest headline of the year but fizzled out? Tracy Alloway and Joe Weisenthal weigh in on the annual Odd Lots AMA episode. Tune in wherever you get y",
+   "url": "https://www.bloomberg.com/news/videos/2027-01-01/odd-lots-the-story-of-the-year-that-was-overblown"
+  },
+  {
+   "source": "Wall Street Journal",
+   "category": "Tecnologia",
+   "published": "1 Jan",
+   "title": "Law Firms Feared an AI Bust. Instead They Got a Boom.",
+   "summary": "From copyright disputes to new data centers, one lawyer described AI work as an &#x201c;all-you-can-eat buffet,&#x201d; even as some warning signs are still flashing.",
+   "url": "https://www.wsj.com/tech/ai/law-firms-feared-an-ai-bust-instead-they-got-a-boom-1e6cd1cb?mod=rss_Technology"
+  },
+  {
+   "source": "Wall Street Journal",
+   "category": "Tecnologia",
+   "published": "1 Jan",
+   "title": "Opinion | 2027 Is the Year of the Drone and AI",
+   "summary": "When Donald Trump talks about China, technology and World War III, better not tune out altogether.",
+   "url": "https://www.wsj.com/opinion/2027-is-the-year-of-the-drone-and-ai-c6a39de5?mod=rss_Technology"
+  },
+  {
+   "source": "CNBC",
+   "category": "Mercados",
+   "published": "1 Jan",
+   "title": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
+   "summary": "President Donald Trump is expected to meet with his national security team Friday to discuss Iran, a U.S. official told Axios.",
+   "url": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html"
+  },
+  {
+   "source": "CNBC",
+   "category": "Mercados",
+   "published": "31 Dec",
+   "title": "Your boss can put $5,400 toward your student loans in 2027. Here's what to know",
+   "summary": "Your boss could put up to $5,400 toward your student loans in 2027. And if you borrowed for your child’s degree, your loan payments could earn a 401(k) match.",
+   "url": "https://www.cnbc.com/2026/12/31/employer-student-loan-repayment-benefits-2027.html"
+  },
+  {
+   "source": "MarketWatch",
+   "category": "Poupança",
+   "published": "1 Jan",
+   "title": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
+   "summary": "&#x201c;After we married, we both started saving for retirement.&#x201d;",
+   "url": "https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories"
+  },
+  {
+   "source": "MarketWatch",
+   "category": "Bolsa",
+   "published": "1 Jan",
+   "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
+   "summary": "January can be a good time for investors to get healthy discounts on quality stocks",
+   "url": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories"
+  },
+  {
+   "source": "MarketWatch",
+   "category": "Mercados",
+   "published": "1 Jan",
+   "title": "&#x2018;It was 8 years of torture&#x2019;: My sister emptied my parents&#x2019; $1.8 million estate. She did it so easily.",
+   "summary": "&#x201c;She had unmonitored access to their entire estate but denied taking anything.&#x201d;",
+   "url": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories"
+  },
+  {
+   "source": "MarketWatch",
+   "category": "Poupança",
+   "published": "1 Jan",
+   "title": "&#x2018;This keeps me awake at night&#x2019;: Could rogue AI agents empty my bank account and life savings?",
+   "summary": "The National Security Agency warned that AI&#x2019;s ability to improve itself could overwhelm current security defenses.",
+   "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories"
+  },
+  {
+   "source": "MarketWatch",
+   "category": "Habitação",
+   "published": "1 Jan",
+   "title": "&#x2018;I don&#x2019;t want to blow this opportunity&#x2019;: I inherited an $850,000 IRA. I have a $300,000 mortgage at 5%. Do I pay it off?",
+   "summary": "&#x201c;This is a luxury problem, I know.&#x201d;",
+   "url": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories"
+  },
+  {
+   "source": "MarketWatch",
+   "category": "Mercados",
+   "published": "1 Jan",
+   "title": "Warren Buffett found 3 &#x2018;magic beans&#x2019; to grow your wealth. I find them invaluable.",
+   "summary": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.",
+   "url": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories"
+  },
+  {
+   "source": "MarketWatch",
+   "category": "Mercados",
+   "published": "1 Jan",
+   "title": "My friend of 35 years is obsessed with other people&#x2019;s money. Should I end our friendship in the New Year?",
+   "summary": "&#x201c;We&#x2019;re both married, and over the decades we&#x2019;ve raised children.&#x201d;",
+   "url": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories"
+  },
+  {
+   "source": "MarketWatch",
+   "category": "Mercados",
+   "published": "1 Jan",
+   "title": "&#x2018;I&#x2019;m no Warren Buffett&#x2019;: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+   "summary": "&#x201c;I have no other income beyond Social Security, which I started receiving at 62.&#x201d;",
+   "url": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories"
+  },
+  {
+   "source": "Fortune",
+   "category": "Mercados",
+   "published": "1 Jan",
+   "title": "David Protein CEO says ‘diet trends are over’ because of GLP-1s: ‘What’s next is really hard to predict’",
+   "summary": "About 10% of the U.S. population has used GLP-1 drugs, helping to create a projected $82 billion market this year.",
+   "url": "https://fortune.com/article/why-does-david-protein-ceo-say-diet-trends-are-over-because-of-glp-1s/"
+  },
+  {
+   "source": "Fortune",
+   "category": "Economia",
+   "published": "1 Jan",
+   "title": "Jeff Bezos says a 3-day workweek and more single-income households are on the way thanks to AI: ‘It’s going to be difficult to hire people’",
+   "summary": "Even after Amazon cut 30,000 jobs, Jeff Bezos predicts AI will boost productivity so much that fewer people will need to work, creating a labor shortage.",
+   "url": "https://fortune.com/article/amazon-billioniare-jeff-bezos-predicts-three-day-workweek-single-income-households-thanks-to-artifical-intelligence/"
+  },
+  {
+   "source": "Investing.com",
+   "category": "Banca central",
+   "published": "1 Jan",
+   "title": "Manufacturing PMI and Fed’s Barr among economic events due Monday",
+   "summary": "",
+   "url": "https://www.investing.com/news/stock-market-news/manufacturing-pmi-and-feds-barr-among-economic-events-due-monday-93CH-5109714"
+  },
+  {
+   "source": "Investing.com",
+   "category": "Bolsa",
+   "published": "1 Jan",
+   "title": "Cisco best performing Dow 30 stock of 2026, while Nike is the worst",
+   "summary": "",
+   "url": "https://www.investing.com/news/stock-market-news/cisco-best-performing-dow-30-stock-of-2026-while-nike-is-the-worst-5109708"
+  },
+  {
+   "source": "Investing.com",
+   "category": "Mercados",
+   "published": "1 Jan",
+   "title": "BYD ends 2026 as Brazil’s fourth-largest automaker, nearly doubling market share",
+   "summary": "",
+   "url": "https://www.investing.com/news/stock-market-news/byd-ends-2026-as-brazils-fourthlargest-automaker-nearly-doubling-market-share-5109707"
+  },
+  {
+   "source": "Investing.com",
+   "category": "Bolsa",
+   "published": "1 Jan",
+   "title": "Moderna easily the best S&P 500 stock performer of 2026, Fair Isaac tops losers",
+   "summary": "",
+   "url": "https://www.investing.com/news/stock-market-news/moderna-easily-the-best-sp-500-stock-performer-of-2026-fair-isaac-tops-losers-5109706"
+  },
+  {
+   "source": "Investing.com",
+   "category": "Bolsa",
+   "published": "1 Jan",
+   "title": "Israel stocks lower at close of trade; TA 35 down 0.09%",
+   "summary": "",
+   "url": "https://www.investing.com/news/stock-market-news/israel-stocks-lower-at-close-of-trade-ta-35-down-009-5109703"
+  },
+  {
+   "source": "Seeking Alpha",
+   "category": "Mercados",
+   "published": "1 Jan",
+   "title": "Catalyst Watch: Jobs report, CES, and SCOTUS eyes prediction markets",
+   "summary": "",
+   "url": "https://seekingalpha.com/news/4687624-catalyst-watch-jobs-report-ces-and-scotus-eyes-prediction-markets?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
   }
  ],
  "sources": [
@@ -682,5 +818,5 @@
  "editions": [
   "afternoon"
  ],
- "collectedAt": "2027-01-01T15:25:28.803Z"
+ "collectedAt": "2027-01-01T21:50:46.172Z"
 }

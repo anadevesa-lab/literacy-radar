@@ -1,0 +1,134 @@
+{
+ "titulo": "Geopolitical Tensions and Inflation Pressures Shape January Markets",
+ "resumo": "Financial markets entered the new year grappling with heightened geopolitical tensions and lingering macroeconomic hurdles. **Oil prices and Treasury yields surged** as traders reacted to potential new military strikes in the Middle East. Meanwhile, major equity indices capped off a tumultuous prior year marked by shifting central bank expectations and AI-related regulatory clampdowns. **Central bank deposit rates remained elevated** as policymakers continued to signal caution over persistent inflation figures.",
+ "sumup": {
+  "frase": "Markets face a **cautious** start to the year amid geopolitical and rate concerns.",
+  "palavra": "Cautious",
+  "porque": "Rising geopolitical tensions in the Middle East and sticky inflation figures have kept investors on edge."
+ },
+ "drivers": [
+  {
+   "factor": "Oil and Treasury yields jump on Iran",
+   "efeito": "negative",
+   "texto": "Reports that President Trump was weighing a fresh round of strikes on Iran drove oil prices higher at the end of the year. The U.S. 10-year Treasury yield ended the year above 5% for the first time since 2001, putting pressure on risk assets."
+  },
+  {
+   "factor": "US stocks post slim gains",
+   "efeito": "mixed",
+   "texto": "U.S. stocks finished a turbulent year with modest gains as the S&P 500 closed up 6.1%. Rising interest rates and questions over AI spending brought previous market rallies to a halt."
+  },
+  {
+   "factor": "New trade tariffs and bans",
+   "efeito": "negative",
+   "texto": "Copper surged after a 15% tariff was imposed on refined metal imports. Additionally, the U.S. signed legislation banning Chinese cars for the next 15 years, prompting vows of countermeasures."
+  },
+  {
+   "factor": "Federal Reserve rate path debate",
+   "efeito": "neutral",
+   "texto": "Minutes from the December FOMC meeting showed progress on taming inflation had stalled, with some policymakers even supporting a half-point rate increase. The ECB deposit rate stood at 2.75% heading into the new term."
+  }
+ ],
+ "themes": [
+  {
+   "titulo": "Geopolitical Risks Return to Focus",
+   "texto": "Threats of a renewed military escalation in the Middle East have sent shockwaves through global energy and debt markets. Traders are hastily repricing risk as diplomatic channels face severe strain and European embassies withdraw personnel. This sudden escalation threatens to disrupt vital shipping lanes and keep commodity prices stubbornly high."
+  },
+  {
+   "titulo": "The Shifting Regulatory Landscape for AI",
+   "texto": "Technology and artificial intelligence sectors face stricter oversight as new legislation takes effect at the state level. New York's RAISE Act introduces mandatory safety incident reporting within 72 hours for major AI labs. These regulatory hurdles are forcing firms to adapt compliance strategies while navigating shifting valuations."
+  },
+  {
+   "titulo": "Persistent Inflation and Housing Pressures",
+   "texto": "Central banks face continued battles against inflation, with Euro area inflation recorded at 3.7% and Portuguese inflation at 3.4% as of November 2026. High mortgage rates remain a burden, with new Portuguese mortgages averaging 3.12% and 12-month Euribor averaging 3.335% in December."
+  }
+ ],
+ "questoes": [
+  {
+   "q": "Will central banks be forced to hike interest rates further to combat sticky inflation?",
+   "porque": "Recent meeting minutes show some policymakers favor tighter policy as price progress stalls.",
+   "sinais": "Upcoming consumer price index prints and central bank commentary will clarify the path."
+  },
+  {
+   "q": "How will escalating Middle East tensions permanently impact global energy supply chains?",
+   "porque": "Oil prices recorded massive yearly jumps, threatening broader economic growth and transportation costs.",
+   "sinais": "Changes in crude inventories and regional military developments will signal future direction."
+  },
+  {
+   "q": "Can major technology stocks maintain valuations under new AI safety regulations?",
+   "porque": "Compliance costs and stricter reporting mandates could compress margins for leading developers.",
+   "sinais": "Quarterly earnings reports and early corporate spending data on AI integration."
+  }
+ ],
+ "mercados": [],
+ "momentos": [
+  {
+   "data": "Dec 2026",
+   "facto": "The 12-month Euribor averaged 3.335% across the month."
+  },
+  {
+   "data": "23 Dec 2026",
+   "facto": "The ECB deposit rate was maintained at 2.75%."
+  },
+  {
+   "data": "31 Dec 2026",
+   "facto": "U.S. 10-year Treasury yields closed the year above 5% following Middle East escalation fears."
+  },
+  {
+   "data": "1 Jan 2027",
+   "facto": "New York's RAISE Act officially went into effect, regulating major AI labs."
+  },
+  {
+   "data": "1 Jan 2027",
+   "facto": "A 15% tariff on refined metal imports took effect, causing copper prices to surge."
+  }
+ ],
+ "numeros": [
+  {
+   "valor": "3.7%",
+   "contexto": "Euro area inflation rate for November 2026, highlighting ongoing price pressures."
+  },
+  {
+   "valor": "2.75%",
+   "contexto": "The ECB deposit rate held since December 23, 2026."
+  },
+  {
+   "valor": "3.335%",
+   "contexto": "The 12-month Euribor average recorded for December 2026."
+  },
+  {
+   "valor": "3.74%",
+   "contexto": "The average yield for Portuguese 10-year government bonds in November 2026."
+  }
+ ],
+ "classes": [
+  {
+   "nome": "Global Equities",
+   "balanco": "mixed",
+   "leitura": "Equities finished a volatile year with modest gains as high interest rates and AI sector regulation weighed on sentiment."
+  },
+  {
+   "nome": "Government Bonds",
+   "balanco": "falling",
+   "leitura": "Treasury yields jumped significantly, pushing bond prices down as geopolitical fears and rate anxieties drove selling."
+  },
+  {
+   "nome": "Commodities",
+   "balanco": "rising",
+   "leitura": "Oil and industrial metals rallied sharply at year-end due to supply risks and new trade tariffs."
+  },
+  {
+   "nome": "Cryptocurrencies",
+   "balanco": "falling",
+   "leitura": "Digital assets faced a difficult period, underscoring ongoing skepticism regarding their long-term utility."
+  }
+ ],
+ "vigiar": [
+  "Developments in Middle Eastern geopolitics and potential impacts on global oil supplies.",
+  "Upcoming inflation releases from the Eurozone and the United States.",
+  "Implementation and corporate compliance costs under new artificial intelligence regulations.",
+  "Central bank signals regarding potential further interest rate adjustments."
+ ],
+ "days": 1,
+ "final": false,
+ "generatedAt": "2027-01-01T21:53:06.907Z"
+}
