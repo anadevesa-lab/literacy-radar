@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T21:34:27.524Z",
+ "updatedAt": "2027-01-01T15:25:35.545Z",
  "items": [
   {
    "k": "inf_pt",
@@ -52,12 +52,12 @@
   {
    "k": "euribor12",
    "label": "12-month Euribor",
-   "value": 3.314,
+   "value": 3.335,
    "unit": "%",
    "dec": 3,
-   "period": "Nov 2026 average",
-   "prev": 3.239,
-   "prevPeriod": "Oct 2026",
+   "period": "Dec 2026 average",
+   "prev": 3.314,
+   "prevPeriod": "Nov 2026",
    "source": "ECB",
    "url": "https://data.ecb.europa.eu/data/datasets/FM/FM.M.U2.EUR.RT.MM.EURIBOR1YD_.HSTA"
   },

@@ -1,0 +1,208 @@
+{
+ "auto": true,
+ "date": "2027-01-01",
+ "basedOn": "2027-01-01T15:25:28.803Z",
+ "generatedAt": "2027-01-01T15:25:35.547Z",
+ "resumo": "Markets closed a tumultuous year as **surging geopolitical tensions and bond yields** rattled equities, whilst commodities jumped sharply and sovereign yields reached multi-decade highs.",
+ "classes": [
+  {
+   "nome": "Global Equities",
+   "tendencia": "mixed",
+   "forca": 1,
+   "leitura": "Broader indices held modest annual gains despite tech pullbacks and escalating Middle East tensions.",
+   "a_favor": [
+    "S&P 500 up 6.1% annually",
+    "Energy sector supported by oil"
+   ],
+   "riscos": [
+    "Nasdaq fell over 11% from peak",
+    "Higher interest rate pressures"
+   ],
+   "perfil": "Suitable for long-term investors comfortable with periodic market fluctuations."
+  },
+  {
+   "nome": "Commodities",
+   "tendencia": "rising",
+   "forca": 1,
+   "leitura": "Oil climbed 48% over the year, alongside copper gains sparked by a 15% tariff.",
+   "a_favor": [
+    "Oil annual benchmark rose 48%",
+    "New 15% refined copper tariff"
+   ],
+   "riscos": [
+    "Geopolitical supply shocks",
+    "Potential transport bottlenecks"
+   ],
+   "perfil": "Suited to investors seeking physical asset exposure and cyclical sensitivity."
+  },
+  {
+   "nome": "Government Bonds",
+   "tendencia": "falling",
+   "forca": 1,
+   "leitura": "Sovereign debt faced heavy selling as the US 10-year Treasury yield climbed past 5%.",
+   "a_favor": [
+    "US 10-year yields above 5%",
+    "Portuguese 10-year yield at 3.74%"
+   ],
+   "riscos": [
+    "Renewed interest-rate hike worries",
+    "Ongoing inflation stickiness"
+   ],
+   "perfil": "Aimed at income-focused investors looking for sovereign-backed debt security."
+  },
+  {
+   "nome": "Real Estate",
+   "tendencia": "falling",
+   "forca": 1,
+   "leitura": "Sector activity remained suppressed by elevated mortgage rates and structural bankruptcies in major overseas markets.",
+   "a_favor": [
+    "Portuguese mortgage rates at 3.12%",
+    "Demand for essential residential assets"
+   ],
+   "riscos": [
+    "US mortgage rates exceeding 7%",
+    "Major developer insolvency proceedings"
+   ],
+   "perfil": "Suited to long-term investors willing to navigate illiquid property cycles."
+  },
+  {
+   "nome": "Cash and Deposits",
+   "tendencia": "steady",
+   "forca": 1,
+   "leitura": "Cash savings provided steady returns, though below Euro area headline inflation of 3.7%.",
+   "a_favor": [
+    "ECB deposit rate at 2.75%",
+    "Portuguese term deposits at 2.01%"
+   ],
+   "riscos": [
+    "Euro area inflation at 3.7%",
+    "Portuguese inflation running at 3.4%"
+   ],
+   "perfil": "Best suited to risk-averse savers prioritising capital preservation and liquidity."
+  }
+ ],
+ "temas": [
+  "How bond yields and bond prices interact",
+  "The impact of inflation on cash purchasing power",
+  "Understanding commodity market drivers and tariffs",
+  "Mortgage rate mechanics and the housing sector"
+ ],
+ "ai": true,
+ "brief": {
+  "one_liner": "From oil's 48% surge to five-percent bond yields, 2026 bowed out with fresh inflation nerves and a reality check for markets.",
+  "number": {
+   "value": "5%",
+   "caption": "The US 10-year Treasury yield, closing above this level since 2001."
+  },
+  "stories": [
+   {
+    "i": 28,
+    "title": "Bond yields party like it is 2001",
+    "whats_going_on": "The US 10-year Treasury yield ended the year above 5% for the first time since 2001, following a sharp jump triggered by fears of fresh military strikes on Iran. Geopolitical tensions in the Middle East rattled government bond markets on the final trading day.",
+    "what_it_means": "Treasury yields set the benchmark for global borrowing costs, meaning a surge in the US tends to reverberate across worldwide debt markets. When yields climb, it shows investors are demanding greater compensation to lend cash amid sticky inflation and global friction.",
+    "why_care": "Higher benchmark bond yields usually keep upward pressure on borrowing costs, from mortgages to corporate debt. For savers, however, stubbornly high yields help ensure that returns on savings and fixed-income assets remain decent for longer."
+   },
+   {
+    "i": 23,
+    "title": "Oil's 48% leap caps a turbulent year",
+    "whats_going_on": "Global oil benchmark prices finished the year up 48%, driven higher by supply fears and Middle East conflict. At the same time, the tech-heavy Nasdaq ended more than 11% below its October peak as equity markets endured a volatile finale.",
+    "what_it_means": "A massive annual jump in crude feeds directly into transport and manufacturing costs, making it harder to bring inflation down to target. Meanwhile, the slide in tech stocks illustrates how high interest rates are forcing investors to rethink lofty company valuations.",
+    "why_care": "Dearer oil threatens higher petrol bills and general living costs, which can slow down potential interest-rate cuts on your loans. For investors, the tech pullback is a gentle reminder not to rely entirely on a handful of high-flying stocks."
+   },
+   {
+    "i": 59,
+    "title": "Fed minutes reveal an inflation fight in neutral",
+    "whats_going_on": "Minutes from the Federal Reserve's December meeting showed that US policymakers believe progress on cooling inflation has stalled. Some officials even advocated for a half-point interest-rate increase to ensure inflation heads back toward the central bank's 2% target.",
+    "what_it_means": "With euro area inflation still sitting at 3.7%, central bankers on both sides of the Atlantic are wary of declaring victory over price increases too early. If the world's most influential central bank is pondering rate hikes rather than cuts, cheaper borrowing will remain delayed.",
+    "why_care": "If central banks keep base rates firm, variable-rate mortgages and personal loans are unlikely to become significantly cheaper anytime soon. The bright side is that banks should continue offering respectable interest on term deposits."
+   },
+   {
+    "i": 16,
+    "title": "Car finance compensation heads back to lenders",
+    "whats_going_on": "The UK's Financial Conduct Authority confirmed it will not defend legal challenges against its motor finance compensation scheme. The decision leaves affected car buyers to seek redress directly from individual lenders rather than through a regulator-led process.",
+    "what_it_means": "A single, streamlined compensation mechanism is now off the table, creating a slower and more fragmented claims environment. Borrowers who were overcharged via discretionary commission arrangements will have to rely on lenders reviewing cases on an individual basis.",
+    "why_care": "If you bought a car on finance with hidden commission fees, you will need to pursue your claim directly with your finance provider. Understanding your loan terms and keeping proper paperwork is vital when navigating consumer redress."
+   }
+  ],
+  "basedOn": "2027-01-01T15:25:28.803Z",
+  "generatedAt": "2027-01-01T15:26:13.109Z"
+ },
+ "pack": {
+  "carousel": {
+   "title": "Why higher yields matter for your savings",
+   "slides": [
+    {
+     "kind": "hook",
+     "h": "Why your **savings** might stay healthy",
+     "big": "",
+     "t": ""
+    },
+    {
+     "kind": "stat",
+     "h": "Bond yields hit a **twenty-year high**",
+     "big": "5%",
+     "t": "US yields topped five per cent for the first time since 2001."
+    },
+    {
+     "kind": "point",
+     "h": "Central banks are not **cutting rates**",
+     "big": "",
+     "t": "Stalled inflation progress means policymakers plan to keep base rates firm for longer."
+    },
+    {
+     "kind": "myth",
+     "h": "\"High rates **ruin everything**\"",
+     "big": "",
+     "t": "While loans stay dear, higher rates ensure cash deposits continue paying decent interest."
+    },
+    {
+     "kind": "point",
+     "h": "Protect your **spare cash**",
+     "big": "",
+     "t": "Borrowing remains costly, but your everyday savings can still work harder for you."
+    },
+    {
+     "kind": "cta",
+     "h": "**Share this** with a friend",
+     "big": "",
+     "t": "Follow PaperMint for fresh daily updates on your money."
+    }
+   ]
+  },
+  "linkedin": "As we step into the new year, financial markets are serving up a mixed bag for everyday household budgets.\n\nUS government bond yields just ended the year above 5% for the first time since 2001, rattled by fresh geopolitical tensions. Meanwhile, global oil prices surged 48% over the year, threatening dearer petrol and persistent living costs. Over at the Federal Reserve, minutes reveal that policymakers feel progress on taming inflation has stalled.\n\nWhat does this mean for your money?\n\nIf you are hoping for quick cuts to your mortgage or personal loan rates, you may need to wait. Higher yields and sticky inflation keep borrowing costs elevated.\n\nYet there is a silver lining for savers. When benchmark yields stay stubbornly high, banks must continue offering respectable returns on cash deposits. Your emergency pot can keep working harder for longer.\n\nTake a moment to review where your cash sits. Staying informed is the best way to make your money go further.\n\n#PersonalFinance #Savings #InterestRates",
+  "reel": {
+   "hook": "Bond yields just hit levels we have not seen since 2001.",
+   "script": [
+    "US government bond yields just finished the year above five per cent.",
+    "Oil prices jumped forty-eight per cent, keeping living costs stubbornly high.",
+    "Central banks are in no rush to slash interest rates anytime soon.",
+    "That means mortgages and loans will stay pricey for a bit longer.",
+    "The silver lining? Your savings can still earn decent returns on cash."
+   ],
+   "caption": "Borrowing costs are staying high, but your cash savings still have a great opportunity to earn decent interest. Follow PaperMint for daily money updates."
+  },
+  "faq": [
+   {
+    "q": "Why do US government bond yields matter to everyday savers?",
+    "a": "Benchmark bond yields influence interest rates across the entire global economy. When yields rise, banks often keep returns on cash deposits and savings accounts higher for longer. However, higher yields also mean borrowing costs on loans and mortgages stay elevated."
+   },
+   {
+    "q": "How does rising oil affect my monthly household expenses?",
+    "a": "Dearer oil pushes up the cost of petrol and heating directly. Because transporting goods becomes more expensive, it also fuels broader inflation across everyday items. This persistent inflation can delay central banks from lowering interest rates."
+   },
+   {
+    "q": "Will mortgage rates fall anytime soon based on recent Fed minutes?",
+    "a": "Central bank policymakers feel that progress against inflation has stalled, with some even considering further rate increases. Because base rates are expected to stay firm, variable mortgages are unlikely to become cheaper in the near term. Borrowers should budget for rates staying where they are for now."
+   },
+   {
+    "q": "What should I do if I have an affected UK car finance agreement?",
+    "a": "The financial regulator has confirmed it will not defend legal challenges to its compensation scheme. If your car finance included hidden commission, you must submit a claim directly to your specific lender. Keep all your original loan paperwork and contracts organised to support your complaint."
+   },
+   {
+    "q": "Why did the tech-heavy Nasdaq index drop over eleven per cent?",
+    "a": "Rising bond yields and geopolitical tensions rattled investor confidence towards the end of the year. When safe government bonds offer higher returns, investors often become less willing to pay premium prices for volatile tech stocks. It serves as a reminder that past performance is not a guide to the future."
+   }
+  ],
+  "generatedAt": "2027-01-01T15:27:04.966Z"
+ }
+}
